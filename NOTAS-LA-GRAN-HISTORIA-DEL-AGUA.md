@@ -11,7 +11,7 @@
 
 | Cap. | Título y autoría | Págs. | Leído | Integrado en `urtz.html` |
 |---|---|---|---|---|
-| Prólogo | Fred Spier, «La importancia del agua» | 11-14 | no | no |
+| Prólogo | Fred Spier, «La importancia del agua» | 11-14 | entero | III, «Altura y manantial» |
 | I | Armando Menéndez Viso, «El significado del agua en la gran historia» | 15-47 | págs. 20-47 enteras; 15-19 no | III, «Agua: del elemento al compuesto» |
 | II | J. González-Nuevo y L. Bonavera, «El origen del agua en el universo y en la Tierra» | 49-87 | entero | III, «Del Big Bang a la gota…» |
 | III | Olga García Moreno, «El agua en la Tierra» | 89-107 | págs. 99-107 | III, «Del agua a la vida…» |
@@ -19,7 +19,7 @@
 | V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-204 (parcial) | III, «Agua y cerebro…» |
 | VI | Marco de la Rasilla Vives, «La prehistoria y el agua» | 219-241 | entero | III, «Cueva, gota y nombre…» |
 | VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | no | no |
-| VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | no | no |
+| VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | págs. 283-290 | II, «Amargura y dulzura» (Plinio); III, «Del vertido al estado ecológico…» |
 | IX | Rosario González Arias y Ana Gabriel Fernández Saavedra, «Agua, desastres y género» | 305-333 | págs. 305-321 | III, «Carga, riesgo y poder…» |
 | X | A. García Álvarez-Busto, L. Valdeón Menéndez y C. García-Hernández, «La pequeña gran historia de Oviedo y el agua» | 335-372 | no | no |
 
@@ -46,8 +46,8 @@
 
 ## Por leer, por orden de interés
 
-1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, «La humanidad modifica el ciclo del agua» (pp. 283-290).
+1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, págs. 271-283 y 290-303 (ciclo natural, cuencas, especies introducidas, orientaciones didácticas).
 2. Cap. V, págs. 160-170 (Mioceno y último ancestro común) y 205-217 (Oceanía remota).
 3. Cap. IV, págs. 113-131 y 134-155 (eucariotas, animales, primates).
 4. Cap. VII (pesca, animales acuáticos medicinales) y cap. X (Oviedo).
-5. Cap. I, págs. 15-19 y prólogo de Spier.
+5. Cap. I, págs. 15-19.
