@@ -18,7 +18,7 @@
 | IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | págs. 109-113 y 132-134 | III, «Del agua a la vida…» |
 | V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-204 (parcial) | III, «Agua y cerebro…» |
 | VI | Marco de la Rasilla Vives, «La prehistoria y el agua» | 219-241 | entero | III, «Cueva, gota y nombre…» |
-| VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | no | no |
+| VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | págs. 243-259 | III, «Fuego» (saín) y «El agua como moneda y como botica» |
 | VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | págs. 283-290 | II, «Amargura y dulzura» (Plinio); III, «Del vertido al estado ecológico…» |
 | IX | Rosario González Arias y Ana Gabriel Fernández Saavedra, «Agua, desastres y género» | 305-333 | págs. 305-321 | III, «Carga, riesgo y poder…» |
 | X | A. García Álvarez-Busto, L. Valdeón Menéndez y C. García-Hernández, «La pequeña gran historia de Oviedo y el agua» | 335-372 | págs. 356-367 | III, «Oviedo, ciudad sin río…» |
@@ -49,5 +49,5 @@
 1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, págs. 271-283 y 290-303 (ciclo natural, cuencas, especies introducidas, orientaciones didácticas).
 2. Cap. V, págs. 160-170 (Mioceno y último ancestro común) y 205-217 (Oceanía remota).
 3. Cap. IV, págs. 113-131 y 134-155 (eucariotas, animales, primates).
-4. Cap. VII (pesca, animales acuáticos medicinales) y cap. X, págs. 335-355 (geología) y 367-372 (siglos XVII-XX).
+4. Cap. VII, págs. 259-269 (moluscos, ascidias, poliquetos) y cap. X, págs. 335-355 (geología) y 367-372 (siglos XVII-XX).
 5. Cap. I, págs. 15-19.
