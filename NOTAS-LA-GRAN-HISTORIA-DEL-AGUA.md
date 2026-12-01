@@ -20,7 +20,7 @@
 | VI | Marco de la Rasilla Vives, «La prehistoria y el agua» | 219-241 | entero | III, «Cueva, gota y nombre…» |
 | VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | no | no |
 | VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | no | no |
-| IX | Rosario González Arias y Ana Gabriel Fernández Saavedra, «Agua, desastres y género» | 305-333 | no | no |
+| IX | Rosario González Arias y Ana Gabriel Fernández Saavedra, «Agua, desastres y género» | 305-333 | págs. 305-321 | III, «Carga, riesgo y poder…» |
 | X | A. García Álvarez-Busto, L. Valdeón Menéndez y C. García-Hernández, «La pequeña gran historia de Oviedo y el agua» | 335-372 | no | no |
 
 ## Pistas ya vistas, con página
@@ -46,7 +46,7 @@
 
 ## Por leer, por orden de interés
 
-1. Cap. IX, enfoque de la vulnerabilidad (pp. 318-326) y cap. VIII, «La humanidad modifica el ciclo del agua» (pp. 283-290).
+1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, «La humanidad modifica el ciclo del agua» (pp. 283-290).
 2. Cap. V, págs. 160-170 (Mioceno y último ancestro común) y 205-217 (Oceanía remota).
 3. Cap. IV, págs. 113-131 y 134-155 (eucariotas, animales, primates).
 4. Cap. VII (pesca, animales acuáticos medicinales) y cap. X (Oviedo).
