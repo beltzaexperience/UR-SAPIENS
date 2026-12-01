@@ -14,9 +14,9 @@
 | Prólogo | Fred Spier, «La importancia del agua» | 11-14 | no | no |
 | I | Armando Menéndez Viso, «El significado del agua en la gran historia» | 15-47 | págs. 20-47 enteras; 15-19 no | III, «Agua: del elemento al compuesto» |
 | II | J. González-Nuevo y L. Bonavera, «El origen del agua en el universo y en la Tierra» | 49-87 | entero | III, «Del Big Bang a la gota…» |
-| III | Olga García Moreno, «El agua en la Tierra» | 89-107 | no | no |
-| IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | no | no |
-| V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160 y 183-191 | III, «Agua y cerebro…» |
+| III | Olga García Moreno, «El agua en la Tierra» | 89-107 | págs. 99-107 | III, «Del agua a la vida…» |
+| IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | págs. 109-113 y 132-134 | III, «Del agua a la vida…» |
+| V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-204 (parcial) | III, «Agua y cerebro…» |
 | VI | Marco de la Rasilla Vives, «La prehistoria y el agua» | 219-241 | entero | III, «Cueva, gota y nombre…» |
 | VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | no | no |
 | VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | no | no |
@@ -34,10 +34,20 @@
 - **Agua y organismo (cap. V, pp. 157-158, 183-186).** 60-65 % del adulto; 85 % del cerebro; Pontzer et al. 2021; ácidos grasos esenciales. El capítulo da además que AA y DHA son «~90 %» de la composición química del cerebro, que choca con su propio 85 % de agua; no se usa.
 - **Neandertales y agua (cap. V, pp. 186-190).** Aridez, costa, acuíferos costeros, Kudaro, Gorham, Vanguard, Moscerini.
 
+## Pistas añadidas en la segunda lectura
+
+- **Hidrógeno y origen de la vida (cap. III, pp. 104-105).** La serpentinización de las chimeneas alcalinas «libera hidrógeno» en sustratos porosos.
+- **Hierro y oxígeno (cap. III p. 105; cap. IV p. 112).** El oxígeno del agua forma primero óxidos de hierro; los océanos no se oxigenan hasta oxidar los sedimentos con hierro.
+- **Cobre, cinc y molibdeno (cap. III p. 106).** Metales traza que llegan a los océanos hace 1600 millones de años.
+- **Huevo amniota (cap. IV pp. 132-133).** Albúmina como «reservorio de agua»; cáscara de carbonato cálcico.
+- **Memoria del agua (cap. V p. 176).** «Un aumento progresivo de la capacidad craneal que les permitiera recordar los lugares donde se encontraban las fuentes de agua» (sugerencia, sin prueba directa).
+- **Navegación y lenguaje (cap. V p. 182; p. 199).** Balsas hacia Flores y Australia; algunos autores proponen lenguaje rudimentario en *H. erectus*.
+- **Manantiales submarinos (cap. V pp. 188, 196).** Acuíferos costeros que brotaban en la plataforma emergida al bajar el mar.
+
 ## Por leer, por orden de interés
 
-1. Cap. V, págs. 160-183 y 191-217 (Mioceno, australopitecos, primeros humanos, *Homo ergaster*, Asia, *sapiens*).
-2. Cap. IV, LUCA y oxígeno (p. 110) y el huevo amniota (p. 132).
-3. Cap. III, «El planeta del agua y de la vida» (pp. 99-107).
-4. Cap. IX, enfoque de la vulnerabilidad (pp. 318-326) y cap. VIII, «La humanidad modifica el ciclo del agua» (pp. 283-290).
-5. Cap. I, págs. 15-19 («El descubrimiento del planeta azul») y prólogo de Spier.
+1. Cap. IX, enfoque de la vulnerabilidad (pp. 318-326) y cap. VIII, «La humanidad modifica el ciclo del agua» (pp. 283-290).
+2. Cap. V, págs. 160-170 (Mioceno y último ancestro común) y 205-217 (Oceanía remota).
+3. Cap. IV, págs. 113-131 y 134-155 (eucariotas, animales, primates).
+4. Cap. VII (pesca, animales acuáticos medicinales) y cap. X (Oviedo).
+5. Cap. I, págs. 15-19 y prólogo de Spier.
