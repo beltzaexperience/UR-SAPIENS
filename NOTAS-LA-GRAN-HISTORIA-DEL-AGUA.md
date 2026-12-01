@@ -21,7 +21,7 @@
 | VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | no | no |
 | VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | págs. 283-290 | II, «Amargura y dulzura» (Plinio); III, «Del vertido al estado ecológico…» |
 | IX | Rosario González Arias y Ana Gabriel Fernández Saavedra, «Agua, desastres y género» | 305-333 | págs. 305-321 | III, «Carga, riesgo y poder…» |
-| X | A. García Álvarez-Busto, L. Valdeón Menéndez y C. García-Hernández, «La pequeña gran historia de Oviedo y el agua» | 335-372 | no | no |
+| X | A. García Álvarez-Busto, L. Valdeón Menéndez y C. García-Hernández, «La pequeña gran historia de Oviedo y el agua» | 335-372 | págs. 356-367 | III, «Oviedo, ciudad sin río…» |
 
 ## Pistas ya vistas, con página
 
@@ -49,5 +49,5 @@
 1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, págs. 271-283 y 290-303 (ciclo natural, cuencas, especies introducidas, orientaciones didácticas).
 2. Cap. V, págs. 160-170 (Mioceno y último ancestro común) y 205-217 (Oceanía remota).
 3. Cap. IV, págs. 113-131 y 134-155 (eucariotas, animales, primates).
-4. Cap. VII (pesca, animales acuáticos medicinales) y cap. X (Oviedo).
+4. Cap. VII (pesca, animales acuáticos medicinales) y cap. X, págs. 335-355 (geología) y 367-372 (siglos XVII-XX).
 5. Cap. I, págs. 15-19.
