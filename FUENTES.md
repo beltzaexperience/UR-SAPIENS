@@ -420,11 +420,7 @@ Pendiente de abrir: el capítulo 2 de Lewis, Pellicer, Weijers; el DLE de «escr
 | Wikipedia, «Norns», «Verðandi», «Wyrd» (extractos de búsqueda; página sin leer) | RESUMEN | — | NATURFILOSOFÍA I (B.2), glosa «Las nornas y la Fuente de Urðr» (etimología de *Urðr*, *Verðandi*, *Skuld*) |
 | Euskaltzaindia, *Euskaltzaindiaren Hiztegia* (EH), entrada *ur*, y nota de uso «ur gazi, ur geza» (euskaltzaindia.eus; texto pegado por Luis el 25/11/26, en castellano; sin la línea de definición) | ABIERTA (final de la entrada y nota de uso) | — | NATURFILOSOFÍA II (B.5), glosa «Euskaltzaindia, ur» |
 | Roy Wilkinson, cap. «La guerra entre los Ases y los Vanes» (pp. 49-50 y 52), diapositivas «Mitología nórdica» y Pálsson (*Acta Poética* 16, pp. 40-41 y 48-49) | ABIERTOS (esos pasajes) | pp. 49-50, 52 | NATURFILOSOFÍA II (B.7), párrafo y glosa «Ases y Vanes» |
-
-
-
-
-
-
-
-
+| Nerys Williams, reseña de Michael Linden y Andreas Maercker (eds.), *Embitterment: Societal, Psychological, and Clinical Perspectives* (Springer Wien, 2011), *Occupational Medicine* 62 (2012), pp. 312-313 (`Embitterment_Societal_Psychological_and_Clinical_P.pdf`, 2 págs.) | ABIERTO (las dos páginas; el libro reseñado no se ha leído). El diagnóstico de 2003 y su discusión proceden de resúmenes del buscador (Wikipedia, *Psychiatric Services* 2007), páginas sin leer | pp. 312-313 | NATURETIMOLOGÍA II, «Amargura y dulzura», glosa «Linden y Maercker: la amargura como cuadro clínico» |
+| Defensoría del Pueblo (Perú), *Conflictos sociales y recursos hídricos*, Informe de Adjuntía n.º 001-2015-DP/APCSG (Lima, noviembre de 2015) (`IA-Conflictos-por-Recursos-Hidricos.pdf`, 153 págs.) | ABIERTO (presentación, resumen y cifras principales y conclusiones; capítulos de casos, sin leer) | resumen, conclusiones | NATURETIMOLOGÍA II, «Amargura y dulzura», glosa «Defensoría del Pueblo de Perú: conflictos por el agua» |
+| Instituto Danés contra la Tortura (Dignity), *Fact Sheet Collection, Health #10: Deprivation of Water* (septiembre de 2018) (`deprivation-of-water-factsheet-english.pdf`, 2 págs.) | ABIERTO (completo) | pp. 1-2 | NATURETIMOLOGÍA III, «Dictadura: dictar sobre el agua», glosa «Dignity: la privación de agua» |
+| Núria Vidal de Llobatera, «La problemática del agua…», *La revolución por la vida – Agua* (2004) (`027_Vidal_2004.pdf`, 20 págs.) | ABIERTO (pasajes sobre privatización y Yakarta; el resto, hojeado). Texto de un movimiento social: contratos y cifras sin contrastar con otra fuente | pasajes sobre Yakarta | NATURETIMOLOGÍA III, «Dictadura: dictar sobre el agua», glosa «Vidal de Llobatera: Yakarta y el Foro de Nueva Delhi» |
