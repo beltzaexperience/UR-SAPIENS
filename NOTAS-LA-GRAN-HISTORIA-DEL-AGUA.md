@@ -15,8 +15,8 @@
 | I | Armando Menéndez Viso, «El significado del agua en la gran historia» | 15-47 | págs. 20-47 enteras; 15-19 no | III, «Agua: del elemento al compuesto» |
 | II | J. González-Nuevo y L. Bonavera, «El origen del agua en el universo y en la Tierra» | 49-87 | entero | III, «Del Big Bang a la gota…» |
 | III | Olga García Moreno, «El agua en la Tierra» | 89-107 | págs. 99-107 | III, «Del agua a la vida…» |
-| IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | págs. 109-113 y 132-134 | III, «Del agua a la vida…» |
-| V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-204 (parcial) | III, «Agua y cerebro…» |
+| IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | págs. 109-113, 132-134 y 139-148 | III, «Del agua a la vida…» |
+| V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-208 | III, «Agua y cerebro…» |
 | VI | Marco de la Rasilla Vives, «La prehistoria y el agua» | 219-241 | entero | III, «Cueva, gota y nombre…» |
 | VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | págs. 243-259 | III, «Fuego» (saín) y «El agua como moneda y como botica» |
 | VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | págs. 283-290 | II, «Amargura y dulzura» (Plinio); III, «Del vertido al estado ecológico…» |
@@ -44,10 +44,17 @@
 - **Navegación y lenguaje (cap. V p. 182; p. 199).** Balsas hacia Flores y Australia; algunos autores proponen lenguaje rudimentario en *H. erectus*.
 - **Manantiales submarinos (cap. V pp. 188, 196).** Acuíferos costeros que brotaban en la plataforma emergida al bajar el mar.
 
+## Pistas añadidas en la tercera lectura
+
+- **Retorno al agua (cap. IV, pp. 139-144).** Mamíferos: al menos siete linajes, cinco vivos; cetáceos y sirenios hace unos 50 Ma; pingüinos; fanerógamas marinas (60 especies, de plantas terrestres que reconquistaron el océano hace 100-70 Ma).
+- **Primates y balsas naturales (cap. IV, pp. 146-147).** Los platirrinos cruzan el Atlántico; los primeros simios salen de África por la «autopista terrestre».
+- **Poblamiento por mar (cap. V, pp. 203-207).** Monte Verde (14 600 años, subida súbita del nivel freático), «autopista de algas», Oceanía remota y canoa de doble casco; conclusión del capítulo sobre agua y esperanza.
+- **Saín y cauries (cap. VII, pp. 247-248).** Aceite de ballena para lámparas, primera moneda, peces símbolo en Egipto.
+- **Oviedo (cap. X, pp. 356-365).** Ración de agua por concesión (1354), caños de plomo, manantiales de falla en el Naranco.
+
 ## Por leer, por orden de interés
 
-1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, págs. 271-283 y 290-303 (ciclo natural, cuencas, especies introducidas, orientaciones didácticas).
-2. Cap. V, págs. 160-170 (Mioceno y último ancestro común) y 205-217 (Oceanía remota).
-3. Cap. IV, págs. 113-131 y 134-155 (eucariotas, animales, primates).
-4. Cap. VII, págs. 259-269 (moluscos, ascidias, poliquetos) y cap. X, págs. 335-355 (geología) y 367-372 (siglos XVII-XX).
-5. Cap. I, págs. 15-19.
+1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, págs. 271-283 y 290-303.
+2. Cap. IV, págs. 113-131 (eucariotas, animales, plantas terrestres, anfibios) y cap. V, págs. 160-170 (Mioceno y último ancestro común).
+3. Cap. VII, págs. 259-269 (moluscos, ascidias, poliquetos) y cap. X, págs. 335-355 y 367-372.
+4. Cap. I, págs. 15-19.
