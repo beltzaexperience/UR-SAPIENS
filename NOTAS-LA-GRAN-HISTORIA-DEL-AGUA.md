@@ -52,6 +52,48 @@
 - **Saín y cauries (cap. VII, pp. 247-248).** Aceite de ballena para lámparas, primera moneda, peces símbolo en Egipto.
 - **Oviedo (cap. X, pp. 356-365).** Ración de agua por concesión (1354), caños de plomo, manantiales de falla en el Naranco.
 
+## Estado final de lectura (2/12/2026)
+
+Leído entero: prólogo; cap. I (págs. 15-47); cap. II; cap. VI; cap. IX (págs. 305-333); cap. V (págs. 157-208, con saltos en 160-170 y 183-191). Leído en parte: cap. III (89-107), cap. IV (109-148; 113-131 hojeado), cap. VII (243-259; 259-269 hojeado), cap. VIII (271-293 hojeado, 283-290 leído), cap. X (336-373; 337-355, geología, hojeado). Sin leer: referencias bibliográficas de cada capítulo y las págs. 290-303 del cap. VIII (orientaciones didácticas).
+
+## Mapa de aplicación a otros apartados de NATURA (no a III)
+
+Entre paréntesis, páginas impresas. «Falta» = no está en `urtz.html`; «ya hay» = el manuscrito lo cubre con otra fuente.
+
+**UMBRAL · El agua es vida.** Apolo VIII, 24/12/1968: «desde lejos, nuestro mundo no era más que agua» (16). Isidoro, *Etimologías* XIII, 12: «dos elementos fundamentalísimos para la vida humana: el fuego y el agua» (16). Falta.
+
+**NATURFILOLOGÍA I.**
+- *Lingüística cognitiva:* lista de metáforas del agua, «fuentes de energía, mares de dudas, ríos de tinta, lagunas de ignorancia, lluvias de ideas, corrientes ideológicas, mareas humanas, tormentas políticas» y «el pensamiento humano no puede darse sin el agua […] porque organiza en gran medida nuestras ideas e imágenes» (18). Falta.
+- *Origen del lenguaje:* *Homo erectus* y la navegación como posible origen de un lenguaje rudimentario (V, 182); referencia Barham y Everett 2021, «Semiotics and the origin of language in the Lower Palaeolithic». Falta.
+
+**NATURFILOLOGÍA II.**
+- *Semántica e historia del uso:* «el significado del agua cambia con el lugar y con el tiempo»; pregunta «insaturada» (17); agua abstracta y agua concreta con nombres propios (17, 39-40). Falta.
+- *Semiótica:* nombres motivados de la química, *gas* < *cháos*, *flogisto* < *phlogistós*, *hidro-geno* (27-33); «agua (deformado como *aba*) está siempre entre las primeras palabras» (16). Falta.
+
+**NATURETIMOLOGÍA I.** *agua* < *\*akwā*, *hýdōr* < *\*wed-*, *Guad-* < *wadi* (VI, 234): ya hay. Falta El Sidrón < *situlum* (VI, 234-235).
+
+**NATURETIMOLOGÍA II.**
+- *Abrir, abertura y grieta:* manantiales de Oviedo en cabalgamientos y fallas del Naranco (X, 364); el túnel del Fontán siguiendo la falla (X, 368). Hoy en III.
+- *Escritura y lectura:* espeleotemas y calcita que cubre las grafías, datación por uranio-torio (VI, 228-231). Hoy en III.
+- *Finura:* ríos como límites, «el Rubicón, el Rin o la laguna Estigia son límites de un mundo y puertas de otros» (40). Falta.
+- *Basura:* el Fontán, charca de basuras y heces; prohibición de lavar tripas en las fuentes (X, 363, 365). Minamata (VIII, 287). Hoy en III.
+- *Locura, ninfas y sed:* tres días sin beber (V, 158); fascinación de primates por el agua y «relación religiosa» (Harrod 2014) (I, 18); mujeres que limitan lo que beben tras una inundación (IX, 317). Falta.
+- *Burdo y burdel:* lavado de tripas y mataderos en la fuente de la Regla (X, 370). Débil.
+
+**NATURFILOSOFÍA I.**
+- *Filosofía antigua / Phýsis:* Tales y Aristóteles, *Metafísica* I, 3, 983b; Empédocles; Heráclito y el río; Leucipo y Demócrito; *hypokeímenon* (I, 20-24). En el manuscrito no figura Heráclito y Tales y Empédocles solo están en III. Falta.
+- *Teología:* Génesis 1, 1-2 y Corán 21, 30, «el agua informe precede al mundo ordenado» (I, 21-22); Isidoro, aguas que «limpian los pecados» (16). Falta.
+
+**NATURFILOSOFÍA II.**
+- *Filosofía moderna:* de Van Helmont a Lavoisier, el flogisto y el cambio de paradigma (I, 25-34). Hoy en III.
+- *Naturaleza como agente:* río Whanganui con personalidad jurídica en 2017 y el Mar Menor (I, 40). Ya hay con otras fuentes.
+- *Epistemología, cuándo una coincidencia significa algo:* Warltire y Macquer ven formarse el agua y no concluyen (I, 32); la datación por uranio-torio y la «fe en el método» (VI, 230); la hipótesis del simio acuático, «incómodo silencio» y exclusión de los manuales (V, 166). Falta, y es el mejor encaje.
+- *Estética y metáfora:* Clara Janés, «Ciencia natural»: «Sabia es la piedra […] Espera a desmembrarse ya en desierto / y por fuerza amorosa / arrancar a las aguas / la condición de rosa» (I, 36); *Anábasis*, «¡El mar, el mar!» (I, 40-42); Jobim, «Águas de março». Falta.
+- *Política del pensamiento:* «recurso hídrico» como concepto que «ha llegado a obliterar las demás» dimensiones del agua (I, 38); 44 normas estatales sobre el agua (I, 39); desigualdad de género en la gestión (IX, 313-314); Decenio del Agua 2005-2015 sin la palabra «género» (IX, 329). Falta.
+- *Estado, nación y lengua / Filología, Oriente y quién habla:* el libro se declara escrito «desde la cultura occidental, más concretamente europea, española y académica» (I, 19). Falta.
+
+**Observación de estructura.** III tiene ya 18 secciones y unas 21.800 palabras, mucho más que cualquier otra pieza de NATURA. Varias de sus secciones nuevas se leen mejor en otro sitio (por ejemplo, «Agua y cerebro» y «Cueva, gota y nombre» en NATURFILOLOGÍA I o II).
+
 ## Por leer, por orden de interés
 
 1. Cap. IX, págs. 321-333 (enfoque de las capacidades y agenda internacional) y cap. VIII, págs. 271-283 y 290-303.
