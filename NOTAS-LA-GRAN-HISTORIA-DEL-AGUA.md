@@ -14,9 +14,9 @@
 | Prólogo | Fred Spier, «La importancia del agua» | 11-14 | entero | III, «Altura y manantial» |
 | I | Armando Menéndez Viso, «El significado del agua en la gran historia» | 15-47 | págs. 20-47 enteras; 15-19 no | III, «Agua: del elemento al compuesto» |
 | II | J. González-Nuevo y L. Bonavera, «El origen del agua en el universo y en la Tierra» | 49-87 | entero | III, «Del Big Bang a la gota…» |
-| III | Olga García Moreno, «El agua en la Tierra» | 89-107 | págs. 99-107 | III, «Del agua a la vida…» |
-| IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | págs. 109-113, 132-134 y 139-148 | III, «Del agua a la vida…» |
-| V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-208 | III, «Agua y cerebro…» |
+| III | Olga García Moreno, «El agua en la Tierra» | 89-107 | págs. 99-107 | NATURCIENCIA I, «Del agua a la vida…» |
+| IV | A. Arias, A. Torralba-Burrial y B. López Martínez, «La vida y el agua» | 109-155 | págs. 109-113, 132-134 y 139-148 | NATURCIENCIA I, «Del agua a la vida…» |
+| V | B. López Martínez y C. Alonso Llamazares, «El significado del agua en la evolución y dispersión de nuestra especie» | 157-217 | págs. 157-160, 170-183 y 191-208 | NATURHISTORIA, «Agua y cerebro…» |
 | VI | Marco de la Rasilla Vives, «La prehistoria y el agua» | 219-241 | entero | III, «Cueva, gota y nombre…» |
 | VII | Andrés Arias Rodríguez, «El agua y la vida: cómo los animales acuáticos cambiaron nuestra historia» | 243-269 | págs. 243-259 | III, «Fuego» (saín) y «El agua como moneda y como botica» |
 | VIII | Antonio Torralba-Burrial, «Ecología acuática y seres humanos» | 271-303 | págs. 283-290 | II, «Amargura y dulzura» (Plinio); III, «Del vertido al estado ecológico…» |
