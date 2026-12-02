@@ -10,6 +10,7 @@ Nota de trabajo, fuera del capítulo. Se abrió el 12/11/2026 por decisión de L
 - **NATURETIMOLOGÍA I** está terminada. **NATURETIMOLOGÍA II** se construye con las etimologías en *-ura* de la Etimología Insurgente (URS y URIM), cruzadas con la entrada del DLE que pega Luis, párrafo a párrafo.
 - Una palabra cada vez («de una en una»). La entrada del DLE manda: lo que no está en ella se marca como lectura del libro o como «de memoria».
 - **Lo que Luis piensa en voz alta es contexto, no contenido (28/11/2026).** Sus reflexiones, tesis y ejemplos orientan a Claude sobre lo que quiere UR en cada apartado. No pasan al texto ni a la glosa como «tesis del autor» ni como cita suya, salvo orden expresa de incluirlos, y Claude no le pide permiso por cada idea: el libro ya refleja lo que Luis quiere reflejar. Se actúa sobre las órdenes y se usa el resto para entender.
+- **Entrega (2/12/2026, por Luis): «Siempre urtz.html».** Al terminar cada cambio en el manuscrito, Claude envía a Luis el `urtz.html` actualizado (con `SendUserFile`), sin que lo pida. Enviarlo no es publicarlo: el HTML solo se publica con su orden (`--html`).
 - El inventario `INVENTARIO-URA-NATURETIMOLOGIA.md` (fichas 0 a 17) queda **congelado**: no se sigue alimentando.
 
 ## 1. Estado del capítulo (12/11/2026)
