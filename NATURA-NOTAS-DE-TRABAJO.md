@@ -3597,3 +3597,17 @@ Luis pide repasar lo hablado e incluir en I y II lo que falta. Se incluye en **I
 - **NATURPOLÍTICA · ESTUDIO DEL GOBIERNO DE LA VIDA** (H): Dictadura; Oviedo, ciudad sin río; Del vertido al estado ecológico; Carga, riesgo y poder.
 Los cuatro títulos nuevos son de trabajo (siguen el patrón *lengua / raíz / pensamiento de la vida*; «gobierno» hace eco de la *natura gubernans* de Lucrecio). Cada pieza nueva abre con **una frase de contradicción** (semántica frente a gramática) para su disciplina, que faltaba en D, E y H (§233). Sin cambio de texto en las secciones salvo la apertura de frases con artículo (norma 38) en Ciencia I e Historia. Glosas renumeradas por pieza (108 entradas: 17, 23, 33, 15 y 20). **Marcador:** +236 palabras (frases nuevas y títulos); espejo 12 piezas; URS 87.
 
+
+## §248 · *La gran historia del agua* repartida por todo NAT (2/12/2026, fase 2)
+
+**Orden de Luis:** el libro va unido a NATURA en cualquiera de las secciones pendientes, no solo en la que se estaba trabajando. **Hecho** (copias `urtz_antes_ph2_*.html`, scripts `/tmp/ur-trabajo/ph2.py` y `ph2b.py`): cada párrafo nuevo lleva su entrada de glosa con cita literal y página; cada entrada se llama una sola vez. Lo que se ha añadido, pieza por pieza:
+- **UMBRAL:** el amanecer terrestre (Apolo VIII, «desde lejos, nuestro mundo no era más que agua»), el efecto perspectiva (García Moreno) y Isidoro, el fuego y el agua. 3 entradas.
+- **NATURFILOLOGÍA I:** las metáforas del agua (lingüística cognitiva). **II:** la pregunta «insaturada» y el símbolo *aba*. 1 y 2 entradas.
+- **NATURETIMOLOGÍA I:** las tres familias de *agua* (*\*akwā*, *\*wed-*, *wadi*), traídas desde Historia. **II:** los ríos como frontera (Rubicón, Rin, Estigia). 1 y 1.
+- **NATURFILOSOFÍA I:** el agua como principio (Tales, Empédocles, *hypokeímenon*) y el agua antes del mundo en el Génesis y el Corán. 2.
+- **NATURFILOSOFÍA II:** Epistemología (Warltire y Macquer, movido desde Ciencia II; el flogisto y el cambio de paradigma de Kuhn); Estética y metáfora (Janés, Jenofonte); Política del pensamiento (el recurso hídrico y sus 44 normas); Filología, Oriente (desde dónde se cuenta el libro). 5.
+- **NATURCIENCIA I:** eucariotas, Castillo de Loki, plantas y semilla (cap. IV). 1. **II:** el primer párrafo de «Agua: del elemento al compuesto» pierde a Tales y Empédocles (pasan a Filosofía I) y conserva *substantia* / *hypokeímenon*.
+- **NATURHISTORIA:** el simio acuático y los pueblos del mar (moken, orang laut, sama-bajau), los primates y el agua; la glosa de El Sidrón queda solo con *situlum*. 4.
+- **NATURPOLÍTICA:** Oviedo y las concesiones (San Pelayo, pajas de agua, Madoz y la cañería de hierro, 1875); las mujeres, Chipko, Narmada, las «viudas de la sequía» y el decenio del agua sin la palabra «género». 4.
+
+**Ultra:** sin alarmas nuevas; las que quedan en Filología I y II, Etimología I y Filosofía I y II son anteriores (Fillmore, Chomsky, Wundt y Jung, el DLE con «alguien», Nietzsche, Lynn White…). La frase de apertura con artículo de Política (36 %) se corrigió a 30 %. **Marcador:** +4.176 palabras, +25.293 caracteres, solo en el espejo (sin piezas nuevas). **Sin hacer** (queda en el mapa de la nota del libro): «Locura, ninfas y sed» en Etimología II (V, 158; IX, 317), Jobim, el río Whanganui con las fuentes del libro y las lecturas pendientes de los capítulos VIII (290-303), IV, VII y X.
