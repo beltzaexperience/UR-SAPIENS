@@ -3727,3 +3727,14 @@ Criterio: la familia A (*-ura* sobre participio) en I a III, la B (sobre adjetiv
 - Arrastres de antes sin resolver: *augetur* en Polibio VI, 56; *agur* < *agurium*; Pisa «I 44, 6» frente a Daetwyler 1,18,6-10; la traducción de Cicerón; Pintura con once o doce compuestos; la entrada *aguada* sin abrir; dos `</details>` sueltos; el posible corte de NATURFILOSOFÍA II; los capítulos de Cabré sin leer; el material ICOMOS-IAU sin usar. Alarma Ultra «alguien» en ETIM I: son dos citas del diccionario, anteriores.
 
 **Marcador:** URS 1.769.995 caracteres, 290.294 palabras, ≈1161 pág.; URSURIM 2.288.670 y 379.591, ≈1518 pág.; TOTAL 2.393.525 y 396.930, ≈1587 pág., 396.926 = el total; TOTAL DEL LIBRO, 377.912 palabras y 1511 páginas; espejo, 89.755 palabras. Ultra: sin alarmas nuevas (las de «alguien» eran dos citas anteriores). check.js: sin errores de glosa.
+
+### 255 bis. Segunda pasada sobre los hojeados (2/12/2026)
+
+Luis dijo «seguimos» y volví a leer, ahora en detalle, tres de los ocho hojeados. Salen cuatro párrafos nuevos (+1.445 palabras, +8.866 caracteres):
+- **NATURCIENCIA II**, tras «La cueva también responde»: la revisión de Díaz-Andreu, García Benito y Mattioli (*La Linde* 5, 2015) dice que la hipótesis de Reznikoff y Dauvois (1988) se está contrastando («corroborar o desmentir», proyecto *Songs of the Caves*) y que ellos miden también en abrigos sin arte «por la necesaria realización de pruebas de control». Es un contrapeso a Reznikoff y deja la resonancia como lectura a contrastar. Los sitios del arte levantino y esquemático están en barrancos.
+- **NATURETIMOLOGÍA III**, «Pintura»: la ficha del Museo Arqueológico Nacional sobre Altamira (1999) pone entre los aglutinantes de las pinturas paleolíticas «agua cargada de calcita». Sin fuente ni método; se dice así en el texto. «Captura y presa»: el Côa se descubrió en el estudio de impacto ambiental de una presa y la discusión de la presa puso en duda la fecha de los grabados (Fernández, seminario UIMP-Pirineos, p. 15).
+- **NATURHISTORIA**, tras Twyfelfontein: Utrilla (valle del Vero, cueva de la Fuente del Trucho, 25.000 BP, p. 16) y Fossati (wadis de Al-Hajar, tortugas marinas en la fase más antigua, p. 14). Los resúmenes no atribuyen nada al agua; el texto lo dice.
+
+Banderas: el libro de resúmenes del seminario no da el año; la autora de la ficha de Altamira es lectura mía del OCR («Gerna Arroyo Lóper»); el nombre de la cueva Fuente del Trucho no se explica en el resumen. Siguen hojeados Álvarez-Morales (Palomas I), el bisonte de Ekain de Munibe 51, Morales-Campos, Shveygert y symbols-ifrao, más el volumen de arXiv; ninguno trae UR.
+
+**Marcador:** URS 1.778.861 caracteres, 291.739 palabras, ≈1166 pág.; URSURIM 2.297.536 y 381.036, ≈1524 pág.; TOTAL 2.402.391 y 398.375, ≈1593 pág., 398.371 = el total; TOTAL DEL LIBRO, 379.357 palabras y 1517 páginas; espejo, 91.200 palabras. Ultra: 0 alarmas nuevas.
