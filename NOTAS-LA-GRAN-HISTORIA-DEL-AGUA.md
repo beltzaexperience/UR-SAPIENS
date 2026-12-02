@@ -100,3 +100,7 @@ Entre paréntesis, páginas impresas. «Falta» = no está en `urtz.html`; «ya 
 2. Cap. IV, págs. 113-131 (eucariotas, animales, plantas terrestres, anfibios) y cap. V, págs. 160-170 (Mioceno y último ancestro común).
 3. Cap. VII, págs. 259-269 (moluscos, ascidias, poliquetos) y cap. X, págs. 335-355 y 367-372.
 4. Cap. I, págs. 15-19.
+
+## Aplicado (2/12/2026)
+
+La reestructura y la fase 2 están registradas en `NATURA-NOTAS-DE-TRABAJO.md` (§247 y §248). Del mapa de arriba ya están en el manuscrito: Umbral (Apolo VIII, Isidoro), Filología I (metáforas), Filología II (insaturada, *aba*), Etimología I (familias de *agua*, El Sidrón queda en Historia), Etimología II (ríos como frontera), Filosofía I (Tales, Empédocles, Génesis y Corán), Filosofía II (Warltire y Macquer, flogisto y Kuhn, Janés, Anábasis, recurso hídrico, posición del libro), Ciencia I (eucariotas, plantas), Historia (simio acuático, pueblos del mar, primates) y Política (Oviedo y las concesiones, mujeres y agenda). **Sigue sin aplicar:** «Locura, ninfas y sed», Jobim, «Burdo y burdel» (débil) y el río Whanganui con las fuentes del libro.
