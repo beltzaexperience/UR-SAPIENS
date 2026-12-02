@@ -93,3 +93,9 @@
 - ***Grieta*:** participio hecho nombre (*crepita*); el DLE da el sentido figurado «dificultad o desacuerdo que amenaza la solidez o unidad de algo»; ejemplo de sus acepciones: «grietas en el suelo y en los muros».
 - ***Ura*:** ver la ficha 14. Para el libro no hay nada que usar todavía: el «debajo» quechua y el «agua» vasca comparten forma, y el Wikcionario no los relaciona.
 
+
+## Nota de la ficha 14 (*ura*, DLE actual) y la ficha 18 (*inauguración*), 2/12/26
+
+- **Ficha 14, completada con el DLE:** *ura*, «Del quechua *úra* "debajo"». 1. f. Argentina y Paraguay: larva de un díptero que excava bajo la piel una larga galería ocasionando graves molestias. 2. f. malsonante, Argentina: vulva y vagina del aparato genital femenino. Remite a la entrada *-ura*. Ya no depende del Wikcionario. En el texto de NATURETIMOLOGÍA I (glosa de *ura*) se añade la segunda acepción.
+- **Ficha 18, *inauguración* (último caso de la lista):** DLE: «Del lat. *inauguratio, -ōnis*». 1. «Acto de inaugurar» (sin.: estreno, apertura; comienzo, inicio; ant.: clausura, cierre). 2. desusado, «exaltación de un soberano al trono». **No es una palabra en *-ura***: *-ción* sobre *inaugurar*, y el UR está dentro de la base *augur*. La *apertura* del DLE da *inauguración* como sinónimo (ficha 9). Pasa a NATURETIMOLOGÍA II, «Inauguración y augur».
+- **Con esto queda cerrada la lista de «Orden previsto»**: el sufijo, pintura, escritura, lectura, cultura, natura, apertura, captura, ruptura, verdura, finura, amargura, basura, locura, dictadura (en NATURPOLÍTICA), altura e inauguración.
