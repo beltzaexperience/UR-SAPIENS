@@ -48,6 +48,8 @@ Diferencia K&S menos Cultura: −0,12 (desviación 0,20; 1 lector a favor de K&S
 
 ---
 
+**Ronda del 03/12/26 (NATURETIMOLOGÍA I a IV y NATURFILOSOFÍA I a III, tres rondas de ocho lectores, cada una con Cultura, K&S y las dos anclas, con el aviso):** ETIM I **3,87** ajustada (3,31 bruta), II **3,77** (3,21), III **3,89** (3,46), IV **3,53** (3,10); FILOSOFÍA I **3,84** (3,24), II **4,14** (3,54), III **4,42** (3,83); α las siete. Cultura 4,52 / 4,42 / 4,75 y K&S 4,14 / 3,91 / 4,35 (R1 / R2 / R3): deriva de ≈0,2 entre rondas; comparar dentro de la misma ronda. ETIM III menos IV +0,36 (8 de 8 a favor de III); FILOSOFÍA en escalera I < II < III (7 de 8 puntúan II sobre I). Criterios por debajo de 3 en casi todas: público, emoción y no especialista; evidencia (4,31 a 4,50) y aporte aguantan; FILOSOFÍA III solo queda por debajo de 3 en no especialista. Deberes ≥4/8 en `INFORME-LECTURA-OCHO-LECTORES-NATURETIMOLOGIA-NATURFILOSOFIA-03-12-26.md`: ETIM IV es un mosaico sin eje (8/8), remisiones a «La Etimología Insurgente» sin situar (II 6/8, III 7/8), huellas de proceso en la glosa de III, geomorfología de II (8/8), latín en paréntesis de FILOSOFÍA I (7/8), Said sin contrapeso en FILOSOFÍA III (6/8). Los lectores señalaron dos defectos mecánicos reales (doble punto tras (16) y «<» de la nota 55 perdido al exportar el texto); corregidos. Nota de método: al exportar texto de lectura, un «<» seguido de cifra se confunde con una etiqueta y rompe la frase.
+
 ## Historial (protocolos hasta el 06/11/26)
 
 
