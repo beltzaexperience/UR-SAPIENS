@@ -3759,3 +3759,15 @@ Banderas: el libro de resúmenes del seminario no da el año; la autora de la fi
 **Banderas:** (a) los resúmenes de NATURFILOSOFÍA I y II del Taller («PARA: NATURFILOSOFÍA…») y las líneas del registro con «a la pieza NATURFILOSOFÍA II» son historia y no se cambian; (b) NATURFILOSOFÍA III no tiene pestaña propia en el Taller; (c) el «Informe de lectura de ocho lectores» futuro debe nombrar las piezas con la numeración nueva.
 
 **Marcador:** +31 palabras, +244 caracteres. URS 1.779.105 caracteres, 291.770 palabras, ≈1167 pág.; URSURIM 2.297.780 y 381.067, ≈1524 pág.; TOTAL 2.402.635 y 398.406, ≈1593 pág., 398.402 = el total; TOTAL DEL LIBRO, 379.388 palabras y 1517 páginas; espejo, 91.231 palabras; el número de piezas no cambia.
+
+## 257. Ocho lectores sobre NATURETIMOLOGÍA I a IV y NATURFILOSOFÍA I a III (3/12/2026)
+
+**Orden de Luis:** «Empezamos a pasar a los lectores por NATURETIMOLOGÍA Y NATURFILOSOFÍA», con el reparto ya hecho (§256) y mi plan de tres rondas aprobado («OK.»). **Hecho:** 24 subagentes nuevos (tres paneles de ocho: ETIM I y II; ETIM III y IV; FILOSOFÍA I, II y III, cada uno con Cultura, K&S, Angostura e Islandia I y el aviso UR/'T', texto con la numeración nueva). Informe completo con salida íntegra: `INFORME-LECTURA-OCHO-LECTORES-NATURETIMOLOGIA-NATURFILOSOFIA-03-12-26.md`. Resultados añadidos a `herramientas/edicion/lectura-rubrica.md`.
+
+**Notas ajustadas (todas α):** ETIM I 3,87 · II 3,77 · III 3,89 · IV 3,53; FILOSOFÍA I 3,84 · II 4,14 · III 4,42. Cultura 4,52 / 4,42 / 4,75 y K&S 4,14 / 3,91 / 4,35 según la ronda: la escala deriva ≈0,2 entre rondas, por eso solo se comparan piezas dentro de la misma ronda.
+
+**Lo que dicen:** (1) ETIM IV es la más baja y los 8 lectores la ponen por debajo de III: mosaico de siete apartados sin eje y cierre sin remate en Burdeos; propuesta a Luis (apertura con eje, cierre del tema Burdeos, cortar el párrafo de Sigourney Weaver y *Alien* que 8/8 llaman forzado), sin aplicar. (2) FILOSOFÍA sube en escalera I < II < III: la partición funciona; la III (política, Grégoire, «lo contra natura es la ley») es lo mejor de las tres. (3) Reparos de forma que no tocan voz ni tesis: remisiones sin contexto a «La Etimología Insurgente…», huellas de proceso en glosa de ETIM III («dle.rae.es no responde desde esta sesión», «no he abierto a D'Ors», «es la ficha 1 del inventario»), latín entre paréntesis en FILOSOFÍA I, contrapeso a Said en FILOSOFÍA III. (4) Decisión de autor, no se toca: cascada de preguntas de ETIM I, *nat-ur-a* y *augur* como lecturas declaradas, párrafos «Para UR…» de FILOSOFÍA I y II.
+
+**Corregido ya (mecánico, sin cambiar palabras):** doble punto tras la llamada (16) de ETIM IV; «(p<0,001)» de la glosa (55) escrito «(p&lt;0,001)» en el HTML. Los lectores veían la (55) rota porque mi exportación a texto quitó «<0,001)…» como si fuera una etiqueta; la página estaba bien. Página comprobada: «errores JS: 4 []».
+
+**Marcador:** sin cambio de palabras; el punto sobrante y el escape no alteran el recuento.
