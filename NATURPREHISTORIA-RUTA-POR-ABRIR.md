@@ -16,7 +16,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 |---|---|---|---|
 | Aurignaciense en el oeste | ≈ 42.000-34.000 | Goyet Q116-1 (≈ 35.000); Isturitz, nivel aurignaciense (Salle Saint-Martin, C4) | Posth 2023; Gelabert 2026 |
 | Gravetiense temprano | ≈ 34.000-29.000 | Linaje **Fournol** en el oeste; **Věstonice** en el centro y sur; mezcla en Isturitz (DATES: 32.450-31.600) | Posth 2023; Gelabert 2026 |
-| **La mujer de Isturitz** | 26.030 ± 220 B.P. sin calibrar (≈ 30.000 cal.) | Fournol con aporte tipo Věstonice | Gelabert 2026 |
+| **La mujer de Isturitz** | 26.030 ± 220 B.P. sin calibrar; **30.850-29.970 cal. B.P.** (preprint 2025) | Fournol con aporte tipo Věstonice (en el preprint: tipo Sungir) | Gelabert 2026; preprint |
 | Crecimiento del hielo | 33,0-26,5 ka | | Clark *et al.* 2009 |
 | **LGM** (último máximo glaciar) | ≈ 26,5-19/20 ka (≈ 7.000 años) | Refugios; Solutrense; Fournol aguanta (Malalmuerzo ≈ 23.000; El Mirón ≈ 22.000) | Clark 2009; Villalba-Mouco 2023; Gelabert 2025 |
 | Magdaleniense | ≈ 21.000-14.000 | Sílex, conchas, signos, arte; Fournol pasa al Magdaleniense; Dama Roja de El Mirón (≈ 18.850) | Posth 2023 |
@@ -29,6 +29,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 ## 1 · Primer lote de PDF (abiertos hoy; enlace directo)
 
 **Isturitz y su ADN**
+- **Recibidos de Luis el 04/12/26 (PDF abiertos y leídos):** Gelabert 2026 publicado (sin suplementarios); preprint bioRxiv 2025 (tres copias idénticas; sin suplementarios); Posth 2023 completo (sin *Supplementary Information*). Resumen en la ficha, §8.
 - Gelabert *et al.* 2026, *Science Advances* 12(43): [PMC13693654](https://pmc.ncbi.nlm.nih.gov/articles/PMC13693654/) · [DOI](https://doi.org/10.1126/sciadv.aeh6128). **Leído (cuerpo).** Suplementarios sin abrir.
 - Preprint del mismo equipo (bioRxiv, 2025): [PPR1092247](https://europepmc.org/article/PPR/PPR1092247) · [DOI](https://doi.org/10.1101/2025.09.26.678744). Título del preprint distinto («Genetic admixture between East and West European Gravettian-associated populations…»); **por comparar con la versión final** (qué cambió).
 - Posth *et al.* 2023, *Nature* 615: [PMC9977688](https://pmc.ncbi.nlm.nih.gov/articles/PMC9977688/). **Leído.**
@@ -67,7 +68,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 3. Qué fue de los neandertales en la región (Pirineos occidentales) y cuánto convivieron.
 
 ### II. La mujer de Isturitz y el encuentro de linajes [C, D]
-4. **Suplementarios de Gelabert 2026** (calibración de la fecha, ADN antiguo, daño, parentesco).
+4. **Suplementarios de Gelabert 2026 y *Supplementary Information* de Posth 2023** (calibración oficial de la fecha —el preprint da 30.850-29.970 cal. B.P.—, daño del ADN, parentesco, ficha de Fournol 85 y de Le Piage II). **Ninguno de los cinco PDF recibidos los trae.**
 5. **El nombre «Fournol»:** localizar la cueva de Fournol (suroeste de Francia según Posth 2023; el departamento, por verificar), su publicación y la etimología (hipótesis sin comprobar: occitano *fornòl*/*fornel*, «hornillo»; no está en el artículo).
 6. **Věstonice y Pavlov** (Chequia): el yacimiento, el agua (el río Dyje/Thaya y los Pálava), las figurillas, la arcilla cocida; **Krems-Wachtberg**, **Paglicci**, **Ostuni** (Italia).
 7. **Flautas de Isturitz:** cuántas, en qué niveles, qué instrumentos (Buisson 1990; Lawson y d'Errico 2002; Isturitz Gravetiense/Magdaleniense). **Comprobar «de las más antiguas»:** de memoria, las flautas más antiguas conocidas están en Suabia (Hohle Fels, Geißenklösterle; ≈ 40.000 años), no en Isturitz, pero **Isturitz es la serie más abundante** y muy larga en el tiempo; verificar con Conard, Malina y Münzel 2009 (*Nature*) y con una revisión de flautas paleolíticas.

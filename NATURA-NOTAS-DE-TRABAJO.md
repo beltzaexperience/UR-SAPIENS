@@ -3955,3 +3955,13 @@ Banderas: el libro de resúmenes del seminario no da el año; la autora de la fi
 **Correcciones a mi documento del 04/12** (queda marcado como superado en esos puntos): principios retirados (UR siempre); «sin autor» matizado; «relatos incompatibles» → ahora se explican con Posth 2023 (el Epigravetiense italiano desplaza al Magdaleniense desde hace ≈14.000 años; la Dama Roja de El Mirón es Fournol más Epigravetiense); el Mirón **sí** es parte del estudio de 2026; la fecha de Isturitz es la cruda, no la calibrada.
 
 **Red:** ampliada con aprobación de Luis (www.science.org, www.biorxiv.org, pmc.ncbi.nlm.nih.gov, europepmc.org, www.ebi.ac.uk, halshs.archives-ouvertes.fr, hal-ephe.archives-ouvertes.fr, hal.science, www.nature.com, www.aranzadi.eus). **Science.org y bioRxiv responden 403 a las descargas automáticas**; la ruta de acceso que funciona es **Europe PMC** (`/rest/<PMCID>/fullTextXML`).
+
+### 263. Cinco PDF de Luis: Posth 2023, preprint y artículo publicado de Gelabert (4/12/2026)
+
+Luis pasó cinco PDF («5 primeros»): Posth *et al.* 2023 completo, tres copias idénticas del preprint de bioRxiv (2025) y Gelabert *et al.* 2026 (*Science Advances*). **Tres documentos distintos; ninguno trae suplementarios.** Resumen en la ficha §8. Lo que cambia:
+- **Fecha calibrada de la mujer de Isturitz (preprint): 30.850-29.970 cal. B.P.**; 26.030 ± 220 B.P. es la cruda. «Hace unos 30.000-31.000 años».
+- **El «componente oriental» del preprint era tipo Sungir (Rusia, 33-31 ka); el artículo publicado lo matiza a «oriental / tipo Věstonice» y añade el pulso fechado (32.450-31.600 cal. B.P., un solo pulso).** Se cita cada versión con su fecha; vale la publicada.
+- **Posth 2023:** el clúster Fournol = Ormesson, La Rochette, Fournol y Serinyà; hermano de Goyet Q116-1; Věstonice = mezcla de Sunghir y de la rama Goyet–Fournol; los Fournol, enterrados en cueva; los Věstonice, con ajuar, adornos y ocre; **Le Piage II (Solutrense, 23 ka) enlaza Fournol con El Mirón: continuidad durante el LGM con genomas** (corrijo mi frase de ayer); Magdaleniense = Fournol + Villabruna.
+- **Fournol Cave está en el SO de Francia** (artículo de 2026); el significado del nombre sigue sin explicarse en estos textos.
+- **Solo NAT**: nada de URS ni de URIM tocado (Luis lo recuerda: hasta nueva orden, solo NAT). Ni `urtz.html` cambia con esta entrega.
+
