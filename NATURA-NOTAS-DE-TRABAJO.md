@@ -3899,3 +3899,14 @@ Banderas: el libro de resúmenes del seminario no da el año; la autora de la fi
 5. «**un gran bisonte, figuras animales**» (Altxerri B) → hasta 2012 se conocía un bisonte; hoy 30 unidades gráficas (bisonte, felino, oso, ¿cabeza de caballo?, puntos, digitaciones, trazos, manchas).
 6. «28.000 años» (Altxerri-Göbekli) → coherente (39.000 − 11.000) si se mantiene la fecha de 2013.
 7. Sin revisar: Chauvet «a 550 km / 36.000 años», Ekain (Zaldei) y el corredor Cantábrico-Aquitania (Chalosse).
+
+### 260. Lectores y clasificaciones: la marca α en las siete piezas leídas el 03/12 (4/12/2026)
+
+**Luis:** «Estábamos en los lectores y las clasificaciones.» Estado al volver de Altxerri:
+- **Leídas y clasificadas** (ocho lectores, método único): UMBRAL, NATURFILOLOGÍA I y II (24/11), todas α y con la marca en el título; NATURETIMOLOGÍA I a IV y NATURFILOSOFÍA I a III (03/12), todas α (ajustadas: 3,87 · 3,77 · 3,89 · 3,53 · 3,84 · 4,14 · 4,42), **sin la marca en el título hasta hoy**.
+- **Sin leer por los lectores:** NATURCIENCIA I y II, NATURHISTORIA y NATURPOLÍTICA.
+- La lectura del 03/12 se hizo **antes** de las nueve decisiones del §258 (cascadas, «Para UR…», glosas, Weaver…). Las notas valen para el texto leído; el texto actual ya no es ese.
+
+**Hecho hoy (mecánico, sin tocar redacción):** la marca **α** (`<b … title="alfa (provisional)">α</b>`, igual que en UMBRAL y NATURFILOLOGÍA) en el título de las siete piezas. Palabras: 0; caracteres: +7. **Marcador:** URS 1.773.905 caracteres; URS+URIM 2.292.580; TOTAL 2.397.435; palabras sin cambio. `errores JS: 4 []`. Copia previa: `urtz_antes_alfa_nat.html`.
+
+**Pendiente de decisión de Luis:** (a) lanzar los lectores sobre NATURCIENCIA I y II (ronda 1) y NATURHISTORIA y NATURPOLÍTICA (ronda 2), 16 lectores nuevos con Cultura, K&S y las dos anclas; (b) si además quiere una relectura de las siete piezas con el texto de después del §258, para comprobar que las decisiones no han bajado ninguna nota.
