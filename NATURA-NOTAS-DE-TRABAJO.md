@@ -3837,3 +3837,21 @@ Banderas: el libro de resúmenes del seminario no da el año; la autora de la fi
 **«La 'T' antes de la letra»:** el bisonte rojo ya no se asigna al Auriñaciense sin condicional («si la cronología auriñaciense se sostiene»), y los 28.000 años hasta Göbekli Tepe pasan a «unos 28.000» con la misma condición.
 
 **Marcador:** las dos piezas son de URIM y cuentan en el libro: +606 palabras, +3.508 caracteres. URIM 519.449 / 89.509 / ≈358; URS+URIM 2.296.081 / 380.808 / ≈1523; TOTAL 2.400.936 / 398.147 / ≈1592; TOTAL DEL LIBRO 379.129 / ≈1516. URS y libro puro sin cambios. `errores JS: 4 []`.
+
+### 259 bis. Altxerri: tres informes nuevos corrigen la primera lectura (4/12/2026)
+
+**Fuentes leídas** (Luis las subió tras §259): Arkeoikuska 12 (2012) y 13 (2013), de Ruiz Redondo, González Sainz y Garate, íntegras; Altuna y Apellániz, *Munibe* 28 (1976), solo las primeras páginas (5-14); el Zephyrus 2010 se subió otra vez (mismo archivo).
+
+**Lo que §259 había retirado y las fuentes devuelven:**
+- La **entrada original sellada** de la galería superior existe: el equipo de 2012 la localizó y el estudio geológico de Eneko Iriarte confirmó la gran antigüedad de su obstrucción. Lo que era de la cueva principal, no de Altxerri B, es el «manto estalagmítico» (Barandiarán halló la entrada natural de la cueva taponada y cubierta de estalagmita, según Altuna y Apellániz 1976). La suposición de 2010 («otra entrada, desconocida») queda superada.
+- **39.000 años**: no son una cifra sin base. Tres fechas de huesos del contexto pictórico (Ua-11144, Ua-11145, Beta-340768; esta última, 39.893-38.840 cal BP a 1σ) más paralelos de estilo y el hundimiento de la entrada llevan al equipo a asignar Altxerri B al Auriñaciense, ca. 39.000 cal BP. Sigue siendo datación **indirecta** (de huesos, no de pigmento) y el libro lo dice así; la reserva de Altuna y Mariezkurrena (2010: no asegurable la contemporaneidad; Magdaleniense medio si el cuerno es un rinoceronte lanudo) queda anotada. En «La 'T'…» se quita el condicional «si la cronología se sostiene».
+- **68 bisontes y demás cifras**: confirmadas por la Tab. 1 de Arkeoikuska 12 (150 unidades gráficas; 68 bisontes, 7 renos, 5 caballos, **4 cabras** —las 6 de la cifra antigua ya no valen—, 4 peces, 3 rebecos…). Se restauran con la fuente. La cifra «centenar» de 2010 era el recuento anterior (119 unidades).
+- **Peces**: hay cuatro (Tab. 1). Luis: el pez plano «me da igual quitarlo»; se retira «platija o lenguado» y su glosa, y quedan los cuatro peces en la lista. **Aia y Roteta se quedan** (decisión de Luis).
+
+**Lo que choca con el relato del descubrimiento (decisión pendiente de Luis):** la monografía de 1976 dice que la cueva se halló en **1956** y las figuras en **1962**, y que Aranzadi, Migliaccio y Vicuña eran **miembros de la Sociedad de Ciencias Aranzadi**; el texto decía «No pertenecían a la Sociedad». Sustituido por: la fuente los da como miembros; la prospección hídrica para la Diputación queda como «otra versión del día». El **28 de octubre de 1962** no figura en lo leído (solo «1962»); se conserva.
+
+**Añadido de las fuentes:** la cantera de la carretera Orio-Ubegun que abrió el orificio de entrada (1956); el valle que nace de la confluencia de dos, uno desde Pagoeta; la costa a más de 6 km al final del Würm; la caliza terciaria con margas por donde se infiltra el agua y la humedad como causa de que las pinturas se hayan borrado; Altxerri B, de uno a treinta unidades gráficas.
+
+**Ultra:** sin alarmas (se quitó el primer subtítulo, se dejaron las llamadas en orden de primera aparición —una por entrada— y se aligeraron los inicios con artículo; «alguien» fuera). `errores JS: 4 []`.
+
+**Marcador:** respecto a §259, +444 palabras, +2.543 caracteres en las dos piezas (URIM, cuentan en el libro): URIM 521.992 / 89.953 / ≈359; URS+URIM 2.298.624 / 381.252 / ≈1525; TOTAL 2.403.479 / 398.591 / ≈1594; TOTAL DEL LIBRO 379.573 / ≈1518. URS y libro puro sin cambios.
