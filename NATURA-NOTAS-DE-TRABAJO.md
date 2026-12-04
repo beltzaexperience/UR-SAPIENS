@@ -3816,3 +3816,24 @@ Banderas: el libro de resúmenes del seminario no da el año; la autora de la fi
 **Quitadas las tres fórmulas «Ninguna acepción…»:** «Ninguna acepción nombra el pozo ni el manantial, y el agua solo entra en dos ejemplos…» (ETIM II), «Ninguna acepción del diccionario de la lengua lo dice» (ETIM III) y «Ninguna acepción dice que en lo alto nace el agua» (ETIM IV), además de la de locura quitada antes. Ya no queda ninguna.
 
 **Marcador (Regla 14):** URS 1.773.898 caracteres / 290.905 palabras / ≈1164 pág. / 90 piezas; URS+URIM 2.292.573 / 380.202 / ≈1521; TOTAL 2.397.428 / 397.541 / ≈1590; TOTAL DEL LIBRO 378.523 palabras; espejo de NATURA 90.384 palabras; libro puro sin cambios (121.068 palabras, ≈484 pág.). `errores JS: 4 []`.
+
+### 259. Altxerri: la pieza de los buscadores de agua y «La 'T' antes de la letra» contrastadas con Altuna y Mariezkurrena (4/12/2026)
+
+**Fuente leída:** Altuna y Mariezkurrena, *Zephyrus* LXV (2010), 65-73 (PDF íntegro). El zip de ScienceDirect no contiene el artículo de González-Sainz et al. 2013 (solo dos páginas editoriales del JHE); esa referencia sigue en RESUMEN.
+
+**Lo que el libro decía y la fuente no sostiene** (retirado, registrado aquí):
+- «bisontes de más de dos metros» en la galería principal → en la principal ninguna figura llega al metro; la figura mayor (3,80 m) es el bisonte rojo de la galería superior.
+- «grabados gigantescos», «glotones» → fuera.
+- «pigmentos de hematita y óxido de manganeso, sin aglutinantes, frotado sobre roca húmeda, fijados por recristalización de calcita durante 39 milenios» → la fuente no lo dice; la costra estalagmítica que cita recubre la vértebra, no el pigmento. Fuera.
+- «datadas en más de 39.000 años» → la pintura no tiene fecha directa. Hay dos fechas de rebeco bajo la figura (34.195 ± 1.235 y 29.940 ± 745 BP, sin calibrar) con contemporaneidad no probada, y la propuesta auriñaciense de 2013 (RESUMEN). Los autores de 2010 hablan de Magdaleniense medio como límite si el motivo corniforme es rinoceronte lanudo. La discrepancia se pone en el texto y el libro «no elige».
+- «galería sellada durante milenios; entrada bajo sedimentos y columna estalagmítica; el siglo XX la reabrió» → la fuente dice que la entrada del artista es desconocida y que hoy se sube por una escala. Reescrito.
+- «roca extremadamente blanda… deslamaría las pinturas», «monitorizado digitalmente» → sin fuente; fuera. Queda «cerrada al público».
+- «Sesenta y ocho bisontes, siete renos, seis cabras, cinco caballos, cuatro peces…» y «entre 14.500 y 11.700 años» → procedían de una conversación con una IA; la fuente da «un centenar de figuras» y «Magdaleniense superior». Fuera las cifras.
+
+**Añadido:** historia de la subida (Barandiarán 1964 no se atreve; Fernández García deja el calco; 1996 escalera del Ayuntamiento; escala fija del Gobierno Vasco), descripción de la sala y de la figura, la vértebra clavada en la grieta (no se pudo fechar), la toponimia de Aia (*ai(a) «cuesta», Salaberri) y las referencias en la glosa. El relato del descubrimiento de 1962 y la nota «Javier Migliaccio es amigo y cliente de Luis» quedan como testimonio de Luis.
+
+**Sin verificar y conservado:** el pez plano de la galería principal (platija o lenguado); la fecha 28/10/1962; «Aia, solar del linaje Roteta»; que Altxerri B sea exactamente la galería superior (las fuentes secundarias lo dicen; Altuna 2010 no usa ese nombre).
+
+**«La 'T' antes de la letra»:** el bisonte rojo ya no se asigna al Auriñaciense sin condicional («si la cronología auriñaciense se sostiene»), y los 28.000 años hasta Göbekli Tepe pasan a «unos 28.000» con la misma condición.
+
+**Marcador:** las dos piezas son de URIM y cuentan en el libro: +606 palabras, +3.508 caracteres. URIM 519.449 / 89.509 / ≈358; URS+URIM 2.296.081 / 380.808 / ≈1523; TOTAL 2.400.936 / 398.147 / ≈1592; TOTAL DEL LIBRO 379.129 / ≈1516. URS y libro puro sin cambios. `errores JS: 4 []`.
