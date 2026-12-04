@@ -3855,3 +3855,17 @@ Banderas: el libro de resúmenes del seminario no da el año; la autora de la fi
 **Ultra:** sin alarmas (se quitó el primer subtítulo, se dejaron las llamadas en orden de primera aparición —una por entrada— y se aligeraron los inicios con artículo; «alguien» fuera). `errores JS: 4 []`.
 
 **Marcador:** respecto a §259, +444 palabras, +2.543 caracteres en las dos piezas (URIM, cuentan en el libro): URIM 521.992 / 89.953 / ≈359; URS+URIM 2.298.624 / 381.252 / ≈1525; TOTAL 2.403.479 / 398.591 / ≈1594; TOTAL DEL LIBRO 379.573 / ≈1518. URS y libro puro sin cambios.
+
+### 259 ter. Altxerri: el relato del descubrimiento de Luis, la página del Gobierno Vasco; dónde están estas piezas (4/12/2026)
+
+**Aclaración de lugar:** las dos piezas tocadas en §259 y §259 bis, «ALTXERRI · LOS BUSCADORES DE AGUA» (○ Prólogo ◦ Euskal Herria) y «LA 'T' ANTES DE LA LETRA» (○ Introducción), son piezas del **libro (URIM)**, no de NAT. Cuentan en el Marcador del libro. Luis preguntó si todo era NAT; no lo era, y quedó por decidir si el material de Altxerri debe subir a NAT (NATURHISTORIA) además o en vez de estar en el libro.
+
+**Decisiones de Luis aplicadas:**
+- «Javier Migliaccio es amigo y cliente de Luis» **fuera del texto**.
+- El relato queda como Luis lo da: tres espeleólogos, uno de ellos Migliaccio, buscaban agua para la Diputación de Gipuzkoa cuando dieron con las pinturas. La obra de 1956 que abrió el orificio no lo contradice (es anterior), y la página del Gobierno Vasco encaja: los tres, de la Sección de Espeleología de Aranzadi, acuden el 28/10/1962 a explorar las simas y ven los trazos negros de un bisonte. En el texto: «Iban, según el relato que recoge este libro, buscando agua para la Diputación…». Se retira solo «No pertenecían a la Sociedad Aranzadi», que las fuentes desmienten, y se mantiene lo demás.
+
+**De la página del Gobierno Vasco, añadido:** la cantera y la voladura de 1956; el nombre de la cueva, tomado del caserío; el 28/10/1962 queda confirmado; «Bien Calificado»; Altxerri A, Magdaleniense superior-final y algo posterior a Ekain; **los peces vuelven**: dos peces planos tipo platija y un pez tipo dorada (animal de litoral y estuario, a ~6 km del mar), con lo que la frase del pez plano de la pieza original queda respaldada; cerrada siempre al público, solo investigadores acreditados.
+
+**Ultra:** sin alarmas. Se corrigió un fallo de mi script (duplicaba los dos primeros párrafos al re-ejecutar, ya resuelto). `errores JS: 4 []`.
+
+**Marcador:** respecto a §259 bis, +184 palabras, +1.201 caracteres (URIM, cuenta en el libro): URIM 523.193 / 90.137 / ≈360; URS+URIM 2.299.825 / 381.436 / ≈1525; TOTAL 2.404.680 / 398.775 / ≈1595; TOTAL DEL LIBRO 379.757 / ≈1519. URS y libro puro sin cambios.
