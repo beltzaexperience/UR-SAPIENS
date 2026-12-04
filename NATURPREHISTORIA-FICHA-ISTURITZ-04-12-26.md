@@ -1,0 +1,94 @@
+# NATURPREHISTORIA · Ficha de Isturitz: la mujer, su ADN y las palabras del vocabulario (04/12/26)
+
+> **Añadido (04/12/26, tras la respuesta de Luis):** Isturitz ya tiene pieza propia en el libro («ISTURITZ · La fuente y el peñasco…», URIM, trasladada de Semillas el 02/10/26) con «80.000 años» de ocupación y la etimología *aizt-ur-itz* / *ithur-itz*, **sin fuente aún**; el sílex de Chalosse (>180 km) está en «LA 'T' ANTES DE LA LETRA · DE EKAIN A GÖBEKLI TEPE». Regla: **UR siempre** (se retiran los dos «principios» de la ficha). La flauta: Isturitz tiene la serie más abundante de flautas de hueso paleolíticas; **las más antiguas conocidas son, de memoria, las de Suabia (≈ 40.000 años)**: por comprobar con PDF. Lista de lo que se abre: `NATURPREHISTORIA-RUTA-POR-ABRIR.md`.
+
+**Qué es.** La respuesta a las preguntas de Luis del 04/12/26 sobre la mujer de Isturitz, hecha **con el artículo abierto y leído entero** (texto principal; los materiales suplementarios no los he podido abrir). Es la primera ficha de la ruta de NATURPREHISTORIA. Luis pregunta: qué son los genomas gravetienses, qué es el linaje Fournol y qué significa, qué es el componente oriental de Věstonice, si «antes del último máximo glaciar» es «durante la glaciación», y cuánto dura el LGM; y quiere toda la información posible de la mujer.
+
+**Fuente principal (ABIERTA, texto completo del cuerpo del artículo, acceso abierto):** Gelabert, P. *et al.* (Pinhasi, R. como autor sénior), «Early Gravettian genomic data from Western Europe reveal population movements before the LGM», *Science Advances* 12 (43), 2026, DOI 10.1126/sciadv.aeh6128; copia abierta: PMC13693654 ([Europe PMC](https://europepmc.org/article/MED/42912983) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13693654)). Texto traído por la API de Europe PMC (`/rest/PMC13693654/fullTextXML`) porque science.org devuelve 403 al lector automático. Cuando abajo digo «el artículo dice» es lectura directa; lo que no consta en el cuerpo del texto (tablas S1 a S29, niveles estratigráficos, calibración) está **SIN ABRIR**.
+
+**Fuentes de contraste abiertas hoy (ABIERTAS):** Posth *et al.* 2023, *Nature* 615, 117-126 (PMC9977688); Villalba-Mouco *et al.* 2023, *Nat. Ecol. Evol.* (Malalmuerzo, PMC10089921); Gelabert *et al.* 2025, *Nat. Commun.* (ADN sedimentario de El Mirón, PMC11696082). Clark *et al.* 2009, *Science* 325 (LGM): solo fragmentos del buscador (RESUMEN).
+
+---
+
+## 1 · La mujer de Isturitz, dato a dato
+
+| Dato | Lo que dice el artículo |
+|---|---|
+| **Quién** | «Gravettian adult female from Isturitz» (mujer adulta). Se le atribuye la fecha de ~30 ka en la discusión («a female from Isturitz Cave (~30 ka)»). |
+| **Qué hueso** | Un **fragmento de hueso largo** («long bone»); ocho bibliotecas genéticas de dos extractos. |
+| **De dónde** | Cueva de Isturitz (País Vasco, suroeste de Francia). El hueso salió en las **excavaciones de los años cincuenta** (las de los Saint-Périer, ver `ESQUEMA…` §6) y estaba depositado en el **Instituto de Paleontología Humana (IPH, París)**. |
+| **Quién lo muestreó** | **Ron Pinhasi, en 2013** (el estudio ha tardado trece años en salir). El hueso se devolvió después al IPH. |
+| **Fecha directa** | **26.030 ± 220 B.P.** (radiocarbono sin calibrar, laboratorio de Oxford, código **OxAX-2616-50**). El artículo y la prensa dicen «unos 30.000 años»: es la fecha **calibrada** (la conversión no figura en el texto leído; **por calibrar y citar**). |
+| **Genética** | Datos «genome-wide» por captura **TWIST** (no secuenciación completa): **454.258 SNP**; contaminación estimada **< 5 %**. Es «el conjunto de datos genómicos más antiguo de un humano moderno en el suroeste de Europa». |
+| **Mitocondrial (línea materna)** | Haplogrupo **M**, el mismo que el feto de Ostuni (Ostuni1b) y su madre (Ostuni1). **M era relativamente común en Europa antes del LGM** (también en Goyet Q116-1) y **casi desaparece después** (Posth 2023 dice que no se ha hallado en europeos posteriores al LGM). |
+| **Aspecto (predicción)** | Con **HIrisPlex-S** se predice **piel oscura, pelo oscuro y ojos marrones**, rasgos típicos del Pleistoceno superior europeo. Es una **predicción estadística**, no una observación. Lo mismo se predice para Chufín, Ostuni1b y El Mirón. (El artículo da este dato en la sección sobre Ostuni1b y remite a la sección S5.) |
+| **Cromosoma Y** | No aplica: es mujer. (El Y de Ostuni1b, varón: linaje C, común en preLGM: Věstonice16, Kostenki14, Goyet Q116-1.) |
+| **Población** | Estima un **tamaño efectivo (Ne) de 235** para la población de la que desciende (160 para la de Ostuni1b), más alto que cualquier otro individuo gravetiense disponible. El artículo sugiere que puede deberse a diversidad geográfica. |
+| **Parentesco** | **Sin evidencia de padres emparentados**: segmentos de homocigosis cortos, salvo un fragmento de más de 20 cM. «Patrón parecido» al de Ostuni1b. |
+| **Con quién se parece** | Es **Fournol en lo esencial** (agrupa con Fournol en MDS y PCA); el individuo **más cercano en el mapa de similitud (f3) es Ormesson** (Cuenca de París, 31.822-29.970 cal B.P.). |
+| **Respecto a Fournol** | «La secuencia de Isturitz es unos **2.000 años más antigua que Fournol**» (29.020-28.450 cal B.P.). Los individuos ibéricos tienen más afinidad con Fournol que con Isturitz, aunque Isturitz está más cerca de Iberia: lo atribuyen a la diferencia de tiempo. |
+| **Dónde estaba antes de ella** | **No hay ningún genoma anterior** en el suroeste de Europa ni de un aurignaciense del suroeste: «la ausencia de cualquier genoma auriñaciense del SO no permite más interpretaciones». |
+
+**Lo que NO sabemos de ella** (importante para el texto): su nombre, su edad al morir, su vida, si viajó, de dónde procede su familia, si fue enterrada. Es un **hueso largo suelto de una excavación de 1950**: no un enterramiento descrito. Los autores lo dicen con otras palabras: lo que miden es **ascendencia heredada**.
+
+---
+
+## 2 · Qué son los «genomas gravetienses»
+
+- «Gravetiense» es una **cultura arqueológica** (≈34.000-25.000 años), no un pueblo: puntas de dorso, estatuillas «venus», adornos, enterramientos, hueso trabajado, flautas. El artículo dice que fue «distintiva y extensa» pero **no homogénea**: se distinguen varios grupos regionales por adornos personales (Baker *et al.* 2024: nueve grupos culturales entre 34.000 y 24.000 años), útiles de piedra y hueso.
+- «Genoma gravetiense» = **datos genéticos de un individuo asociado a un yacimiento gravetiense**. En este estudio **no son genomas completos**: son **cientos de miles de SNP** (variantes de una sola letra) del panel «1240k» (1.233.013 sitios). Isturitz y Ostuni1b son de los de **mayor cobertura** entre los gravetienses (más de 400.000 SNP); Chufín solo ~20.000.
+- **Hay muy pocos:** unos **25 individuos gravetienses** con datos genómicos, repartidos en casi **10.000 años** y toda Europa; los genomas de todo el Paleolítico superior europeo son del orden de cientos (Posth 2023: **356** genomas de cazadores-recolectores, **116** nuevos, de hace 35.000 a 5.000 años).
+- **Las tres muestras nuevas de huesos y dientes más una de sedimento:** Isturitz (mujer, hueso largo); **Chufín** (Cantabria; mujer; un diente; 22.793 ± 116 B.P.; hallado en 2021 por el equipo de Diego Garate; mitocondrial **U8**, igual que Bacho Kiro BK-1653; U8a es raro en Europa actual pero **relativamente frecuente entre los vascos actuales**); **Ostuni1b** (feto varón, hijo probable de la mujer Ostuni1, de unos 27.810-27.430 cal B.P., Santa Maria di Agnano, Ostuni, sur de Italia; Y linaje C; mitocondrial M); y **ADN sedimentario de El Mirón** (nivel 122, solutrense final, ≈22.100-21.730 cal B.P., ≈14.700 SNP humanos tras filtrar, sin huesos humanos: más hombres que mujeres entre los que dejaron ADN).
+
+---
+
+## 3 · El linaje Fournol: qué es y qué significa el nombre
+
+- **Qué es.** Un **«clúster» de ascendencia**: el conjunto de individuos que comparten un mismo perfil genético. Lo definió **Posth *et al.* (2023)** y lo componen los gravetienses del **oeste y suroeste de Europa**: Ormesson, La Rochette, Fournol y dos yacimientos de Serinyà (Mollet III y Reclau Viver, Girona). Está **estrechamente emparentado con el individuo aurignaciense de Goyet Q116-1** (Bélgica, ~35.000 años; Posth lo ve como «linaje hermano»). Es decir: la gente del oeste, en el Gravetiense, **seguía siendo genéticamente «auriñaciense»**, mientras que en el centro y este de Europa (Věstonice) era otra ascendencia.
+- **Cuánto duró.** Según Posth 2023, esta ascendencia **sobrevivió al LGM** en el suroeste (Solutrense: Malalmuerzo, ≈23.000 años; El Mirón, La Riera) y pasó al **Magdaleniense**. Gelabert 2026 añade la evidencia de El Mirón nivel 122 y de Chufín.
+- **De dónde viene el nombre.** Es un **nombre de yacimiento**, como Věstonice: la **cueva de Fournol**, en el suroeste de Francia (el individuo de Fournol es de 29.020-28.450 cal B.P.). El artículo no explica su significado. **Hipótesis a comprobar, DE MEMORIA:** *Fournol* viene del occitano *fornòl/fornel* o francés *fournil*, diminutivo de *forn/four* «horno» (un horno pequeño: un topónimo de cueva o abrigo con forma de horno o de bóveda). **No lo he comprobado en ningún diccionario toponímico.** Queda en la lista: localización exacta de Fournol (comuna y departamento) y su etimología.
+- **Qué hay de nuevo en 2026.** Que **Isturitz**, aunque es Fournol, **no es Fournol puro**: además lleva un aporte emparentado con Věstonice.
+
+---
+
+## 4 · El «componente oriental de Věstonice»: qué es y qué no
+
+- **Věstonice** es el otro gran clúster gravetiense. Se llama por **Dolní Věstonice** (Chequia) y agrupa a los gravetienses del **centro, este y sur** de Europa: Dolní Věstonice, Pavlov, Krems-Wachtberg (Austria), Paglicci y **Ostuni** (Italia). Su ascendencia es una **mezcla**: una parte de un linaje emparentado con **Kostenki14 y Sungir** (oeste de Rusia, 37-34 ka) y otra parte emparentada con Goyet Q116-1 y con Bacho Kiro BK-1653 (Bulgaria). Por eso se le llama «oriental».
+- **Qué detectan en Isturitz.** El artículo lo dice con cautela: Isturitz «**muestra afinidad detectable** con la ascendencia de Věstonice»; el mejor modelo de grafo de admixtura la describe como **«una ascendencia Fournol dominante más un aporte de una población muy emparentada con los ancestros de los individuos de Věstonice»**. Estadísticos clave: f4 con Z = 4,9 (más alelos compartidos con Chequia gravetiense que con Goyet Q116-1) y Z = 3,5 (con Sungir frente a Fournol); con Kostenki14, **no significativo** (Z = 0,6).
+- **Cuándo.** Con el método **DATES**, un **pulso de mezcla entre 32.450 y 31.600 cal B.P.** (≈32.500-31.500), **suponiendo una sola mezcla**. Solo el modelo de Isturitz alcanza significación estadística; Ormesson tiene un rango que solapa pero **no es significativo**.
+- **Dos explicaciones que dan los autores (no una).**
+  1. Hubo **flujo génico real entre poblaciones gravetienses orientales y occidentales** durante el Gravetiense temprano. La apoyan el **arte mueble de Isturitz** (de los más ricos del sur de Europa y muy parecido al de todo el Pirineo y la cornisa) y la idea de Isturitz como **«super sitio» de agregación** (Conkey *et al.* 1980 y otros), «con debate».
+  2. Es un **componente más antiguo**, anterior a Goyet Q116-1, que ya estaba en el oeste con los auriñacienses. Los autores ven dos problemas (la señal falta en los auriñacienses de Bélgica y desaparece en todo el suroeste después de hace 30.000 años: parece **un pulso puntual, no una presencia profunda**).
+- **Qué no se sabe.** **No hay un grupo de Věstonice candidato** a ser la fuente: «descarta un candidato claro»; el ADN **no dice cómo fueron los encuentros** ni si la mujer viajó. Los autores piden más datos, en particular **ADN sedimentario del nivel C4 de la Sala de Saint-Martin de Isturitz** (Protoauriñaciense, Auriñaciense antiguo): «objetivos prometedores».
+- **Conclusión para el libro.** «Componente oriental de Věstonice» significa: **un hilo de ascendencia que hace unos 32.000 años se parece al de la gente del centro y sur de Europa y que llegó al oeste**, por un camino que el artículo no establece. Sirve de **primera hebra material de «los viajes»** de UR: dice que **el oeste (el refugio vasco-aquitano) no estaba aislado del centro**, en una época que **precede al LGM**.
+
+---
+
+## 5 · «Antes del último máximo glaciar»: qué significa y cuánto dura el LGM
+
+- **LGM = Last Glacial Maximum, el Último Máximo Glaciar.** El artículo lo fija en **≈26,5 a 19 mil años**; Posth 2023, **25.000 a 19.000**. **Clark *et al.* 2009** (la referencia clásica; *Science*): casi todas las capas de hielo estaban en su máxima extensión **entre 26,5 y 19-20 ka**; **el crecimiento hasta ese máximo ocurrió entre 33,0 y 26,5 ka**. **No hay fechas únicas:** según el criterio, 29.000-19.000 (Britannica) o 26.000-20.000 (Wikipedia). Es decir: el LGM **dura unos 6.500-7.500 años**.
+- **La mujer de Isturitz** vive hacia **30.000 años (calibrado)**; la mezcla es de hace **32.500-31.500**. Por tanto, **vivió unos 3.500-4.000 años antes de que empezara el LGM, y la mezcla ocurrió unos 5.000-6.000 años antes.** **No «15.000 años antes»**: esa cifra no sale de ningún dato del artículo. (Si la pregunta era la distancia entre la mezcla y el *centro* del LGM, ≈21-22 ka, son unos 10.000 años.)
+- **«Antes del LGM» ¿es «durante la glaciación»?** **Sí, con matiz:** el LGM es el **máximo** de la **última glaciación (el último período glacial, que se suele datar entre hace ≈115.000 y 11.700 años; la cifra de 115.000 no la comprobé hoy)**. Hace 30.000 años ya **hacía frío y los hielos crecían** (33-26,5 ka), pero **no era el pico**. Entonces: la mujer vive **en pleno período glacial, antes de su máximo**. La IA, en `A- NATURE` (L1415), dice «durante la glaciación» y «durante el pico del frío»: lo primero es cierto, **lo segundo no**.
+- **Qué demuestra el artículo para el LGM mismo.** Solo el **ADN sedimentario de El Mirón** (≈22.000 años, en pleno LGM): la ascendencia Fournol **seguía en el suroeste durante el LGM**. Eso es lo que sostiene «contacto durante la glaciación»; **no** la mujer.
+
+---
+
+## 6 · Lo que dice el artículo sobre Isturitz como lugar
+
+- «Un yacimiento reconocido por su excepcional y larga secuencia arqueológica y su **posible papel como localidad de agregación regional**» (refs. Soulier 2013; Normand *et al.* 2007; Pétillon y Cattelain 2022).
+- Su **arte mueble** está «entre los más ricos del sur de Europa y muy parecido a objetos de todo el Pirineo y la cornisa en distintos períodos culturales».
+- Lo sitúan en «el **paso crítico entre la Europa continental y la península ibérica**, en el extremo occidental de los Pirineos».
+- Define «sitios de agregación»: grandes cuevas bien situadas con **ocupación prolongada e intensa por varios grupos** (caza colectiva, intercambio de bienes e información, socialización, **apareamiento**), con **abundante arte mueble**, a menudo junto a arte rupestre, **hogares estructurados**, abundante fauna, alta densidad de artefactos y **visitas repetidas**; todo «**con debate**».
+- Recomiendan estudiar con ADN sedimentario el **nivel C4 de la Sala de Saint-Martin** (Auriñaciense y Protoauriñaciense).
+- **Isturitz y la flauta (tu observación):** no figura en el artículo. De los resúmenes del buscador: la serie de flautas de hueso de Isturitz es **única por su número** y presente en todos los niveles del Paleolítico superior (Buisson 1990; **por abrir**). La «una de las más antiguas del mundo» **no la he comprobado**: hay que abrir la bibliografía de flautas (Conard, Buisson, Münzel).
+
+---
+
+## 7 · Lo que cambia para el plan (correcciones de hoy a mi documento del 04/12)
+
+1. **El Mirón sí es parte de este estudio** (ADN sedimentario del nivel 122). La IA acertaba; yo había dudado. Lo de `A- AZUL POSITIVO` (L425, «ADN del sedimento de El Mirón o Chufín») coincide en lo esencial con este estudio y con Gelabert *et al.* 2025 (*Nat. Commun.*, sedaDNA de El Mirón); en Chufín lo analizado fue un **diente**, no sedimento.
+2. **La fecha de Isturitz es 26.030 ± 220 B.P. sin calibrar**, ≈30.000 calibrada: cuidado en el texto (nunca «30.000 años» sin decir calibrado).
+3. **«Inyección oriental» es una de las dos hipótesis** de los autores, no un hecho.
+4. **«Fournol, descendientes directos de los auriñacienses» es correcto** (Posth 2023: Goyet Q116-1, ~35.000 años) **en el linaje, no en un mismo pueblo.**
+5. El recorrido de Luis (**refugio vasco-aquitano → centro europeo → península itálica**) tiene **su esqueleto genético publicado**: Fournol (oeste) y Věstonice (centro, este y sur; Italia en el cluster de Ostuni y Paglicci); **hacia el LGM**, los linajes del sur de Europa se reemplazan por una dispersión **norte-sur de la ascendencia Epigravetiense** (Posth 2023); **desde hace 14.000 años**, la ascendencia Epigravetiense (Villabruna) se extiende desde el sur y **reemplaza en gran parte el acervo Magdaleniense**; el Magdaleniense del norte de Iberia (la **Dama Roja de El Mirón**, ≈18.850 cal B.P.) resulta de la **fusión de Fournol con la ascendencia epigravetiense italiana**. **Esto contesta, con una cita, la «contradicción» entre las dos charlas**: no era contradicción, eran dos momentos (antes y después de 14.000 años).
+6. **Retiro mis dos «principios propuestos»** (ver notas §262): para el capítulo la regla es **UR siempre**.
