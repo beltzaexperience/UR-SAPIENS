@@ -29,6 +29,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 ## 1 · Primer lote de PDF (abiertos hoy; enlace directo)
 
 **Isturitz y su ADN**
+- **Cuarto lote de Luis, 05/12/26 (leído; ficha §11):** Needham *et al.* 2022 (plaquetas grabadas de Montastruc, fuego y agua; Isturitz solo en una lista).
 - **Tercer lote de Luis, 05/12/26 (leídos; ficha §10):** Davin 2023 (flautas), Garate 2020 (Aitzbitarte, red gravetiense), Pérez-García 2026 (Llonín, Chalosse), Murillo-Barroso 2023 (ámbar), McGrath 2025 (ballena).
 - **Recibidos de Luis el 05/12/26 (PDF abiertos y leídos; ficha §9):** Clark 2009; Fu 2016 (manuscrito de autor); Villalba-Mouco 2023 (Malalmuerzo); Gelabert 2025 (El Mirón); Rathmann 2024 (dientes).
 - **Recibidos de Luis el 04/12/26 (PDF abiertos y leídos):** Gelabert 2026 publicado (sin suplementarios); preprint bioRxiv 2025 (tres copias idénticas; sin suplementarios); Posth 2023 completo (sin *Supplementary Information*). Resumen en la ficha, §8.
@@ -52,7 +53,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 - «Identity and mobility through personal ornaments in Upper Paleolithic Cantabrian hunter-gatherer societies», *PLoS One* 2026: [PMC13245794](https://pmc.ncbi.nlm.nih.gov/articles/PMC13245794/).
 - «Bone aerophones from Eynan-Mallaha (Israel)…», *Sci. Rep.* 2023: [PMC10256695](https://pmc.ncbi.nlm.nih.gov/articles/PMC10256695/) (término de comparación para las flautas de hueso).
 - «Socio-economic dynamics of Magdalenian hunter-gatherers: Functional perspective», *PLoS One* 2022: [PMC9534454](https://pmc.ncbi.nlm.nih.gov/articles/PMC9534454/).
-- «Art by firelight? … Magdalenian engraved plaquettes», *PLoS One* 2022: [PMC9020732](https://pmc.ncbi.nlm.nih.gov/articles/PMC9020732/).
+- «Art by firelight? Using experimental and digital techniques to explore Magdalenian engraved plaquette use at **Montastruc**», *PLoS One* 2022: [PMC9020732](https://pmc.ncbi.nlm.nih.gov/articles/PMC9020732/). **Leído; no es de Isturitz** (ficha §11).
 - «*Homo sapiens* could have hunted with bow and arrow from the onset of the early Upper Palaeolithic in Europe», *iScience* 2026: [PMC12834112](https://pmc.ncbi.nlm.nih.gov/articles/PMC12834112/).
 
 **Isturitz, de pago (referencias reales; no se pueden descargar desde aquí; se piden a Luis o se buscan en HAL)**

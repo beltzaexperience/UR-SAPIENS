@@ -174,3 +174,25 @@ Es decir: el revisor o los autores **matizaron «Sungir» en «oriental / tipo V
 3. **Red gravetiense** Aitzbitarte–Gargas–Cussac–Cosquer–Isturitz: **ya existía en tiempos de la mujer de Isturitz** (la red de signos y de arte mueble es del mismo mundo que el ADN).
 4. **Libro (URIM/URS), solo para nota; no se toca:** una pieza de Semillas dice «Durante el Último Máximo Glacial, hace entre 22.000 y 19.000 años, el nivel del mar estaba 120 metros más bajo»; Clark 2009 da **26,5-19 ka** y **≈130 m** (descenso eustático máximo; en el Cantábrico la cifra local varía). Queda anotado para cuando Luis autorice a ajustar datos.
 
+---
+
+## 11 · Cuarto lote de PDF de Luis (05/12/26): Montastruc, las plaquetas grabadas, el fuego y el agua
+
+**El PDF, leído (texto completo):** Needham, A., Wisher, I., Langley, A., Amy, M. y Little, A. (2022), «Art by firelight? Using experimental and digital techniques to explore Magdalenian engraved plaquette use at Montastruc (France)», *PLoS One* 17(4): e0266146.
+
+**Qué es.** Un estudio de **50 plaquetas de caliza grabadas** (más 4 de otras rocas) del abrigo magdaleniense de **Montastruc** (Bruniquel, Tarn-et-Garonne), excavadas por Peccadeau de l'Isle en 1864 y 1866-1867 y conservadas en el Museo Británico. **No es de Isturitz**: Isturitz solo sale en una lista. Se estudian con microscopía, modelos 3D, realce de color, realidad virtual y **arqueología experimental**. **Montastruc está junto al río Aveyron, bajo un acantilado de caliza de 29 m**; los limos con cantos rojos indican **crecidas del río, quizá con fases de abandono**.
+
+**Lo que concluyen.**
+- **Las plaquetas estuvieron junto a hogares, con poca luz.** Sus señales de calor coinciden con las de réplicas colocadas en círculo alrededor de un fuego pequeño. El fuego, con su luz que se mueve, «hace que las formas grabadas parezcan dinámicas y vivas» (pareidolia). **Los autores subrayan que los resultados son «solo indicativos»** (poco contexto arqueológico).
+- **Usos prácticos de la caliza con fuego** (confirmados por los experimentos): piedras de cocción, «mobiliario de hogar», almacén de calor y, **posiblemente, para calentar agua**. *Matiz de los autores:* la caliza caliente en el agua produce una lechada de cal «no apta para el consumo», pero el agua caliente sirve para otras actividades (no se bebe).
+- **Fechas del abrigo:** una pieza de asta de **12.070 ± 180 B.P. (14.587-13.579 cal. B.P.)** y una punta de azagaya de **13.020 ± 130 B.P. (15.980-15.220 cal. B.P.)**: **Magdaleniense medio-tardío, mucho después de la mujer de Isturitz (≈30.000)**.
+- **Las plaquetas se rompían a propósito en varios yacimientos**, entre ellos **Isturitz** (refs. 38 y 49 del artículo), **Ekain**, Las Caldas, Limeuil, Enlène y Labastide.
+- **Otros usos:** pavimento (Enlène, Gönnersdorf, Roc-la-Tour I, **Tito Bustillo, Las Caldas, Urtiaga**), lámparas de piedra, y junto a hogares (Étiolles, Labastide, La Marche, Mas d'Azil, Limeuil).
+
+**Qué aporta a la ruta (con prudencia).**
+1. **Etapa IV (Magdaleniense):** las plaquetas son **arte mueble de ida y vuelta entre Pirineo y Cantábrico** (Isturitz, Ekain, Urtiaga, Tito Bustillo, Las Caldas) y la **práctica de romperlas** también es común; **lo que no dicen** es que esos objetos viajaran: el artículo no estudia circulación.
+2. **Fuego, agua y piedra juntos** (la caliza se usa para el hogar y, quizá, para calentar agua): **un puente a «UR» pero no una prueba**; no se puede afirmar que fueran «lámparas de agua» ni nada parecido. **Cuidado con la analogía:** el uso para el agua es una posibilidad experimental, sin evidencia en Montastruc.
+3. **Lo que no cierra:** el artículo **no relaciona Montastruc con Isturitz** ni con la mujer del ADN.
+
+**Corrección a mis listas.** En la ruta (§1, «Surgidos de la búsqueda Isturitz») dije «Art by firelight? … Magdalenian engraved plaquettes» sin sitio; ahora está claro: **Montastruc, no Isturitz; Isturitz solo aparece en una lista de yacimientos con plaquetas rotas**.
+
