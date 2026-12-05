@@ -29,6 +29,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 ## 1 · Primer lote de PDF (abiertos hoy; enlace directo)
 
 **Isturitz y su ADN**
+- **Tercer lote de Luis, 05/12/26 (leídos; ficha §10):** Davin 2023 (flautas), Garate 2020 (Aitzbitarte, red gravetiense), Pérez-García 2026 (Llonín, Chalosse), Murillo-Barroso 2023 (ámbar), McGrath 2025 (ballena).
 - **Recibidos de Luis el 05/12/26 (PDF abiertos y leídos; ficha §9):** Clark 2009; Fu 2016 (manuscrito de autor); Villalba-Mouco 2023 (Malalmuerzo); Gelabert 2025 (El Mirón); Rathmann 2024 (dientes).
 - **Recibidos de Luis el 04/12/26 (PDF abiertos y leídos):** Gelabert 2026 publicado (sin suplementarios); preprint bioRxiv 2025 (tres copias idénticas; sin suplementarios); Posth 2023 completo (sin *Supplementary Information*). Resumen en la ficha, §8.
 - Gelabert *et al.* 2026, *Science Advances* 12(43): [PMC13693654](https://pmc.ncbi.nlm.nih.gov/articles/PMC13693654/) · [DOI](https://doi.org/10.1126/sciadv.aeh6128). **Leído (cuerpo).** Suplementarios sin abrir.
@@ -72,7 +73,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 4. **Suplementarios de Gelabert 2026 y *Supplementary Information* de Posth 2023** (calibración oficial de la fecha —el preprint da 30.850-29.970 cal. B.P.—, daño del ADN, parentesco, ficha de Fournol 85 y de Le Piage II). **Ninguno de los cinco PDF recibidos los trae.**
 5. **El nombre «Fournol»:** localizar la cueva de Fournol (suroeste de Francia según Posth 2023; el departamento, por verificar), su publicación y la etimología (hipótesis sin comprobar: occitano *fornòl*/*fornel*, «hornillo»; no está en el artículo).
 6. **Věstonice y Pavlov** (Chequia): el yacimiento, el agua (el río Dyje/Thaya y los Pálava), las figurillas, la arcilla cocida; **Krems-Wachtberg**, **Paglicci**, **Ostuni** (Italia).
-7. **Flautas de Isturitz:** cuántas, en qué niveles, qué instrumentos (Buisson 1990; Lawson y d'Errico 2002; Isturitz Gravetiense/Magdaleniense). **Comprobar «de las más antiguas»:** de memoria, las flautas más antiguas conocidas están en Suabia (Hohle Fels, Geißenklösterle; ≈ 40.000 años), no en Isturitz, pero **Isturitz es la serie más abundante** y muy larga en el tiempo; verificar con Conard, Malina y Münzel 2009 (*Nature*) y con una revisión de flautas paleolíticas.
+7. **Flautas de Isturitz** (**comprobado en Davin 2023: las más antiguas son las de Suabia, ≈40.000 años; Isturitz, aurignaciense y gravetiense, de las más antiguas; faltan edad y número de las de Isturitz: Lawson y d'Errico 2002, Buisson 1990**): cuántas, en qué niveles, qué instrumentos (Buisson 1990; Lawson y d'Errico 2002; Isturitz Gravetiense/Magdaleniense). **Comprobar «de las más antiguas»:** de memoria, las flautas más antiguas conocidas están en Suabia (Hohle Fels, Geißenklösterle; ≈ 40.000 años), no en Isturitz, pero **Isturitz es la serie más abundante** y muy larga en el tiempo; verificar con Conard, Malina y Münzel 2009 (*Nature*) y con una revisión de flautas paleolíticas.
 8. **El arte mueble de Isturitz y su parecido con el centroeuropeo** (propulsores, bastones perforados, adornos) y las comparaciones con Gönnersdorf, Kesslerloch, etc.
 
 ### III. El hielo y los refugios [A, B]
@@ -81,7 +82,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 11. Nivel del mar −120 m, plataforma cantábrica y aquitana, ríos como corredores (Adur, Garona, Dordoña). **Aquí entra el agua: URA.**
 
 ### IV. El Magdaleniense: el sílex, los signos y la flauta [E]
-12. **Sílex de Chalosse** (Audignon, Maastrichtiense; >180 km): Ekain, Aitzbitarte IV, Santimamiñe; flysch costero en sentido inverso. Fuentes citadas por la IA y aún **sin abrir**: Tarriño, Altuna, Foucher, de Beaune; añadir los trabajos de Normand, Sáenz de Buruaga y los de Chalosse de Sonneville-Bordes/Demars. **Puede ser el mejor dato material de la ruta.**
+12. **Sílex de Chalosse** (**Pérez-García 2026: llega hasta El Juyo, Altamira, Tito Bustillo, Llonín, Las Caldas; falta la fuente primaria de los kilómetros**) (Audignon, Maastrichtiense; >180 km): Ekain, Aitzbitarte IV, Santimamiñe; flysch costero en sentido inverso. Fuentes citadas por la IA y aún **sin abrir**: Tarriño, Altuna, Foucher, de Beaune; añadir los trabajos de Normand, Sáenz de Buruaga y los de Chalosse de Sonneville-Bordes/Demars. **Puede ser el mejor dato material de la ruta.**
 13. **Conkey** (agregación, Altamira; Conkey *et al.* 1980, *Curr. Anthropol.* 21) y la bibliografía sobre Isturitz como «super-sitio».
 14. **Petzinger** (*The First Signs*, 2016) y la crítica (Nowell): **el número de signos (26/32/36) no cambia la tesis**: se usa el dato actual con su fuente.
 15. Conchas marinas, dientes de ciervo atravesados, adornos: circulación y fronteras (Baker *et al.* 2024, *Nat. Hum. Behav.*, nueve grupos culturales 34-24 ka; Taborin).
