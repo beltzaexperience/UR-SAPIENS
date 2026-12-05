@@ -18,7 +18,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 | Gravetiense temprano | ≈ 34.000-29.000 | Linaje **Fournol** en el oeste; **Věstonice** en el centro y sur; mezcla en Isturitz (DATES: 32.450-31.600) | Posth 2023; Gelabert 2026 |
 | **La mujer de Isturitz** | 26.030 ± 220 B.P. sin calibrar; **30.850-29.970 cal. B.P.** (preprint 2025) | Fournol con aporte tipo Věstonice (en el preprint: tipo Sungir) | Gelabert 2026; preprint |
 | Crecimiento del hielo | 33,0-26,5 ka | | Clark *et al.* 2009 |
-| **LGM** (último máximo glaciar) | ≈ 26,5-19/20 ka (≈ 7.000 años) | Refugios; Solutrense; Fournol aguanta (Malalmuerzo ≈ 23.000; El Mirón ≈ 22.000) | Clark 2009; Villalba-Mouco 2023; Gelabert 2025 |
+| **LGM** (último máximo glaciar) | 26,5-19 ka (**7.500 años**; Clark 2009) | Refugios; Solutrense; Fournol aguanta (Malalmuerzo ≈ 23.000; El Mirón ≈ 22.000) | Clark 2009; Villalba-Mouco 2023; Gelabert 2025 |
 | Magdaleniense | ≈ 21.000-14.000 | Sílex, conchas, signos, arte; Fournol pasa al Magdaleniense; Dama Roja de El Mirón (≈ 18.850) | Posth 2023 |
 | Epigravetiense / Villabruna | desde ≈ 14.000 | Ascendencia Villabruna (Italia, norte→sur, luego oeste) desplaza gran parte del acervo magdaleniense | Posth 2023; Fu 2016 |
 
@@ -29,6 +29,7 @@ Las siete etapas de la conversación (`A- NATURE`, L1290-1614) **no van en orden
 ## 1 · Primer lote de PDF (abiertos hoy; enlace directo)
 
 **Isturitz y su ADN**
+- **Recibidos de Luis el 05/12/26 (PDF abiertos y leídos; ficha §9):** Clark 2009; Fu 2016 (manuscrito de autor); Villalba-Mouco 2023 (Malalmuerzo); Gelabert 2025 (El Mirón); Rathmann 2024 (dientes).
 - **Recibidos de Luis el 04/12/26 (PDF abiertos y leídos):** Gelabert 2026 publicado (sin suplementarios); preprint bioRxiv 2025 (tres copias idénticas; sin suplementarios); Posth 2023 completo (sin *Supplementary Information*). Resumen en la ficha, §8.
 - Gelabert *et al.* 2026, *Science Advances* 12(43): [PMC13693654](https://pmc.ncbi.nlm.nih.gov/articles/PMC13693654/) · [DOI](https://doi.org/10.1126/sciadv.aeh6128). **Leído (cuerpo).** Suplementarios sin abrir.
 - Preprint del mismo equipo (bioRxiv, 2025): [PPR1092247](https://europepmc.org/article/PPR/PPR1092247) · [DOI](https://doi.org/10.1101/2025.09.26.678744). Título del preprint distinto («Genetic admixture between East and West European Gravettian-associated populations…»); **por comparar con la versión final** (qué cambió).

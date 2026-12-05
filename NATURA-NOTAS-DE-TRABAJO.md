@@ -3965,3 +3965,7 @@ Luis pasó cinco PDF («5 primeros»): Posth *et al.* 2023 completo, tres copias
 - **Fournol Cave está en el SO de Francia** (artículo de 2026); el significado del nombre sigue sin explicarse en estos textos.
 - **Solo NAT**: nada de URS ni de URIM tocado (Luis lo recuerda: hasta nueva orden, solo NAT). Ni `urtz.html` cambia con esta entrega.
 
+### 264. Segundo lote de PDF de Luis (5/12/2026): Clark 2009, Fu 2016, Villalba-Mouco 2023, Gelabert 2025 y Rathmann 2024
+
+Leídos; resumen en la ficha §9. **Corrección mía:** el LGM dura **7.500 años** (26,5-19 ka; Clark), no 7.000; descenso máximo del mar ≈130 m (no 120). Continuidad Fournol → Solutrense → Magdaleniense confirmada por Posth 2023, Villalba-Mouco 2023 y Gelabert 2025; reemplazo epigravetiense desde ≈14 ka (Fu, Posth, Rathmann); Fu 2016 queda **superado en un punto** por Posth 2023 (la rama de Goyet Q116-1 no «reaparece» a los 19 ka: sobrevive como Fournol). Dato aprovechable: el haplogrupo mitocondrial **M** (el de la mujer de Isturitz) desaparece durante el LGM; el arte rupestre de Malalmuerzo se atribuye por estilo al Solutrense. **Solo NAT; no se ha tocado `urtz.html`.**
+

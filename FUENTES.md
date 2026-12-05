@@ -541,9 +541,9 @@ Por decisión de Luis, las glosas y el texto no llevan notas de proceso (tampoco
 
 | Fuente | Estado | Enlace | Para qué |
 |---|---|---|---|
-| Villalba-Mouco, V. *et al.* (2023), Malalmuerzo, *Nat. Ecol. Evol.* | ABIERTO (texto completo vía Europe PMC) | [PMC10089921](https://pmc.ncbi.nlm.nih.gov/articles/PMC10089921/) | Etapa B (movilidad en el LGM, Solutrense del sur de Iberia) |
-| Gelabert, P. *et al.* (2025), sedaDNA de El Mirón, *Nat. Commun.* | ABIERTO (texto completo) | [PMC11696082](https://pmc.ncbi.nlm.nih.gov/articles/PMC11696082/) | Etapa B/E (presencia humana en El Mirón durante el LGM) |
-| Fu, Q. *et al.* (2016), «The genetic history of Ice Age Europe», *Nature* | ABIERTO en Europe PMC, SIN LEER | [PMC4943878](https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/) | Etapas A, E y F (Vestonice16, Villabruna, Magdaleniense) |
+| Villalba-Mouco, V. *et al.* (2023), Malalmuerzo, *Nat. Ecol. Evol.* | ABIERTO (texto completo vía Europe PMC; PDF recibido de Luis el 05/12/26 y leído) | [PMC10089921](https://pmc.ncbi.nlm.nih.gov/articles/PMC10089921/) | Etapa B (movilidad en el LGM, Solutrense del sur de Iberia) |
+| Gelabert, P. *et al.* (2025), sedaDNA de El Mirón, *Nat. Commun.* | ABIERTO (texto completo; PDF recibido de Luis el 05/12/26 y leído) | [PMC11696082](https://pmc.ncbi.nlm.nih.gov/articles/PMC11696082/) | Etapa B/E (presencia humana en El Mirón durante el LGM) |
+| Fu, Q. *et al.* (2016), «The genetic history of Ice Age Europe», *Nature* | ABIERTO (manuscrito de autor, PDF recibido de Luis el 05/12/26 y leído) | [PMC4943878](https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/) | Etapas A, E y F (Vestonice16, Villabruna, Magdaleniense) |
 | McGrath, K. *et al.* (2025), huesos de ballena del golfo de Vizcaya, *Nat. Commun.* 16:4646 | ABIERTO en Europe PMC, SIN LEER | [PMC12117114](https://pmc.ncbi.nlm.nih.gov/articles/PMC12117114/) | Etapa E (circulación costa-interior, Isturitz Magdaleniense) |
-| Rathmann, H. *et al.* (2024), datos dentales, *Sci. Adv.* | ABIERTO en Europe PMC, SIN LEER | [PMC11328903](https://pmc.ncbi.nlm.nih.gov/articles/PMC11328903/) | Etapa D |
-| Clark, P. U. *et al.* (2009), «The Last Glacial Maximum», *Science* 325 | PDF abierto, SIN LEER | [stuff.mit.edu](https://stuff.mit.edu/~heimbach/papers_paleo/science_clark_etal_2009_lgm.pdf) | Cronología del LGM (33,0-26,5 ka crecimiento; 26,5-19/20 ka máximo) |
+| Rathmann, H. *et al.* (2024), datos dentales, *Sci. Adv.* | ABIERTO (PDF recibido de Luis el 05/12/26 y leído) | [PMC11328903](https://pmc.ncbi.nlm.nih.gov/articles/PMC11328903/) | Etapa D |
+| Clark, P. U. *et al.* (2009), «The Last Glacial Maximum», *Science* 325 | ABIERTO (PDF recibido de Luis el 05/12/26 y leído; LGM = 26,5-19 ka, 7.500 años) | [stuff.mit.edu](https://stuff.mit.edu/~heimbach/papers_paleo/science_clark_etal_2009_lgm.pdf) | Cronología del LGM (33,0-26,5 ka crecimiento; 26,5-19/20 ka máximo) |

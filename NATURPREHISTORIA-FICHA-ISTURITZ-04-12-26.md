@@ -121,3 +121,30 @@ Es decir: el revisor o los autores **matizaron «Sungir» en «oriental / tipo V
 - **Magdaleniense:** todos los individuos magdalenienses llevan ascendencia Villabruna respecto a Fournol; los grupos GoyetQ2 y El Mirón se modelan como **mezcla Fournol 85 + Arene Candide 16 (Villabruna)**; datación de esa mezcla hacia 15-13 ka (Datos extendidos 7).
 
 **Lo que sigue pendiente:** suplementarios de Gelabert 2026 y de Posth 2023 (la ficha de las muestras, la calibración exacta y la localización de Fournol); un dato que el preprint y el artículo no dan: **si Isturitz era lugar de paso o de residencia de la mujer** (el ADN no lo dice).
+
+---
+
+## 9 · Segundo lote de PDF de Luis (05/12/26): Clark 2009, Fu 2016, Villalba-Mouco 2023, Gelabert 2025 (El Mirón) y Rathmann 2024
+
+**Los cinco, leídos** (texto del artículo; los suplementarios no vienen): Clark *et al.* 2009, *Science* 325 (6 págs.); Fu *et al.* 2016, *Nature* 534 (manuscrito de autor, 27 págs.); Villalba-Mouco *et al.* 2023, *Nat. Ecol. Evol.* 7 (16 págs.); Gelabert *et al.* 2025, *Nat. Commun.* 16:107 (13 págs.); Rathmann *et al.* 2024, *Sci. Adv.* 10, eadn8129 (16 págs.).
+
+**Corrección de mi cifra sobre el LGM.** Clark 2009 define el LGM por el nivel del mar: **26,5-19,0 ka, «un intervalo de 7.500 años»** (yo dije «unos 7.000»). El crecimiento del hielo va de **33,0 a 26,5 ka**; casi todos los mantos de hielo están en su máximo entre 26,5 y 19-20 ka; el deshielo del hemisferio norte empieza hace **19-20 ka** (un pulso de agua de fusión de ≈10 m, hacia 19 ka) y otro más tarde, la **«MWP-1A» hacia 14,5 ka**. **Descenso eustático máximo ≈130 m** (no 120 como decía la IA). Los glaciares de montaña «estaban cerca de su máximo hacia 30 ka», es decir, **en la época de la mujer de Isturitz el hielo de montaña ya estaba casi en su máximo**. Otros autores varían (Fu 2016: «25.000-19.000»; Villalba-Mouco: «26,6-19»); la **cifra de referencia del libro es Clark: 26,5-19 ka**.
+
+**Fu 2016** (51 genomas, 45.000-7.000 años):
+- Tres clústeres de la época: **«Věstonice» (14 individuos, 34.000-26.000 años, gravetienses)**, **«El Mirón» (6 individuos, 19.000-14.000 años, magdalenienses)** y **«Villabruna» (13 individuos, 14.000-7.000 años)**.
+- **Goyet Q116-1 (≈35.000 años, Bélgica, aurignaciense)** es una rama temprana de la población fundadora europea, «desplazada en una amplia región y reaparecida en el suroeste de Europa durante el LGM, hace ≈19.000 años»: tiene afinidad con individuos que vivieron **más de 15.000 años después**. **Posth 2023 refina esto con Fournol**: la rama no desaparece, sobrevive en el oeste y suroeste (Fournol → Solutrense → Magdaleniense).
+- **No hay conexión genética entre los gravetienses y Mal'ta (Siberia)** a pesar de las «Venus» (figurillas) en ambos: la figurilla no es prueba de parentesco.
+- A partir de ≈14.000 años aparece un componente emparentado con Oriente Próximo en el clúster Villabruna.
+
+**Villalba-Mouco 2023** (Malalmuerzo, Moclín, Granada; individuo solutrense, ≈**23.000 cal. B.P.**, datado directamente):
+- Su ascendencia **conecta a los aurignacienses con los magdalenienses posteriores al LGM**: **Iberia, refugio de la ascendencia occidental anterior al LGM**. **En Italia es distinto**: los individuos anteriores y posteriores al LGM llevan ascendencias diferentes (reemplazo).
+- La cueva de Malalmuerzo es conocida por **arte rupestre atribuido por estilo al Solutrense** (sin estratos solutrenses *in situ*). *(Dato útil para «pinturas y viaje».)*
+- Se observa en la bibliografía que **el haplogrupo mitocondrial M, el de la mujer de Isturitz, desaparece durante el LGM**.
+- Cuadro de contexto: los gravetienses «se retiraron durante el LGM hacia latitudes del sur, Italia y centro-sureste de Europa»; en el suroeste surge el **Solutrense (24-19 ka)**, coincidiendo con el frío del **evento Heinrich 2**.
+
+**Gelabert 2025** (ADN de sedimentos de **El Mirón**, Cantabria; 32 muestras, de >46.000 a 21.000 cal. B.P.): **Gravetiense hacia 31,5 ka; Solutrense 24,5-22 ka; Magdaleniense inicial 21-20,5 ka**; 28 taxones animales, 15 no vistos por la arqueozoología (**hienas en el Magdaleniense**); **tres secuencias mitocondriales humanas en el Solutrense**, que apuntan a **continuidad mitocondrial en Iberia durante el Solutrense/LGM**. Se confirma que el yacimiento estuvo **ocupado de forma continua durante el LGM**.
+
+**Rathmann 2024** (450 dentaduras de 47-7 ka; método de «simulaciones bayesianas»): **recambio de población en el oeste de Europa hacia 28 ka**; **aislamiento en refugios del oeste y del este entre 28 y 14,7 ka**; **cuellos de botella en el LGM**. Menciona el **clúster Fournol (32-21 ka, de España a Francia) y el Věstonice (31-29 ka, de Italia a Chequia)**; una **«barrera ambiental» a 10° E durante el LGM** que separaría a las poblaciones occidentales de las orientales (limitando los contactos); los pueblos magdalenienses se habrían extendido desde el refugio franco-cantábrico (o desde dos refugios); **desde ≈14 ka un linaje epigravetiense se extiende por buena parte de Europa y reemplaza en gran parte a los magdalenienses** (con el calentamiento Bølling-Allerød). *(Ojo: es un método fenotípico dental, no ADN; sus fechas del «recambio a ~28 ka» y del pulso de Isturitz de 32,5-31,5 ka no coinciden del todo, y los autores de cada trabajo lo discuten.)*
+
+**Para la ruta (lo que cierra y lo que abre).** *Cierra:* la **cronología del LGM** y la del **hielo** (Clark); la **continuidad Fournol → Solutrense → Magdaleniense** (Posth 2023, Villalba-Mouco 2023, Gelabert 2025); el **reemplazo epigravetiense** desde ≈14 ka (Fu 2016, Posth 2023, Rathmann 2024). *Abre:* ¿por qué **el haplogrupo M desaparece** y qué significa que lo llevaran Isturitz y Ostuni? ¿qué hay en la «barrera de 10° E» (entre Isturitz y Věstonice) y qué la cruzaba? ¿cómo encaja el **arte rupestre solutrense de Malalmuerzo**?
+
