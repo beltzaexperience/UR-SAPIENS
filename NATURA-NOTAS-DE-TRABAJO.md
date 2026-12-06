@@ -4016,3 +4016,19 @@ Leído; ficha §11. **Montastruc (Bruniquel, Aveyron) no es Isturitz**: Isturitz
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
 
+### 271. NATURPREHISTORIA II: Sikora 2017, Calvo y Arrizabalaga 2020, Foucher 2015 y Villalba-Mouco 2019 (6/12/2026)
+
+**Fuentes nuevas de Luis (el 06/12):** `s12520-020-01231-x.pdf` (Calvo y Arrizabalaga 2020), `texto_completo.pdf` (resultó ser Villalba-Mouco *et al.* 2019, *Curr. Biol.*; no era ninguno de los PDF de Zaguán que esperaba), `eScholarship_UC_item_7vx791kv.pdf` (Sikora *et al.* 2017) y el texto de Foucher 2015 pegado. El ZIP «Cell Press_20261206» (48 MB) trae 34 PDF de *Current Biology*; el único relevante es Villalba-Mouco 2019, ya leído como `texto_completo.pdf`; el resto (neurociencia, biología del desarrollo, etc.) no es de NAT y no se ha tocado.
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 65 glosas, +3.279 palabras, Marcador y FUENTES al día):**
+- «Fournol y Věstonice»: párrafo de Sunghir (Sikora). **Cautela:** la copia que tengo es el *manuscrito enviado*, no el texto impreso de *Science*; cifras (NE ≈ 200-500, 34,6-33,6 ka) pueden variar en la versión publicada. Solo un yacimiento; supone la contemporaneidad de los individuos; **no** se traslada a Isturitz.
+- «Gravetiense»: tres párrafos nuevos. (1) Calvo y Arrizabalaga 2020: territorio económico, criterio de calidad frente a proximidad, asimetría norte-sur, hipótesis tentativa residencial/logístico, fauna de Isturitz IV (reno todo el año; caballo no en verano ni a comienzos del otoño; bisonte, otoño e inicio del invierno). (2) Foucher: porcentajes de Gargas y las dos conclusiones socioeconómicas (contactos constantes, ejes norte-sur y oeste-este, individuos muy móviles). (3) Calvo y Arrizabalaga: sílex trazador, lugares de agregación, «teselas» culturales, Fuente del Trucho (sin prueba directa).
+- «Hielo y refugios»: párrafo de Villalba-Mouco 2019: el individuo de El Mirón (18.700 cal. BP) es mezcla de ascendencia Goyet Q-2 y Villabruna; tres lecturas; «conexión temprana» como cota (*terminus ante quem*). **La identificación con la Dama Roja es mía** (fecha 18.720 en Fu 2016 y 18.700 en Straus y en Villalba-Mouco, más el enterramiento excavado por Straus y González Morales); ninguno de los dos artículos la nombra. Gelabert da 18.850 para la Dama Roja: discrepancia **sin resolver** (¿calibración o muestra?).
+- «De vuelta a Isturitz»: párrafo «¿clanes aislados?» por capas (ADN, dientes, arqueología), con lo que ninguna fuente prueba.
+
+**Correcciones a mi respuesta anterior (§270):** la «fecha límite» de la parte de ADN no es 30.000, y la frase de que el ADN «no muestra aportes de Italia en los solutrenses» no la sostiene ninguna fuente leída: lo que sí dice Posth 2023 es continuidad genética en el suroeste y oeste durante el LGM; lo que dicen Fu y Villalba-Mouco 2019 es que, a 18.700 años, en El Mirón ya hay ascendencia de tipo Villabruna. Eso matiza lo que escribí a Luis («poco flujo medible entre refugios durante el LGM»): hay que decir «continuidad del linaje del oeste, con una mezcla ya presente a su final (cota 18.700)». El lenguaje de «contactos sexuales» sigue sin prueba.
+
+**Pendiente (para Luis):** Posth 2016 (*Curr. Biol.* 26: 827-833), Bortolini 2021 (*Curr. Biol.* 31: 2484-2493), Henry-Gambier *et al.* 2013 (*BSPF* 110), Szmidt *et al.* 2009 (*BSPF* 106). Y Fu 2016 sobre «El Mirón»: aclarar si la muestra es la Dama Roja (suplemento).
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
