@@ -4154,3 +4154,11 @@ Leído; ficha §11. **Montastruc (Bruniquel, Aveyron) no es Isturitz**: Isturitz
 **Pistas pendientes:** material suplementario de Santaniello (S1-S3); Olalde 2019 artículo principal; Mathieson 2018; Allentoft 2024; Bortolini 2021; Jones 2015; Charlton 2022; Naudinot 2017b/2019; Ruiz-Redondo 2022; Bertola 2018; Langlais 2016; Barbaza 2011; Murillo-Barroso 2023 (Cova del Frare); Álvarez-Fernández 2005; Lea 2012; Terradas 2014; Fernández-Eraso 2015; Arrizabalaga e Iriarte-Chiapusso 2020; tesis de Foucher (2004); BHL itempdf/53407; capítulos tecnológicos de Montoya.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 278. NATURPREHISTORIA II: fórmula de conclusión de Luis (6/12/2026)
+
+Luis preguntó si el piece muestra «contactos abundantes» entre el centro de Europa, el norte ibérico-aquitano y la península itálica. Respuesta acordada: **no «abundantes»**. Lo medido son episodios separados por huecos sin datos (genomas, excavación, fechas); los huecos no prueban que el contacto fuera escaso ni abundante, y no se sabe si en ellos hubo contacto continuo. Se retira «oleadas» de la formulación porque sugiere que entre pulsos no pasaba nada. **Integrado:** párrafo nuevo al principio de «De vuelta a Isturitz» (+66 palabras; Marcador al día).
+
+**Pendiente:** Luis dice que los PDF de la lista (Mathieson, Allentoft, Bortolini, Jones, Charlton, Naudinot, Ruiz-Redondo, Bertola, Langlais, Barbaza) ya están enviados; **no aparecen** entre los archivos recibidos (revisados los zips de Cell Press, ScienceDirect 04/12 y 06/12). El zip del 06/12 trae dos artículos de JASREP 76 sin leer más que el resumen: Kot *et al.* 2026 (Pod Oknem, Polonia, Gravetiense tardío 29-27 ka cal BP, sin paralelos cercanos en el centro de Europa; 106171) y Costa *et al.* 2026 (punzones calcolíticos de Lorga de Dine, nordeste de Portugal; 106165). El de Pod Oknem es el que más toca la pregunta sobre el centro de Europa.
+
+**Solo NAT.**
