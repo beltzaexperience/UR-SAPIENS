@@ -4098,3 +4098,25 @@ Leído; ficha §11. **Montastruc (Bruniquel, Aveyron) no es Isturitz**: Isturitz
 **Pistas pendientes:** las del §272 (Charlton 2022, Mathieson 2018, Allentoft 2024, Bortolini 2021, Jones 2015, Scorrano 2022, Ducasse, Olalde 2019, Naudinot, Ruiz-Redondo 2022, Bertola 2018, Langlais 2016, Barbaza 2011); Luis tiene todavía «dos y dos» PDF por subir a archive.org.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 275. NATURPREHISTORIA II: Scorrano 2022 (San Teodoro), Olalde 2019 (suplemento) y Murillo-Barroso 2025 (ámbar) (6/12/2026)
+
+**Fuentes de Luis (el 06/12):** cinco PDF adjuntados directamente: Scorrano *et al.* 2022 (*Commun. Biol.*), el suplemento de Olalde *et al.* 2019 (*Science*), Murillo-Barroso *et al.* 2025 (*Eur. J. Archaeol.*), y dos repetidas: Pérez-García de los Salmones, Cuenca-Solana *et al.* 2026 (Llonín, *PLoS One*; ya era «l1») y Posth *et al.* 2023 (*Nature*; ya usado).
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 91 glosas, 11 apartados, +3.178 palabras; Marcador y FUENTES al día):**
+- **«14.000-12.000»: párrafo nuevo de Scorrano.** San Teodoro (Sicilia, 15.322-14.432 cal. BP): linaje italiano dentro del clúster Villabruna que «se refugió en Italia durante el LGM» y «probablemente» desempeñó un papel clave en el repoblamiento del oeste. Coincide con Breslin en el sentido (Italia → oeste) pero es también inferencia de sus autores; la fecha de 18 ka la toman de trabajos anteriores; rechazan el clado San Teodoro-Villabruna.
+- **«Mesolítico y Neolítico: conchas, valles y genomas»** (el apartado se renombra): dos párrafos nuevos de Olalde (suplemento). Mesolítico ibérico = El Mirón + KO1 (el modelo con Villabruna falla para La Braña y Canes1); Neolítico y Calcolítico = Anatolia_N + El Mirón + KO1; la fuente «El Mirón» no es única en el Neolítico antiguo del nordeste (otros modelos ajustan igual).
+- **Apartado nuevo «Calcolítico y Bronce: el ámbar y la estepa»:** ámbar báltico en el nordeste ibérico desde ≈ 3634-3363 cal. a. C. (18 de 21 cuentas); Pirineo conducto, Ebro frontera; solo una cuenta del norte (Larrate) es báltica; estepa hacia 2500-2000 a. C. con reemplazo completo del cromosoma Y por R1b-M269 (≈ 20 % centro y norte, ≈ 15 % sur); La Paloma no es aziliense; individuo norteafricano calcolítico en Madrid; cierre sobre lo que sigue sin leerse.
+- **«De vuelta a Isturitz»:** una frase de balance más allá de los 12.000 años; ninguna de las fuentes mide el contacto entre el Pirineo vasco y Aquitania.
+
+**Lo que cambia para la pregunta de Luis (20.000 → 3.000):** ahora hay (i) un segundo análisis independiente que sitúa el refugio italiano como origen de la ascendencia del oeste (Scorrano; inferencia, no medida directa del movimiento), (ii) los genomas ibéricos en tres capas (cazadora-recolectora, anatolia, estepa) y (iii) el ámbar como señal de contacto pirenaico en el Calcolítico y el Bronce, pero **ninguna medida directa del contacto entre el Pirineo vasco y Aquitania ni con Italia** en 12.000-3.000.
+
+**Cautelas:**
+- Olalde: solo el suplemento; las cifras son de modelos qpAdm con fuentes proxy (KO1, Germany_Beaker); «KO1» es un individuo centroeuropeo cuya referencia (186) no he consultado; Car1 no tiene fecha directa; el suplemento da los contextos de los dólmenes de Gipuzkoa y Álava (Mandubi Zelaia, Jentillarri, Ondarre, Alto de la Huesera, Las Yurdinas II, El Sotillo), pero no los resultados por individuo. Las fechas son las calibradas por los autores con OxCal 4.2.3/IntCal13.
+- Murillo-Barroso: estudio del nordeste; lo de variscita, sílex de Vaucluse y obsidiana va de segunda mano (Herbaut y Querré 2004, Vaquer y Lea 2011, Lea 2012, Gibaja 2014, Terradas 2014); Ebro «frontera» (ámbar, obsidiana, variscita) y Ebro «vía natural» (conchas, Álvarez Fernández 2008) se contrastan como materiales y épocas distintas, lectura mía; no se menciona Isturitz ni el País Vasco atlántico; la cuenta más antigua (Cova del Frare) viene de otro trabajo de los mismos autores (2023).
+- Scorrano: leídos resumen, resultados de ascendencia y discusión; no leídos dieta, calculus, proteómica ni suplementos; dos individuos de Sicilia no son el oeste de Europa.
+- Posth 2023 y Llonín 2026: repetidas; esta copia de Posth solo extrae texto de dos páginas, y no la he releído.
+
+**Pistas pendientes:** Olalde 2019 artículo principal y tablas por individuo (vascos); Mathieson 2018; Allentoft 2024; Bortolini 2021; Jones 2015; Charlton 2022; Murillo-Barroso *et al.* 2023 (Cova del Frare) y el suplemento S1 del ámbar; Álvarez-Fernández *et al.* 2005 (ámbar cantábrico, *Zephyrus* 58); Lea 2012, Terradas 2014 (obsidiana); Fernández-Eraso *et al.* 2015 (*Quat. Int.* 364: neolitización vasca). Luis tiene todavía otros PDF por subir.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
