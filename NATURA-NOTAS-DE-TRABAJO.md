@@ -4075,3 +4075,26 @@ Leído; ficha §11. **Montastruc (Bruniquel, Aveyron) no es Isturitz**: Isturitz
 **Pistas pendientes (nuevas):** Naudinot *et al.* 2017b y 2019 (azilianización); Ruiz-Redondo *et al.* 2022; Bertola *et al.* 2018 (chert de Umbría-Marcas); Langlais *et al.* 2016; Fat Cheung *et al.* 2014; Barbaza 2011 (Troubat); y los capítulos de yacimiento de la propia tesis.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 274. NATURPREHISTORIA II: Gorrotxategi (Kobie, Anejo 2) y el IV Congreso del Neolítico Peninsular, tomo II (6/12/2026)
+
+**Fuentes de Luis (el 06/12):** archive.org (`kobie-2-anejos-volumen-completo`) y, como la descarga desde aquí quedó bloqueada, los dos PDF adjuntados directamente: `kobie_2_anejos volumen completo.pdf` (Gorrotxategi, 612 págs.; páginas impresas = PDF − 38) y `NEOLÍTICO IBÉRICO.pdf` (tomo II del IV Congreso del Neolítico Peninsular, Alicante, MARQ, 2008; páginas del PDF = impresas).
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 83 glosas, 10 apartados, +2.111 palabras; Marcador y FUENTES al día):**
+- **«Magdaleniense»: párrafo nuevo** con lo que Gorrotxategi recoge de otros autores sobre los paralelos Pirineo-Périgord-Cantábrico (go1-go3): bisontes, espátula-pez, varillas de Isturitz, contornos recortados, rodetes de Llonín y La Viña; y las explicaciones (convergencia, comunidad de creencias, desplazamientos, migraciones estacionales, red tribal, «tejido social entrelazado», rutas de intercambio). Altxerri: personalidad propia y paralelos pirenaicos. Se dice expresamente que son hipótesis ajenas y que el propio Gorrotxategi advierte del sesgo de conservación e investigación.
+- **Apartado nuevo «Mesolítico y Neolítico antiguo: conchas y valles»** (antes de «De vuelta a Isturitz»): *Columbella rustica* (Álvarez Fernández 2008, al1) y boquique (Alday *et al.* 2008, bq1); tercer párrafo que declara hasta dónde llegan las fuentes leídas y que falta la llegada de los primeros agricultores, los genomas y los intercambios posteriores hasta hace 3.000 años.
+- **«De vuelta a Isturitz»:** el balance de contactos añade los paralelos de arte y las conchas, y precisa que las conchas van del Ródano y del Ebro hacia el interior, no hacia Italia.
+
+**Respuesta parcial a «del 20.000 al 3.000»:** con estas fuentes hay contactos documentados (conchas y paralelos artísticos) pero ninguna medición genética ni de procedencia nueva para el 12.000-3.000; el tramo sigue siendo el hueco principal.
+
+**Cautelas:**
+- Gorrotxategi es un estado de la cuestión de finales de los noventa (el PDF no consigna el año); lo que cita de Barandiarán, Fortea, Sieveking, Otte, Apellániz o Utrilla va de segunda mano y no lo he contrastado con los originales.
+- El OCR deja partes ilegibles: el autor de la cita del «Magdaleniense pirenaico» («une forte unité») y parte del texto de la p. 451. Lo marqué en la glosa.
+- Álvarez Fernández: la fecha de las conchas del Tardiglaciar y el dato de El Parco son comunicaciones o referencias del autor; «los grupos costeros las intercambiaban con los del interior» es su interpretación, citada «en prensa».
+- Alday *et al.*: no dicen si sus fechas están calibradas; no se integra ninguna cifra absoluta salvo «último tercio del VI milenio» tal como lo escriben.
+- Boquique y conchas son datos de interior peninsular y de valles; no prueban contacto ultrapirenaico.
+- Sin leer: capítulos de Benta Laperra, Areatza y Santimamiñe de Gorrotxategi; el resto del tomo II del Neolítico (p. ej. Jeunesse, pp. 391-396) y el tomo I.
+
+**Pistas pendientes:** las del §272 (Charlton 2022, Mathieson 2018, Allentoft 2024, Bortolini 2021, Jones 2015, Scorrano 2022, Ducasse, Olalde 2019, Naudinot, Ruiz-Redondo 2022, Bertola 2018, Langlais 2016, Barbaza 2011); Luis tiene todavía «dos y dos» PDF por subir a archive.org.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
