@@ -4162,3 +4162,26 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Pendiente:** Luis dice que los PDF de la lista (Mathieson, Allentoft, Bortolini, Jones, Charlton, Naudinot, Ruiz-Redondo, Bertola, Langlais, Barbaza) ya están enviados; **no aparecen** entre los archivos recibidos (revisados los zips de Cell Press, ScienceDirect 04/12 y 06/12). El zip del 06/12 trae dos artículos de JASREP 76 sin leer más que el resumen: Kot *et al.* 2026 (Pod Oknem, Polonia, Gravetiense tardío 29-27 ka cal BP, sin paralelos cercanos en el centro de Europa; 106171) y Costa *et al.* 2026 (punzones calcolíticos de Lorga de Dine, nordeste de Portugal; 106165). El de Pod Oknem es el que más toca la pregunta sobre el centro de Europa.
 
 **Solo NAT.**
+
+### 279. NATURPREHISTORIA II: Bortolini 2021, Posth 2016, Jones 2015 y Allentoft 2024 (6/12/2026)
+
+**Fuentes de Luis (el 06/12):** de los diez PDF que dice tener, manda los cinco primeros. Llegan: Bortolini 2021 (dentro del zip «Cell Press_20261206»), Posth 2016 y su comentario (zip «Cell Press_20261206 (1)»), Jones 2015 (`ncomms9912.pdf`), Allentoft 2024 (`s41586-023-06865-0.pdf`, 47 MB) y una copia más del suplemento de Olalde (`aav4040_olalde_sm.pdf`, idéntica por md5 a las anteriores). **Mathieson 2018 no llega.** Los zips traen además unos setenta artículos de *Current Biology* sobre neurociencia, plantas y comportamiento animal, sin relación con NAT.
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 104 glosas, 11 apartados, +2102 palabras, +13047 caracteres; Marcador y FUENTES al día):**
+- **«Epigravetiense»: párrafo nuevo de Bortolini.** Tagliente2, varón de 16.980-16.510 cal BP, del clúster Villabruna: la ascendencia balcano-anatolia ya estaba en el norte de Italia hacia 17.000 años, al menos 3 ka antes de lo que se creía y antes del Bølling-Allerød. Dos escenarios (red de refugios con intercambio paso a paso, que los autores dicen no poder probar; o reemplazo, que juzgan más probable); El Mirón (18,7 ka) y Paglicci 71 como apoyo. **Un solo individuo.**
+- **«14.000-12.000»:** Bichon (Jones 2015: varón del Jura suizo, 13.560-13.770 cal BP, 9,5×, WHG) y una frase de matiz: el pulso de 14.200 años (Breslin) fecha la llegada al noroeste, no el origen, porque en el norte de Italia la ascendencia ya estaba hacia 17.000 (lectura mía).
+- **«Hielo y refugios»:** Posth 2016 sustituye a la cita de segunda mano del haplogrupo M: tres cazadores-recolectores de Bélgica y Francia de 35-28 ka; modelo de 55 mitogenomas con continuidad materna a través del LGM y sustitución por otra población de otro refugio hacia 14,5 ka (P = 0,807), leída por los autores como cambio mayor y no reemplazo completo.
+- **«Mesolítico y Neolítico»:** Allentoft: la fuente «del sur de Europa» (nombre «Italy_15000BP_9000BP») explica los cazadores-recolectores de Dinamarca y los primeros de Iberia (Santa Maira, 9.200 años), con un componente magdaleniense menor; el norte ibérico posterior tiene 30-40 % de ascendencia balcánica desde El Mazo (≈ 8.200 BP). Aviso en el texto de que «Italia» es el nombre de una fuente de modelo, no un origen demostrado.
+- **«De vuelta a Isturitz»:** Tagliente entra en el balance (hacia 17.000 años, entre los pulsos de 19.200 y 15.400).
+
+**Lo que cambia para la pregunta de Luis:** el balance por capas no cambia de fondo, pero la cronología de la dirección Italia → oeste se adelanta (ya hacia 17.000 años en el norte de Italia, antes de los 14.200 de Breslin), y Bortolini formula explícitamente la alternativa que ninguna fuente puede resolver aún: intercambio paso a paso en una red de refugios o reemplazo de población. Eso refuerza la redacción prudente de la conclusión (§278): lo medido son episodios y hay huecos sin datos, concretamente los genomas de 27.000-19.000 años que Bortolini pide.
+
+**Cautelas:**
+- Bortolini: sin suplemento; un individuo; su lectura del reemplazo es la que los autores juzgan «más probable», no medida; la relación con El Mirón es suya.
+- Posth 2016: solo mtDNA; modelo de ABC; los autores advierten de que no descartan continuidad genómica; pp. 827-831 leídas, sin suplemento.
+- Allentoft: no he mirado qué genomas componen «Italy_15000BP_9000BP»; solo pp. 301-304 y menciones; los porcentajes del 30-40 % balcánico los toma de Villalba-Mouco 2019 y Olalde 2019 (refs. 11 y 41 del artículo).
+- Jones: solo Bichon; el resto trata del Cáucaso.
+
+**Pistas pendientes:** Mathieson 2018 (no ha llegado); Charlton 2022 (sin DOI comprobado); Naudinot 2017b/2019; Ruiz-Redondo 2022; Bertola 2018; Langlais 2016; Barbaza 2011; Ducasse 2021 y 2012; Murillo-Barroso 2023 (Cova del Frare); Álvarez-Fernández 2005; Foucher 2004 (tesis); Arrizabalaga e Iriarte-Chiapusso 2020; Henry-Gambier 2013; monografía de Isturitz 2017 (HAL); Olalde 2019, artículo principal; Santaniello, suplemento S1-S3; Kot *et al.* 2026 (Pod Oknem) y Costa *et al.* 2026 (Lorga de Dine) del zip de JASREP; el comentario «Palaeogenomics: Mitogenomes and Migrations in Europe’s Past» del zip de Cell Press.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
