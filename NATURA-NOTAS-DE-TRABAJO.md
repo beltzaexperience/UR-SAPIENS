@@ -4346,3 +4346,26 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Pistas pendientes:** Vanhaeren y d’Errico 2006; Briquel y Van Heems 2019 (HAL hal-03815266); Binder *et al.* 2018 y Leppard 2021 sobre el Neolítico del Mediterráneo; Perrin y Manen 2021; Guilaine y Manen 2007; Villalba-Mouco 2019 (sí en NAT); Brunel *et al.* 2020; Rivollat *et al.* 2020 (Pendimoun y Les Bréguières); Catalano *et al.* 2020 (Grotta d’Oriente); Peresani *et al.* 2020; Fat Cheung *et al.* (SPF 2012).
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 286. Posth 2023 en la copia de la editorial: lo que faltaba (7/12/2026)
+
+**Fuentes de Luis (el 07/12):** tres PDF. El **volumen S03 de la SPF** y **Grimaldi 2014** son **repetidos** (mismas obras ya leídas). El tercero es Posth *et al.* 2023, *Nature* 615: 117-126, **copia de la editorial con la paginación de la revista**; es el mismo artículo que ya estaba en NAT (glosas p1-p5), pero con las páginas de la revista y un texto algo distinto en la extracción. Al releerlo vi que varias cifras no estaban en el texto.
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 12 apartados y 147 glosas, +2.378 palabras, +14.134 caracteres; Marcador y FUENTES al día):**
+- **«Epigravetiense»:** párrafo nuevo con los genomas de Pradis 1, Arene Candide 16, San Teodoro 2 y Tagliente 2 mejorado: todos en el clúster Villabruna y cladales; el árbol sigue la geografía y no la edad (Pradis 1, nordeste, el más basal; noroeste, centro y Sicilia, rama derivada; Sicilia, rama propia); diversidad que baja de norte a sur; más de 200 cM de tramos homocigotos cortos en Sicilia y unas 70 personas de tamaño efectivo; recambio mucho anterior a 17 ka; entrada por el nordeste, Balcanes como origen. Glosa pk1.
+- **«Magdaleniense»:** párrafo nuevo con La Marche (18 ka), Pincevent (15 ka) y Maszycka (18-16 ka): ascendencia Fournol mejor fuente que Goyet Q116-1; Villabruna 43 % en El Mirón y 19-29 % en el resto; clúster GoyetQ2 de Francia occidental a Polonia, 18-15 ka; difusión del Magdaleniense con expansiones hacia el norte y el nordeste. **Lectura mía, declarada en el texto:** el eje coincide con la distribución discontinua de las navettes de Sécher (Maszycka, único punto polaco en las dos); es coincidencia de mapas, con fechas que se solapan pero no coinciden, y ninguna de las dos fuentes nombra a la otra. Glosa pk2; además, `{pk2}` en el apartado «De vuelta a Isturitz».
+- **«14.000-12.000»:** párrafo nuevo sobre Oberkassel ≈ 75 % Arene Candide 16 + 25 % Goyet Q-2 (o 90/10 con Fournol 85); homogéneo en el oeste y el centro frente a Iberia con mezclas locales repetidas; haplogrupo Y C hasta el Mesolítico ibérico; vía por el lado occidental de los Alpes. **Lectura mía, declarada:** Arene Candide es de Liguria (**dato mío, no del artículo**, que solo dice «noroeste de Italia»), el mismo extremo que el corredor del Ródano; separan más de veinte mil años y los autores no nombran el Ródano. Glosa pk3.
+- **«Mesolítico y Neolítico»:** párrafo nuevo con la zona de contacto Oberkassel-Sidelkino: solo Oberkassel en el oeste y el centro de 14 a 8 ka; Sidelkino aparece en Gross Fredenwalde hacia 8 ka (≈10 % después); ya en el norte de Iberia y no en el este de España poco después; coexistencia de cazadores y agricultores sin mezcla durante siglos; Ostorf (≈5,2 ka) como último con mucha ascendencia cazadora. Alusión al calendario de Allentoft, con la salvedad de que no es la misma señal (lectura mía). Glosa pk4.
+
+**Lo que cambia para Luis:**
+1. El eje genético Francia occidental-Polonia del Magdaleniense (18-15 ka) existe y está medido; **lo que no está medido es el sentido concreto de cada contacto ni su relación con las navettes**.
+2. Italia ↔ Pirineo: el mejor proxy de los occidentales de 14 ka es un genoma del noroeste de Italia, pero sale de un modelo estadístico (qpAdm) y no dice por qué ruta.
+3. En Italia el recambio es mucho anterior a 17 ka y el sentido es este-oeste; nada nuevo para el sentido Pirineo-Italia.
+
+**Cautelas:** la frase del tamaño efectivo de Sicilia viene partida por el maquetado en dos columnas y la recompuse; los datos de ROH, de tamaño efectivo y de las proporciones salen de tablas suplementarias que no he leído; «Arene Candide es un yacimiento de Liguria» es dato mío.
+
+**No leído:** métodos y material suplementario de Posth; el apartado de fenotipos (pigmentación, lactasa).
+
+**Pistas pendientes (sin cambios):** Vanhaeren y d'Errico 2006; Van Heems (dialectología etrusca, coexistencia de lenguas, Ensérune, escritura gréco-ibérica); otros capítulos de la SPF 2012 y 2020; Rivollat 2020; Binder 2018; Leppard 2021; Perrin y Manen 2021; Rix 1998 y 2004.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
