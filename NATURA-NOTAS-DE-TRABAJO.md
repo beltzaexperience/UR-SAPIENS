@@ -4214,3 +4214,29 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Pistas pendientes:** Mathieson 2018 (no ha llegado); Charlton 2022; Naudinot 2017b/2019; Ruiz-Redondo 2022; Bertola 2018; Langlais 2016 y 2010; Barbaza 2011; Ducasse 2021 y 2012; Murillo-Barroso 2023 (Cova del Frare); Álvarez-Fernández 2005; Foucher 2004 (tesis); Arrizabalaga e Iriarte-Chiapusso 2020; monografía de Isturitz, otros capítulos (HAL); Olalde 2019, artículo principal; Santaniello, suplemento S1-S3; Kot *et al.* 2026 (Pod Oknem) y Costa *et al.* 2026 (Lorga de Dine); Posth 2016, comentario y suplemento; los otros cinco PDF de Luis.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 281. NATURPREHISTORIA II: Mathieson 2018, Charlton 2022, Naudinot 2019 y Bertola 2018 (7/12/2026)
+
+**Fuentes de Luis (el 07/12):** pegó el texto de PMC de Mathieson 2018 y adjuntó Charlton 2022 (14 págs.), el libro abierto *Palaeolithic Italy* (432 págs., para el capítulo de Bertola, Fontana y Visentin) y Naudinot *et al.* 2019 (*Gallia Préhistoire* 59). Dice que ya me ha enviado todo lo que tenía; los enlaces que di de lo que falta sirvieron para estos cuatro.
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 122 glosas, 11 apartados, +3.758 palabras, +23.054 caracteres; Marcador y FUENTES al día):**
+- **«Epigravetiense»:** párrafo nuevo de Bertola *et al.*: el Gravetiense véneto usa sílex local (<40 km) y no hay datos de 28 a 24 ka; en el máximo glaciar, puestos de caza en las Berici con sílex de Umbría y las Marcas a unos 260 km, ya fabricado; en Tagliente, 17-15 ka, ese sílex con restos de talla en el sitio; y desde 14,5 ka el sílex lejano deja de llegar («regionalización» a <60 km). Comparación mía: el sílex y los genomas no coinciden en fecha ni se explican entre sí; **ninguna fuente lleva a nada hacia el Pirineo.**
+- **«14.000-12.000»:** párrafo nuevo de Charlton (Gough’s Cave y Kendrick’s Cave: dos linajes en Gran Bretaña, Goyet Q2 puro hacia 15 ka y Villabruna puro hacia 13,6 ka, sin mezcla; más recambio en el noroeste que en el suroeste; antecedentes de movimiento este-oeste al norte de los Alpes y de aislamiento de Goyet Q2 en el norte hasta ~14.000); párrafo nuevo de Naudinot (tres inflexiones; Aziliense reciente en los Pirineos hasta mediados del Dryas reciente; Varennes con sílex de Ardèche y una lapa mediterránea; puntas de dorso recto del Jura y los Alpes del Norte próximas a Italia; Ródano como cruce sin frontera estricta; «transformación gradual» frente al recambio genético); y Mathieson (Puertas de Hierro, individuo siciliano WHG, sudeste de Europa como zona de contacto).
+- **«Magdaleniense»:** una frase de eco, de Charlton: canibalismo y copas de cráneo en Gough’s Cave y paralelos magdalenienses en Brillenhöhle, Höhle Fels y Maszycka, junto al tratamiento de los cráneos de Isturitz (Henry-Gambier). Comparación mía, sin ADN de los cráneos de Isturitz.
+
+**Lo que cambia para la pregunta de Luis:**
+1. **Italia ↔ norte de los Alpes ↔ Jura:** Naudinot da, con la arqueología, un eje Ródano-Alpes de circulación hacia 12.900-11.700 años, con puntas próximas a las de Italia. No muestra gente, y sus autores contraponen la «transformación gradual» al recambio genético.
+2. **Aislamiento y mezcla a la vez:** Charlton recoge que Goyet Q2 sin mezcla persistió en el norte hasta ~14.000 mientras en el sur había mezcla desde 18.700. Refuerza la fórmula de conclusión (contactos de larga distancia con huecos), no la contradice.
+3. **Hacia el Pirineo no hay nada nuevo:** ninguna de las cuatro fuentes nombra Isturitz ni dibuja un camino de Italia hacia el Pirineo, o del Pirineo a Italia. Lo único nuevo en esa dirección es de Naudinot: el Aziliense reciente perdura en los Pirineos durante la primera mitad del Dryas reciente.
+
+**Cautelas:**
+- Mathieson: texto pegado sin paginación y sin suplementos; el individuo siciliano está clasificado por los autores como WHG, y el nombre del yacimiento no figura en el texto leído.
+- Charlton: las fechas modeladas de Kendrick’s Cave dependen de una dieta con proteína marina o de agua dulce (el propio artículo las trata con cautela).
+- Naudinot: es de 2019, anterior a Breslin; la hipótesis del Próximo Oriente es lectura de Fu 2016, que Breslin sitúa en Italia o cerca.
+- Bertola: leído solo el resumen y la discusión; las distancias son estimaciones de procedencia petrográfica hechas por los autores; en el mismo capítulo dicen que su modelo no coincide con el de Tomasso (2015) para Provenza y el noroeste de Italia.
+
+**No leído:** el suplemento de Mathieson y de Charlton; los apartados de Naudinot sobre la cuenca de París y la fachada atlántica; los métodos y resultados de Bertola, y el resto de *Palaeolithic Italy* (Cancellieri, Fontana *et al.* sobre Tagliente, Cristiani sobre Dalmeri, Riel-Salvatore *et al.* sobre Arene Candide, Mannino y Richards).
+
+**Pistas pendientes:** Naudinot *et al.* 2017b (*Quaternary International* 428: 33-49); Mallye *et al.* 2020 (HAL hal-02463934); Langlais 2010 (libro, sin copia abierta); Ruiz-Redondo 2022 (título por precisar); Barbaza 2011 y Ducasse 2012 y 2021; Murillo-Barroso 2023 (Cova del Frare); Álvarez-Fernández 2005; Foucher 2004 (tesis); Arrizabalaga e Iriarte-Chiapusso 2020; monografía de Isturitz, otros capítulos (HAL); Olalde 2019, artículo principal; Santaniello, suplemento S1-S3; Kot *et al.* 2026 (Pod Oknem) y Costa *et al.* 2026 (Lorga de Dine); Posth 2016, comentario y suplemento; Fu 2016, suplemento.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
