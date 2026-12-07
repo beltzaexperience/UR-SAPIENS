@@ -4292,3 +4292,31 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Pendiente de leer:** nada de lo anterior salvo Negrino y Riel-Salvatore y Posth 2021; sigo sin saber qué dicen los especialistas sobre los contactos del tirrénico con el ligur, el celta y el ibérico a su occidente, y sobre Córcega y Cerdeña, y hacen falta fuentes lingüísticas que no he localizado en abierto.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 284. «El Ródano y el Tirreno»: Grimaldi 2014, Tomasso 2014, Briquel y Van Heems 2022, Varenna 2016 y Dedet 1995 (7/12/2026)
+
+**Fuentes de Luis (el 07/12):** `tava1de1.pdf` (= la tesis de Alba Varenna, 728 págs.); el volumen de la SPF de 2012 (Bordeaux), *Séances de la SPF* 3, abierto, con Tomasso *et al.* sobre el arco ligur-provenzal (247 págs.); Grimaldi, Porraz y Santaniello 2014 (*Quartär* 61); y dos paquetes de Academia.edu (2 MB y 100 MB) con el capítulo de Briquel y Van Heems de 2022 sobre las inscripciones etruscas de Córcega y Provenza-Languedoc, más decenas de artículos de Van Heems y de Dedet.
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 12 apartados y 139 glosas, +3.741 palabras, +22.574 caracteres; Marcador y FUENTES al día):** el apartado «El Ródano y el Tirreno: la frontera occidental de Italia» pasa de 6 a 11 párrafos.
+- **Grimaldi *et al.* 2014:** el sílex del Riparo Mochi más antiguo (~41.500 cal BP), con porcentajes por procedencia; arco ligur-provenzal como corredor de 400 km; Observatoire con más del 50 % de rocas exóticas; hueco de ocupación entre el último Musteriense y los primeros protoaurignacienses (hipótesis suya).
+- **Tomasso *et al.* 2014:** abrigos de Pié-Lombard (Tourrettes-sur-Loup) y Martin (Gréolières) en Francia y Grotte des Enfants y Mochi en Italia; sílex de hasta 200 km en el paso Allerød-Dryas reciente y un territorio que se achica en el abrigo Martin, con parecidos con el Véneto y el Sauveterriense del Vaucluse.
+- **Briquel y Van Heems 2022:** 25 inscripciones etruscas de Aleria (Córcega) y 8 de Provenza-Languedoc (más otras), ninguna al este del Var, con nombres célticos, latinos, itálicos y griegos, adaptación a la escritura griega de Marsella, y hipótesis (suya) de un etrusco simplificado como lengua vehicular.
+- **Varenna 2016:** Importaciones etruscas en Sant Martí d’Empúries desde 650-625/600 a. C., antes de la colonia griega; Empúries como etapa más occidental de la ruta; poca penetración indígena; la mención, de segunda mano, de una vía del estaño por el istmo aquitano.
+- **Dedet 1995:** copas griegas y etruscas, pocas ánforas, en las Garrigues del Languedoc oriental.
+
+**Lo que contesta a Luis (y lo que no):**
+1. **Cuevas del sur de Francia y contactos con Italia:** lo que he leído son abrigos más que cuevas, de los Alpes Marítimos y del Var, y no hay genomas. Lo que hay son redes de sílex de 200 a 400 km desde hace 41.500 años y un Ródano que es límite en unos periodos y cruce en otros. **No tengo todavía ninguna cueva del Languedoc ni de Aquitania con contactos italianos medidos** (Chauvet, Cosquer, etc., quedan para otra lectura).
+2. **Frontera occidental de lo tirrénico:** en lo leído está en Aleria, en Lattes, Pech Maho y Saint-Blaise, y en Empúries, entre los siglos VII y V a. C.; es comercio y escritura. **No se ve en lo leído un contacto de lenguas más allá de los nombres.** Que el etrusco fuera lengua vehicular es hipótesis de Briquel y Van Heems.
+3. **Límites del cruce con el Paleolítico:** entre 41.500 años y 650 a. C. hay casi cuarenta mil años, y ninguna fuente une lo uno con lo otro; lo digo en el texto.
+
+**Cautelas:**
+- Grimaldi: un solo abrigo; los autores plantean dos interpretaciones del cambio PA1-PA2 sin decidir.
+- Tomasso: cinco etapas y un marco cronológico que los autores llaman «frágil»; una sola fecha de radiocarbono en la Grotte des Enfants.
+- Briquel y Van Heems: el corpus es pequeño; la ausencia al este del Var es de «hasta ahora». Colonna y Bats, citados por ellos, no leídos.
+- Varenna: tesis de materiales; no trata inscripciones; la «vía del estaño por el istmo aquitano» es de segunda mano.
+
+**No leído:** el resto de los dos paquetes de Academia.edu (Van Heems: «Essai de dialectologie étrusque», «Coexistence et concurrence entre les langues», «La langue gauloise…», «Entre Ibères et Celtes: l’écriture à Ensérune», «L’écriture gréco-ibérique…»; Dedet: «Grecs et Celtes en Languedoc», «Sites grecs, sites indigènes» y una veintena más); los capítulos de catálogo de la tesis de Varenna; los demás capítulos del volumen de la SPF de 2012 (Fat Cheung *et al.* sobre el aziliense entre Dordoña y Pirineos, Mevel *et al.* sobre Alpes del Norte y Jura, Langlais *et al.*, etc.); los otros apartados de Grimaldi y de Tomasso.
+
+**Pistas pendientes:** Vanhaeren y d’Errico 2006 (no ha llegado; HAL halshs-00452640); Belfiore 2015 y Colonna 2006 y 2015 sobre Pech Maho y las inscripciones del sur de Galia; Bats 2011 («Emmêlements de langues et de systèmes graphiques en Gaule méridionale»); Rix 1998 y 2004; Falcucci *et al.* 2025 (Riparo Bombrini); cuevas con contactos medidos con Italia (Cosquer ya está en el Gravetiense; falta Chauvet y las del Languedoc); Mallye *et al.* 2020; Posth 2021 (suplementos).
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
