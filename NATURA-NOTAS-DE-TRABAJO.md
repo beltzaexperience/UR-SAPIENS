@@ -4463,3 +4463,13 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** +12 palabras y +84 caracteres respecto de la nota 292. URS 323.478 palabras (≈1294 pág.); TOTAL 430.114 (≈1720 pág.); TOTAL DEL LIBRO 411.000 (≈1644 pág.); fila espejo de NATURA 122.861. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 294. Los motivos de NATURPREHISTORIA, reducidos (7/12/2026)
+
+**Luis:** «Y la tercera no es obligación del libro lo que ya hacen las fuentes oficiales, hay que reducir esa parte», con el texto de «La tercera no lo está: ninguna fuente reconstruye lenguas a esa profundidad… Es la hipótesis del libro, y no un hallazgo.» y el párrafo «La hipótesis se sostiene en una lectura…», dejando solo este último.
+
+**Aplicado:** se quita de la sección «NATURPREHISTORIA: los motivos» del organigrama el pasaje «La tercera no lo está… Es la hipótesis del libro, y no un hallazgo.» (74 palabras). Quedan tres párrafos: la premisa; «Las dos primeras partes están medidas: genomas… treinta mil años.»; y «La hipótesis se sostiene en una lectura: el lenguaje se movió con la gente y los materiales, y no quedó reducido a una cueva como Isturitz.» El texto retirado (con las letras etruscas del sur de Francia y la comparación con el País Vasco) no se pierde: sigue en la pestaña VI de NATURPREHISTORIA, con sus fuentes. Observación: «las dos primeras partes» remite a la premisa (genética y materiales); la frase sobre lo medido y lo no medido de la lengua ya no está, y la premisa dice por sí sola que es «de UR y se declara como tal».
+
+**Marcador:** −74 palabras y −428 caracteres. URS 323.404 palabras (≈1294 pág.); TOTAL 430.040 (≈1720 pág.); TOTAL DEL LIBRO 410.926 (≈1644 pág.); fila espejo de NATURA 122.787. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
