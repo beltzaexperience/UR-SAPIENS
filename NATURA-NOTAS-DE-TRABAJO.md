@@ -4320,3 +4320,29 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Pistas pendientes:** Vanhaeren y d’Errico 2006 (no ha llegado; HAL halshs-00452640); Belfiore 2015 y Colonna 2006 y 2015 sobre Pech Maho y las inscripciones del sur de Galia; Bats 2011 («Emmêlements de langues et de systèmes graphiques en Gaule méridionale»); Rix 1998 y 2004; Falcucci *et al.* 2025 (Riparo Bombrini); cuevas con contactos medidos con Italia (Cosquer ya está en el Gravetiense; falta Chauvet y las del Languedoc); Mallye *et al.* 2020; Posth 2021 (suplementos).
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 285. Arzelier 2022, Binder *et al.* 2012, Aneli 2021 y la sesión «The many faces of the Gravettian» (7/12/2026)
+
+**Fuentes de Luis (el 07/12):** cinco PDF. Llegan: Aneli *et al.* 2021 (*Human Genetics*), Arzelier *et al.* 2022 (*iScience*), Binder, Gratuze y Vaquer 2012 (*Rubricatum* 5), un resumen de tres páginas de una sesión de la EAA en Plzeň (`515_pj_220213_131909.pdf`) y Fu *et al.* 2016 en la versión aceptada de FLORE (**repetida**, igual al manuscrito ya leído).
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, 12 apartados y 143 glosas, +2.616 palabras, +15.895 caracteres; Marcador y FUENTES al día):**
+- **«Mesolítico y Neolítico»:** dos párrafos nuevos. Arzelier: **las cuevas de Baume Bourbon (Gard) y Gazel (Aude)**, Cardial-Epicardial de 5400-4800 a. C., dan agricultores con más ascendencia cazadora que los de la ruta continental (14-28 %, frente a 7 % en la cerámica lineal), parecida a la de cazadores de Italia, Francia, Luxemburgo, Alemania y las islas Británicas, y un individuo de Baume Bourbon con 16,5 % Goyet Q2 (el magdaleniense); los autores citan una red Languedoc-región valenciana y un registro arqueológico que da una dispersión marítima rápida desde el sur de Italia a Liguria y al sur de Francia. Binder *et al.*: obsidiana de Palmarola, Lipari, Cerdeña y Pantelleria en el sur de Francia desde el VI milenio, con Giribaldi como lugar central, Trets con más de 4.000 piezas y llegadas a Toulouse (1.500 km) y a Gavà (1.100 km); silex del Vaucluse en sentido contrario.
+- **«14.000-12.000»:** párrafo nuevo de Aneli *et al.*: Italia aislada por el hielo alpino pero abierta a los Balcanes; Tagliente2 (17 ka) y mtDNA de Paglicci (19 ka); «primer paso de la recolonización» desde el este desde hace 19-20 ka (de ellos, y coincide con Bortolini); Grotta d’Oriente (Sicilia) con WHG ≥14 ka.
+- **«Gravetiense»:** párrafo nuevo con la convocatoria de la sesión de Plzeň, que formula la pregunta del noailliense (¿opción cultural neutral, cambio adaptativo, cambio de gente?) sin responderla.
+
+**Lo que cambia para Luis:**
+1. **Cuevas del sur de Francia con genoma:** **Baume Bourbon y Gazel** son las primeras que tengo y son del Neolítico antiguo (5400-4800 a. C.), no del Paleolítico; no hay cuevas del Paleolítico del sur de Francia con genoma en lo leído.
+2. **El mismo rastro de Goyet Q2** que en el Magdaleniense de Aquitania reaparece, en un individuo, en una cueva del Gard 10.000 años después; los autores mismos dicen que se sabe muy poco de los mesolíticos locales, que podrían haberlo aportado.
+3. **Italia ↔ sur de Francia:** del Paleolítico al Neolítico las fuentes leídas dan siempre el mismo eje (Liguria-Provenza), con sílex y obsidiana a cientos de kilómetros; y de los genomas, solo para el Neolítico una ruta marítima del sur de Italia a Liguria y a Francia que es la lectura arqueológica que citan Arzelier *et al.*
+
+**Cautelas:**
+- Arzelier: baja cobertura en varios individuos; Baume Bourbon con captura de 1240k; los autores dicen que la mezcla pudo ocurrir antes de la llegada de los agricultores; todo es «por determinar» con más mesolíticos.
+- Binder: la obsidiana es de 207 piezas de 21 sitios; algunos resultados de otros equipos no son equivalentes; las hipótesis de intermediarios toscanos y de la variscita de Gavà son de los autores.
+- Aneli: es de 2021; pre-Posth 2021; las lecturas de Italia como primer paso son de los autores.
+- La sesión de la EAA: convocatoria sin fecha ni resultados.
+
+**No leído:** suplementos de Arzelier; el resto de Aneli (Neolítico, Bronce, Edad del Hierro, Antigüedad); los otros trabajos de Binder en el paquete; los capítulos de la SPF de 2012.
+
+**Pistas pendientes:** Vanhaeren y d’Errico 2006; Briquel y Van Heems 2019 (HAL hal-03815266); Binder *et al.* 2018 y Leppard 2021 sobre el Neolítico del Mediterráneo; Perrin y Manen 2021; Guilaine y Manen 2007; Villalba-Mouco 2019 (sí en NAT); Brunel *et al.* 2020; Rivollat *et al.* 2020 (Pendimoun y Les Bréguières); Catalano *et al.* 2020 (Grotta d’Oriente); Peresani *et al.* 2020; Fat Cheung *et al.* (SPF 2012).
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
