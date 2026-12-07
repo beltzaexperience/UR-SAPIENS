@@ -4473,3 +4473,11 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** −74 palabras y −428 caracteres. URS 323.404 palabras (≈1294 pág.); TOTAL 430.040 (≈1720 pág.); TOTAL DEL LIBRO 410.926 (≈1644 pág.); fila espejo de NATURA 122.787. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 295. Tercer párrafo de los motivos de NATURPREHISTORIA: texto de Luis (7/12/2026)
+
+**Luis** pega un párrafo que sustituye al tercero de «NATURPREHISTORIA: los motivos»: «¿Los genes y los materiales se desplazaron mudos? La hipótesis de UR: Anomalía Rupestre se sostiene en una lectura muy simple y de difícil demostración: el lenguaje se movió con la gente y los materiales, y no quedó reducido a una cueva como Isturitz. No dejar constancia escrita en arcilla o bronce no les impidió comunicarse sobre los mejores nacederos en sus travesías.» **Aplicado tal cual**, sin cambiar una palabra (sustituye a «La hipótesis se sostiene en una lectura…»). Los dos primeros párrafos no cambian.
+
+**Marcador:** +37 palabras y +233 caracteres. URS 323.441 palabras (≈1294 pág.); TOTAL 430.077 (≈1720 pág.); TOTAL DEL LIBRO 410.963 (≈1644 pág.); fila espejo de NATURA 122.824. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
