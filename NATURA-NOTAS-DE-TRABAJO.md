@@ -4443,3 +4443,15 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** +1.189 palabras y +6.601 caracteres. URS 323.255 palabras (≈1293 pág.); TOTAL 429.891 (≈1720 pág.); TOTAL DEL LIBRO 410.777 (≈1643 pág.); fila espejo de NATURA 122.638. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 292. Los motivos de NATURPREHISTORIA, bajo la premisa de UR (7/12/2026)
+
+**Luis:** «Redacta un párrafo resumen de los motivos de Naturprehistoria bajo la premisa de UR: "Si la genética global y la de Europa en particular muestran diversidad y los materiales circulación entre tiempos y espacios, la cultura del lenguaje no puede tener otro destino que el intercambio morfológico y lo que la lingüística oficial ha considerado lenguas muertas o aisladas es más que lógico pensar que interactuaban de una manera más natural de lo que se puede deducir de los huesos de nuestros ancestros occidentales y de su arte mueble".»
+
+**Aplicado (`urtz.html`, NATURORGANIGRAMA):** sección nueva «NATURPREHISTORIA: los motivos» (208 palabras), entre la lista de piezas y «El esquema del principio, letra por letra». **Ubicación decidida por mí:** Luis no dijo dónde; si prefiere la entradilla de NATURPREHISTORIA I o la del libro, se mueve.
+
+**Estructura del párrafo:** (1) la premisa de UR, con las palabras de Luis, declarada como tal; (2) lo que está medido (genomas que se mezclan en pulsos desde Italia, los Balcanes y la estepa; sílex, conchas, ámbar, obsidiana y hueso de ballena que recorren cientos y miles de kilómetros durante más de treinta mil años); (3) lo que no está medido: ninguna fuente reconstruye lenguas a esa profundidad y el rastro directo más cercano es posterior (las letras etruscas del sur de Francia, de gente de otra lengua en un medio de nombres célticos, griegos y latinos; el etrusco que se mantuvo con genomas que cambiaban, comparado por Posth 2021 con el caso vasco); (4) «Es la hipótesis del libro, y no un hallazgo». **Coherencia con el método:** la tercera parte de la premisa (el intercambio de las lenguas) queda como hipótesis de UR, igual que en el cierre de NATURPREHISTORIA VI; no se atribuye a ninguna fuente.
+
+**Marcador:** +211 palabras y +1.231 caracteres. URS 323.466 palabras (≈1294 pág.); TOTAL 430.102 (≈1720 pág.); TOTAL DEL LIBRO 410.988 (≈1644 pág.); fila espejo de NATURA 122.849. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
