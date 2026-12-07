@@ -4433,3 +4433,13 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** +119 palabras y +732 caracteres respecto de la nota 289. URS 322.066 palabras (≈1288 pág.); TOTAL 428.702 (≈1715 pág.); TOTAL DEL LIBRO 409.588; fila espejo de NATURA 121.449. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 291. Un párrafo resumen de cada pieza en el organigrama (7/12/2026)
+
+**Luis:** «Y redacta un párrafo resumen de cada pieza en el organigrama.»
+
+**Aplicado (`urtz.html`, NATURORGANIGRAMA, «Las piezas de NAT, en su orden»):** debajo de la línea de apartados de cada una de las **19 piezas** (Umbral; Naturfilología I y II; Naturetimología I a IV; Naturfilosofía I a III; Naturciencia I y II; Naturprehistoria I a VI; Naturpolítica) va un párrafo de 45 a 80 palabras, redactado a partir de los apartados, de sus primeras y últimas frases y de las glosas de cada pieza; sin datos que la pieza no tenga. **Límites:** los resúmenes de Naturfilología, Naturetimología, Naturfilosofía, Naturciencia y Naturpolítica los escribí leyendo estructura y primeras y últimas frases de cada apartado, no las piezas enteras; conviene que Luis los relea contra lo que él recuerda de cada pieza. El de Naturprehistoria I sigue la lista de apartados y sus frases iniciales; los de II a VI, el texto que escribimos hoy.
+
+**Marcador:** +1.189 palabras y +6.601 caracteres. URS 323.255 palabras (≈1293 pág.); TOTAL 429.891 (≈1720 pág.); TOTAL DEL LIBRO 410.777 (≈1643 pág.); fila espejo de NATURA 122.638. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
