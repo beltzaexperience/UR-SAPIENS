@@ -4423,3 +4423,13 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Organigrama de NAT:** sigue diciendo «NATURPREHISTORIA II (en preparación)»; Luis dijo «terminado (por el momento)» al punto 1 y «no hace falta» al 2; no se toca.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 290. Organigrama de NAT al día con NATURPREHISTORIA I-VI (7/12/2026)
+
+**Luis:** «Actualiza el organigrama.»
+
+**Aplicado en la pieza NATURORGANIGRAMA (`urtz.html`):** (1) en «Las piezas de NAT, en su orden», la línea única «NATURPREHISTORIA II … (en preparación)» se sustituye por cinco, **II a VI**, con sus apartados: II, Isturitz · Fournol y Věstonice · Auriñaciense: Altxerri B · Gravetiense: la red de los signos; III, El hielo y los caminos · Magdaleniense; IV, Epigravetiense · 14.000-12.000; V, Mesolítico y Neolítico · Calcolítico y Bronce; VI, El Ródano y el Tirreno · De vuelta a Isturitz. (2) En «El esquema del principio, letra por letra»: **E.1** (el hilo aquitano-pirenaico, Centroeuropa y la península Itálica) → NATURPREHISTORIA II a VI; **E.2** (la red de comunicación antiendogámica) → II a IV; **E.3** (arte rupestre y semiótica paleolítica) añade a la I la II («Auriñaciense: Altxerri B» y «Gravetiense: la red de los signos») y la III («Magdaleniense»); **E.4** (tecnología lítica), antes «sin pieza», → II («Gravetiense»), IV («Epigravetiense» y «14.000-12.000»); **E.5** (antropología e indoeuropeo), antes «sin pieza», → V («Calcolítico y Bronce») y VI («El Ródano y el Tirreno»); en E.4 y E.5 el resto sigue en el borrador de URIM. E.6 y E.7 no cambian. Ya no queda ningún «(en preparación)». Nota: las asignaciones de E.2 a E.5 son mías (el mapa original no decía qué pieza cubriría cada letra); si Luis prefiere otra, se cambian.
+
+**Marcador:** +119 palabras y +732 caracteres respecto de la nota 289. URS 322.066 palabras (≈1288 pág.); TOTAL 428.702 (≈1715 pág.); TOTAL DEL LIBRO 409.588; fila espejo de NATURA 121.449. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
