@@ -4384,3 +4384,28 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Cautelas:** se han quitado frases de las fuentes que hablaban de aislamiento y se ha dejado lo que esas mismas fuentes dicen de contacto; el aislamiento sigue en las glosas de las fuentes que se conservan y en los PDF de FUENTES.md si otro libro lo quiere. **Versión anterior recuperable:** commit `ebac361` (tanda 19, sin podar); en el guion de trabajo `prehist2_texto_antes_poda.py`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 288. NATURPREHISTORIA en siete pestañas y glosas al 45 % (7/12/2026)
+
+**Luis:** «las glosas multiplican por 3 y por 4 el cuerpo, este no es normal… tendría que ser al revés», «¿pasamos glosas de NAT a glosas extendidas? no creo», «45 % es más que suficiente. Deja todo lo que sea relevante, el resto a Natura-Retirados.»
+
+**Criterio (confirmado en la nota 258 ter, 3/12):** NATURA va después de «FIN DEL LIBRO»; sus glosas **no** se pasan a forma telegráfica (Norma 55) ni se depositan en GLOSAS EXTENDIDAS. Se aplica lo que dijo Luis para NAT: glosa ≈ 45 % de la pestaña y lo sobrante, a un archivo de retirados. Lo retirado: `NATURA-RETIRADOS-07-12-26.md` (parte A: frases y párrafos de cuerpo retirados el mismo día; parte B: las 147 glosas íntegras, con su cita completa).
+
+**Medido antes:** NATURPREHISTORIA II, cuerpo 19.167 palabras y glosa 35.189 (65 %), 124 entradas de 284 palabras de media; resto de NAT, 36-59 % y 59-154 palabras por entrada. (La tabla anterior de 17.000 palabras de glosa para 3.100 de cuerpo contaba la misma glosa en varios grupos: fue un error mío.)
+
+**Aplicado en `urtz.html`:** la pestaña II se parte en seis, **II a VII**, con los apartados tal cual, sin cambiar el texto salvo tres referencias que ahora cruzan pestañas («pestañas siguientes», «la pestaña VII», «la pestaña IV»):
+- **II** Isturitz: la cueva y la mujer · Fournol y Věstonice · Auriñaciense: Altxerri B (24 entradas, 45 %).
+- **III** Gravetiense: la red de los signos (16, 41 %).
+- **IV** El hielo y los caminos · Magdaleniense (23, 43 %).
+- **V** Epigravetiense · 14.000-12.000: el recambio desde Italia (27, 43 %).
+- **VI** Mesolítico y Neolítico · Calcolítico y Bronce (15, 45 %).
+- **VII** El Ródano y el Tirreno · De vuelta a Isturitz (13, 35 %).
+Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 11.800 palabras. Numeración por pestaña y por primera aparición (comprobado); `errores JS: 4 []`.
+
+**Cómo se podó la glosa:** (1) cita corta en cada entrada (autor, año, revista, páginas); fuera «PDF de N págs.», «recibido de Luis…», «leído entero salvo…» y demás notas de proceso (Norma de Luis: ninguna nota de proceso en ningún lado); (2) se conservan los datos que el cuerpo usa, las citas exactas imprescindibles, las páginas, «traducción mía» y las cautelas declaradas («lectura mía», «dato mío»); (3) se quitan las descripciones de yacimientos que el cuerpo ya no cuenta, los porcentajes que el cuerpo no usa, las comparaciones del autor con otros trabajos y los apuntes de método; (4) se funden entradas del mismo autor o asunto (g3, g8, g9, g12 y pre1 en g2, p1 y g10; c1, go2, go3, l1, do1, du1 y v19b en vm1, go1, l2, sp1 y v19a; bo2, mo2, fa3, fa4, sc2 y na1 en bo1, mo1, fa2, fa1, sc1 y na2); (5) las entradas que se repiten en dos pestañas llevan en la segunda una versión breve; (6) los «Mismo artículo» que quedaban huérfanos al partir las pestañas llevan ahora el nombre del autor y el año; (7) **en el cierre «De vuelta a Isturitz»** se quitan las llamadas de glosa a datos que ya llevan su fuente en la pestaña donde se cuentan (frase añadida: «con la fuente de cada dato en la glosa de su apartado»); se mantienen las de Posth 2021 y las de la pestaña VII.
+
+**Marcador (medido por DOM):** −19.891 palabras y −124.921 caracteres; +5 piezas (245 → 250). URS 1.961.482 caracteres / 321.976 palabras / ≈1288 pág. / 96 piezas; URS + URIM 2.480.157 / 411.273 / ≈1645 / 186 piezas reales y 239 unidades; TOTAL 2.585.012 / 428.612 / ≈1714 / 238 unidades; TOTAL DEL LIBRO 409.498 palabras (≈1638 pág.); fila de la pieza espejo de NATURA 121.359 palabras y 20 piezas (antes 15).
+
+**Pendiente de decisión de Luis:** (1) en la pieza NATURORGANIGRAMA y en un mapa de contenidos aparece todavía «NATURPREHISTORIA II (en preparación)»: no lo he tocado; habría que decir «II a VII». (2) La pestaña II queda en el 46 % por poco; si se quiere exactamente el 45 %, se funden dos entradas más (Sunghir y la Venus de Fu). (3) Los datos de las 118 entradas siguen en FUENTES.md; no hace falta fila nueva.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
