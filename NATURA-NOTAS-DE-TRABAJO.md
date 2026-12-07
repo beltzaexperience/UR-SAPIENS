@@ -4409,3 +4409,17 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Pendiente de decisión de Luis:** (1) en la pieza NATURORGANIGRAMA y en un mapa de contenidos aparece todavía «NATURPREHISTORIA II (en preparación)»: no lo he tocado; habría que decir «II a VII». (2) La pestaña II queda en el 46 % por poco; si se quiere exactamente el 45 %, se funden dos entradas más (Sunghir y la Venus de Fu). (3) Los datos de las 118 entradas siguen en FUENTES.md; no hace falta fila nueva.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 289. Se juntan las pestañas II y III de NATURPREHISTORIA (7/12/2026)
+
+**Luis:** «1. terminado (por el momento) 2. no hace falta. Las pestañas todas necesarias o se puede juntar alguna? Están equilibradas?» → «junta.»
+
+**Medido antes de juntar (palabras, cuerpo + glosa):** I 11.214; II 4.111; III 4.163; IV 6.785; V 8.208; VI 4.886; VII 5.283. II y III eran las dos más pequeñas y las dos del mundo gravetiense anterior al hielo.
+
+**Aplicado en `urtz.html`:** **II** pasa a ser «Isturitz · Fournol y Věstonice · Auriñaciense · Gravetiense» (4.667 de cuerpo y 3.571 de glosa; 40 entradas, 43 %), con la entradilla ampliada («y los suyos, a los dos lados del Pirineo, se hablaban con sílex, puntas de hueso y signos»); las antiguas IV a VII pasan a **III a VI**. Resultado: **seis pestañas, I a VI**: I 11.214 · II 8.238 · III 6.785 · IV 8.208 · V 4.886 · VI 5.283 (glosa 43 %, 43 %, 43 %, 45 % y 35 %; I, 58 %, sin tocar). Referencias cruzadas en el texto actualizadas («la pestaña VI» para el Ródano, «la pestaña III» para el Magdaleniense). Numeración de glosas por pestaña y por primera aparición, comprobada; `errores JS: 4 []`.
+
+**Marcador:** respecto de antes de partir la II, −19.920 palabras y −125.103 caracteres y +4 piezas (245 → 249). URS 1.961.300 caracteres / 321.947 palabras / ≈1288 pág. / 95 piezas; URS+URIM 2.479.975 / 411.244 / ≈1645 / 185 piezas reales y 238 unidades; TOTAL 2.584.830 / 428.583 / ≈1714 / 237 unidades; TOTAL DEL LIBRO 409.469 palabras (≈1638 pág.); fila espejo de NATURA 121.330 palabras y 19 piezas. En la nota 288, donde dice «siete pestañas», léase ahora «seis».
+
+**Organigrama de NAT:** sigue diciendo «NATURPREHISTORIA II (en preparación)»; Luis dijo «terminado (por el momento)» al punto 1 y «no hace falta» al 2; no se toca.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
