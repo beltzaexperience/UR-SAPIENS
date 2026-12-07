@@ -4455,3 +4455,11 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** +211 palabras y +1.231 caracteres. URS 323.466 palabras (≈1294 pág.); TOTAL 430.102 (≈1720 pág.); TOTAL DEL LIBRO 410.988 (≈1644 pág.); fila espejo de NATURA 122.849. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 293. Los motivos de NATURPREHISTORIA: texto de Luis (7/12/2026)
+
+**Luis** pega una versión revisada del párrafo de la nota 292, en tres párrafos. **Aplicado, tal cual y sin cambiar una palabra,** en la sección «NATURPREHISTORIA: los motivos» del organigrama (sustituye al texto de la nota 292). Cambios de Luis respecto del mío: «la genética global, y la europea en particular»; «la cultura del lenguaje apunta al intercambio morfológico» (en lugar de «no puede tener otro destino que»); «Las lenguas que la lingüística oficial ha considerado muertas o aisladas habrían interactuado de un modo más natural de lo que permiten deducir los huesos de nuestros antepasados occidentales y su arte mueble» (en condicional, en lugar de «es más que lógico pensar»); y un tercer párrafo nuevo: «La hipótesis se sostiene en una lectura: el lenguaje se movió con la gente y los materiales, y no quedó reducido a una cueva como Isturitz.» Los dos primeros párrafos (premisa; medido y no medido) mantienen mi redacción de la nota 292. 220 palabras.
+
+**Marcador:** +12 palabras y +84 caracteres respecto de la nota 292. URS 323.478 palabras (≈1294 pág.); TOTAL 430.114 (≈1720 pág.); TOTAL DEL LIBRO 411.000 (≈1644 pág.); fila espejo de NATURA 122.861. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
