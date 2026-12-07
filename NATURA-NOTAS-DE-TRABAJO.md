@@ -4481,3 +4481,17 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** +37 palabras y +233 caracteres. URS 323.441 palabras (≈1294 pág.); TOTAL 430.077 (≈1720 pág.); TOTAL DEL LIBRO 410.963 (≈1644 pág.); fila espejo de NATURA 122.824. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 296. Los motivos pasan a NATURPREHISTORIA I; frase final mejorada (7/12/2026)
+
+**Luis:** «Lo veo pero no va ahí, va a naturprehistoria al principio pestaña 1 o al final en la pestaña 6. O dónde lo ves tú? El resto de NATs tienen sus motivos, este no veía que hubiera quedado claro. La última frase se puede mejorar… Me dejo llevar.»
+
+**Dónde:** al principio de la pestaña **I**, como primer apartado («Los motivos»), antes de «Agua y cerebro». Razones: (1) las otras NAT dan sus motivos al abrir su primera pieza (en la entradilla; no tienen una sección rotulada), y esta es la primera de las seis; (2) es la premisa de toda la serie (genes, materiales y lengua en II a VI), así que debe leerse antes y no después; (3) la pestaña VI ya acaba con «De vuelta a Isturitz», con la conclusión de contactos. La entradilla de I («El nombre de la cueva de El Sidrón…») se queda como estaba. **Aviso:** la pestaña I lleva la marca «NO TOCAR» (pasó normas); se toca por orden de Luis.
+
+**Frase final:** de «No dejar constancia escrita en arcilla o bronce no les impidió comunicarse sobre los mejores nacederos en sus travesías.» a «Que no dejaran nada escrito en arcilla ni en bronce no les impidió decirse, en cada travesía, dónde estaban los mejores nacederos.» (quita la doble negación inicial, aclara quién es «les» y cambia «comunicarse sobre» por «decirse… dónde», que es lo que ocurre con un nacedero). Alternativa por si no gusta: «Sin nada escrito en arcilla ni en bronce, igual se decían, en cada travesía, dónde estaban los mejores nacederos.» El resto del texto, tal como lo dejó Luis.
+
+**Organigrama:** se quita «NATURPREHISTORIA: los motivos» de ahí; la línea de apartados de NATURPREHISTORIA I empieza ahora por «Los motivos», y su resumen, por «La premisa de toda la serie: genes y materiales no se movieron mudos.»
+
+**Marcador:** +19 palabras y +85 caracteres respecto de la nota 295. URS 323.460 palabras (≈1294 pág.); TOTAL 430.096 (≈1720 pág.); TOTAL DEL LIBRO 410.982 (≈1644 pág.); fila espejo de NATURA 122.843. `errores JS: 4 []`.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
