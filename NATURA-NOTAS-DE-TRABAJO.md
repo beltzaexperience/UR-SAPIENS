@@ -4394,13 +4394,13 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Medido antes:** NATURPREHISTORIA II, cuerpo 19.167 palabras y glosa 35.189 (65 %), 124 entradas de 284 palabras de media; resto de NAT, 36-59 % y 59-154 palabras por entrada. (La tabla anterior de 17.000 palabras de glosa para 3.100 de cuerpo contaba la misma glosa en varios grupos: fue un error mío.)
 
 **Aplicado en `urtz.html`:** la pestaña II se parte en seis, **II a VII**, con los apartados tal cual, sin cambiar el texto salvo tres referencias que ahora cruzan pestañas («pestañas siguientes», «la pestaña VII», «la pestaña IV»):
-- **II** Isturitz: la cueva y la mujer · Fournol y Věstonice · Auriñaciense: Altxerri B (24 entradas, 45 %).
+- **II** Isturitz: la cueva y la mujer · Fournol y Věstonice · Auriñaciense: Altxerri B (24 entradas, 46 %).
 - **III** Gravetiense: la red de los signos (16, 41 %).
 - **IV** El hielo y los caminos · Magdaleniense (23, 43 %).
 - **V** Epigravetiense · 14.000-12.000: el recambio desde Italia (27, 43 %).
 - **VI** Mesolítico y Neolítico · Calcolítico y Bronce (15, 45 %).
 - **VII** El Ródano y el Tirreno · De vuelta a Isturitz (13, 35 %).
-Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 11.800 palabras. Numeración por pestaña y por primera aparición (comprobado); `errores JS: 4 []`.
+Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 palabras (cuerpo de las seis pestañas, unas 17.800). Numeración por pestaña y por primera aparición (comprobado); `errores JS: 4 []`.
 
 **Cómo se podó la glosa:** (1) cita corta en cada entrada (autor, año, revista, páginas); fuera «PDF de N págs.», «recibido de Luis…», «leído entero salvo…» y demás notas de proceso (Norma de Luis: ninguna nota de proceso en ningún lado); (2) se conservan los datos que el cuerpo usa, las citas exactas imprescindibles, las páginas, «traducción mía» y las cautelas declaradas («lectura mía», «dato mío»); (3) se quitan las descripciones de yacimientos que el cuerpo ya no cuenta, los porcentajes que el cuerpo no usa, las comparaciones del autor con otros trabajos y los apuntes de método; (4) se funden entradas del mismo autor o asunto (g3, g8, g9, g12 y pre1 en g2, p1 y g10; c1, go2, go3, l1, do1, du1 y v19b en vm1, go1, l2, sp1 y v19a; bo2, mo2, fa3, fa4, sc2 y na1 en bo1, mo1, fa2, fa1, sc1 y na2); (5) las entradas que se repiten en dos pestañas llevan en la segunda una versión breve; (6) los «Mismo artículo» que quedaban huérfanos al partir las pestañas llevan ahora el nombre del autor y el año; (7) **en el cierre «De vuelta a Isturitz»** se quitan las llamadas de glosa a datos que ya llevan su fuente en la pestaña donde se cuentan (frase añadida: «con la fuente de cada dato en la glosa de su apartado»); se mantienen las de Posth 2021 y las de la pestaña VII.
 
