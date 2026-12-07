@@ -4262,3 +4262,33 @@ Luis preguntó si el piece muestra «contactos abundantes» entre el centro de E
 **Pistas pendientes:** Mallye *et al.* 2020 (HAL hal-02463934); Langlais 2010 (libro, sin copia abierta); Barshay-Szmidt *et al.* 2016 y Pétillon 2016 (los citan Sécher y Langlais); Cattelain y Pétillon 2015 (el propulsor 2A de Isturitz); Ruiz-Redondo 2022 (título por precisar); Barbaza 2011 y Ducasse 2012 y 2021; Murillo-Barroso 2023 (Cova del Frare); Álvarez-Fernández 2005; Foucher 2004 (tesis); monografía de Isturitz, otros capítulos (HAL); Olalde 2019, artículo principal; Santaniello, suplemento S1-S3; Kot *et al.* 2026 y Costa *et al.* 2026; Posth 2016, comentario y suplemento; Fu 2016, suplemento; capítulos pendientes de *Palaeolithic Italy*.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 283. Línea nueva de Luis: cuevas del sur de Francia, contactos con Italia y la familia tirrénica (7/12/2026)
+
+**Petición de Luis:** dar por suficiente lo de Isturitz y pasar a (a) otras cuevas del sur de Francia y sus contactos con la península itálica, y (b) cómo entra en contacto la familia lingüística del tirrénico con sus fronteras occidentales. Pegó el artículo «Etrusco» de la Wikipedia en español y pidió PDF sobre el tema. **La Wikipedia no entra como fuente** (el propio artículo lleva el aviso de «necesita referencias»; su tabla de comparación léxica con el protovasco y otras familias no tiene aceptación entre los especialistas; mezcla además hipótesis marginales como la de Alinei, rechazada por los especialistas del urálico).
+
+**Integrado en `urtz.html` (NATURPREHISTORIA II, ahora 12 apartados y 133 glosas, +2.164 palabras, +12.967 caracteres; Marcador y FUENTES al día):** apartado nuevo **«El Ródano y el Tirreno: la frontera occidental de Italia»**, entre «Calcolítico y Bronce» y «De vuelta a Isturitz».
+- **Negrino y Riel-Salvatore 2018** (capítulo del mismo libro abierto): Protoaurignaciense (41,5-36,5 ka cal) de Balzi Rossi y de la Grotte de l’Observatoire; sílex del Vaucluse y de las Marcas; corredor Ródano-Marcas con límites poco cruzados (el Ródano y la llanura del Po); fechas de Mochi coetáneas de las de Isturitz; ritmo distinto al oeste del Ródano.
+- **El Ródano en otros periodos** (con material ya integrado): límite en el Auriñaciense y en Montoya (Aziliense/Epigravetiense), cruce en Naudinot (Dryas reciente), rutas del sílex de las Marcas hasta Liguria y Provenza (Bertola), noailliense (Santaniello).
+- **Posth *et al.* 2021** (Europe PMC, abierto): los etruscos sin origen reciente próximo-oriental, con ascendencia esteparia y lengua no indoeuropea mantenida; «los genes no equivalen a lenguas»; paralelo con el País Vasco; el tirsénico (etrusco, rético, lemnio) dejado abierto.
+- **Lo que no se puede escribir** (dicho en el texto): entre las cuevas de la costa ligur-provenzal y los etruscos hay más de 30.000 años y ninguna fuente leída los une; que el corredor del Ródano o el eje Italia-Pirineo tenga que ver con el tirrénico o con el euskera es hipótesis del libro y no hallazgo; la frontera occidental de la familia (inscripciones etruscas del sur de Francia y de Córcega) queda para la próxima lectura.
+
+**Lo que dice honestamente la Wikipedia pegada y lo que no (a título de orientación, sin citarla):** que el etrusco y el rético y el lemnio forman la familia tirrénica de Rix (1998) es la posición mayoritaria entre quienes la defienden, pero la evidencia léxica es escasa y hay lingüistas que dudan; que esté emparentada con el euskera, el húngaro, el indoeuropeo anatolio o el minoico son propuestas que no han tenido aceptación general.
+
+**Lista de lectura que he podido localizar (marcada con lo verificado):**
+- **Cuevas del sur de Francia y la costa ligur-provenzal**
+  - Vanhaeren y d’Errico 2006, adornos auriñacienses y geografía etnolingüística: https://hal.archives-ouvertes.fr/halshs-00452640 (HAL; **no he podido bajarlo**: el servidor intermedio lo deniega).
+  - Grimaldi *et al.* 2014, Riparo Mochi y la materia prima del Protoaurignaciense, *Quartär*: https://journals.ub.uni-heidelberg.de/index.php/qu/article/view/78461/72445 (visto en una búsqueda; no abierto).
+  - Falcucci, Bertola, Parise, Del Rio, Riel-Salvatore y Negrino, Riparo Bombrini (2025): https://link.springer.com/article/10.1007/s12520-024-02148-5 (no abierto).
+  - Tomasso, Naudinot, Binder y Grimaldi 2014, «Unité et diversité dans l’Épigravettien récent de l’arc liguro-provençal», en el volumen de la SPF de 2012 (Bordeaux): https://www.prehistoire.org/offres/doc_inline_src/515/S03_complet_red.pdf (**volumen completo, abierto**; Naudinot 2019 lo cita; **no he podido bajarlo**).
+  - Negrino y Riel-Salvatore 2018 (ya leído): https://iris.unige.it/retrieve/e268c4c8-f888-a6b7-e053-3a05fe0adea1/Negrino%20and%20Riel-Salvatore%202018%20-%20From%20Neanderthals%20to%20Anatomically%20Modern%20Humans%20in%20Liguria.pdf
+- **Etrusco y tirrénico**
+  - Posth *et al.* 2021 (ya leído): https://pmc.ncbi.nlm.nih.gov/articles/PMC8462907
+  - Belfiore, artículo en *Etruscan Studies* sobre las inscripciones del Languedoc, paleografía de Pech Maho, Lattes y Saint-Blaise (título exacto por confirmar): https://www.degruyterbrill.com/document/doi/10.1515/etst-2016-0002/pdf (visto en una búsqueda; no abierto).
+  - Lattara (Lattes), Ministerio de Cultura francés, historia temprana, con comercio etrusco desde ~625 a. C. y grafito etrusco de ~500-475 a. C.: https://archeologie.culture.gouv.fr/lattara/en/early-history-lattes (página divulgativa, no artículo).
+  - Folleto de la exposición «Les Étrusques», Musée archéologique de Lattes (2015): https://museearcheo.montpellier3m.fr/sites/museearcheo/files/field/fichier/2015_petit_journal_expo_les_etrusques.pdf (divulgación; dice que la mayoría de las inscripciones etruscas fuera de Italia vienen de Córcega, Marsella y poblados indígenas del sur de Francia).
+  - **Libros, sin copia abierta localizada:** Rix, H. 1998, *Rätisch und Etruskisch* (Innsbruck); Rix, H. 2004, «Etruscan», en R. D. Woodard (ed.), *The Cambridge Encyclopedia of the World’s Ancient Languages*, pp. 943-966; Bonfante, G. y Bonfante, L. 2002, *The Etruscan Language: An Introduction*, Manchester University Press; Wallace, R. 2008, *Zikh Rasna: A Manual of the Etruscan Language and Inscriptions*.
+
+**Pendiente de leer:** nada de lo anterior salvo Negrino y Riel-Salvatore y Posth 2021; sigo sin saber qué dicen los especialistas sobre los contactos del tirrénico con el ligur, el celta y el ibérico a su occidente, y sobre Córcega y Cerdeña, y hacen falta fuentes lingüísticas que no he localizado en abierto.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
