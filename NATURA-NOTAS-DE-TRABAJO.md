@@ -4515,3 +4515,26 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Pendiente de Luis:** autorización (o no) para corregir lo que el Ultra marcó como «orgánico» en las cinco piezas; firma de las cinco filas tipo O por pieza; decisión sobre los deberes (a) a (e); confirmar la procedencia de la caché de canon; revisar las frases mías que el Ultra señaló como más fuertes que la fuente (V «solo se modelan», II «los tres» de Sunghir, IV «mismo ancestro», III tagline, VI «en los dos sentidos»).
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado. `errores JS: 4 []` sin variación (no se ha tocado el HTML en este paso).
+
+### 298. NATURPREHISTORIA II a VI corregidas según el Relojero Ultra; fuera «lectura mía» y notas de proceso (8/12/2026)
+
+**Luis:** «Corrige todo lo que el relojero marcó. Lo de "lectura mía" no hace falta en ninguna parte. Sin notas de proceso. […] Partir los párrafos monolíticos. Y E ok. 4. ok.» Con eso autoriza expresamente (Norma 62, II.8) las correcciones orgánicas de las cinco piezas con ☠ NO TOCAR; entran también los cinco deberes de forma (a) a (e) y las cinco frases mías más fuertes que su fuente.
+
+**Qué se hizo, pieza por pieza** (commits `ba8f070` II y III, `56ecd0a` IV, `e4981bf` V y el de VI y Marcador):
+- **II:** aurignaciense→auriñaciense; «península»→«continente ibérico»; «aparece»→«se hallan/se documenta»; sumas de P21 con «sobre todo»; «Los autores» con nombre; Sunghir «tres de ellos»; B.P.→BP; datos con la fuente (356 genomas, 2019-2022 en Mochi, 28 ka anterior, Gamble/Masvidal bien atribuido); sin notas de proceso; sentencias de más de 60 palabras partidas.
+- **III:** la tesis y la entradilla del organigrama rebajadas a lo que dicen las fuentes («los caminos no se cerraron del todo»); tiempos; «Casi cuatro mil años»; Fu con entrada de glosa propia (renumeradas); fechas de Enlène como radiocarbono sin calibrar; sin «lectura mía».
+- **IV:** «mismo ancestro» → «la misma ascendencia siguió otro camino… dos reservorios»; cifras de Lalinde, Roc de Cave y Gough/Kendrick alineadas con la glosa; siglas desarrolladas; el Ródano como límite de Montoya, la fecha de Settecannelle y el «clado» de San Teodoro retirados por no constar en la fuente.
+- **V:** abre con el Pirineo y el Ebro y la obsidiana de Lipari (decisión E); «la mayoría de las poblaciones solo se modelan»; el individuo de Madrid «agrupa con norteafricanos»; el cierre sin «Falta leer…»; sin «recuentos son míos».
+- **VI:** sin «no he leído a Rix» ni «no la he podido comprobar»; «frontera» fuera de la entradilla; «en los dos sentidos» matizado en el cierre y en el organigrama; el párrafo monolítico «¿Eran clanes aislados?» (560 palabras) en cinco; los porcentajes de sílex reducidos a lo esencial; Protoaurignaciense→Protoauriñaciense; Varenna, Briquel y Dedet ajustados a sus entradas.
+- **I:** además se limpian cinco notas de proceso de la glosa (dos «lectura mía», «el recuento es mío», «no he visto», «Leídas las págs.»).
+- **FUENTES.md:** corregidas las pestañas citadas (Epigravetiense → IV; El Ródano y el Tirreno → VI).
+
+**Fuentes.** Se han abierto en esta tanda los PDF que hay en el contenedor (Gelabert 2026, Santaniello 2026, Calvo y Arrizabalaga 2020 y 2021, Masvidal, White/Tomášková, Straus 2015, Llonín 2026, Gorrotxategi, Villalba-Mouco, Scorrano, Henry-Gambier, Posth 2023) y se ha **añadido a la glosa** el dato que sí constaba. Donde la fuente no está (manuscrito de Breslin 2026, Straus y Langlais 2020, Davidson, Varenna, Dedet, Ruiz Redondo) **no se ha podido verificar** y el cuerpo se ha **rebajado a lo que la glosa ya decía**.
+
+**Marcador:** −372 palabras y −1.318 caracteres en total. URS 323.113 palabras (≈1292 pág.); piezas reales 412.410 (≈1650); TOTAL 429.749 (≈1719); TOTAL DEL LIBRO 410.635 (≈1643); espejo de NATURA 122.496. `errores JS: 4 []`.
+
+**Sin aplicar, a decisión de Luis** (fricciones con varias salidas): la activación de UR en II, IV y V (F1/F2 de cada informe); los cierres con el mismo molde «X no dice» (II F3); las imágenes de «las piedras cuentan/dibujan» (II F8, IV F-17); los rótulos de las cabeceras de glosa (II F12, IV F-05); la imagen final «con eco» de VI (el Ultra pregunta si es imagen de fuerza descomunal; se deja); los títulos «Alpes» y «hogar» de III (Luis).
+
+**Fuera de NATURPREHISTORIA** quedan «lectura mía/observación mía» y notas de proceso en NATURCIENCIA (1), NATURPOLÍTICA (1) y en la pieza de borradores de NATURA (3 + 2): se limpian cuando Luis lo diga.
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
