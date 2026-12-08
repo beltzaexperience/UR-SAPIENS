@@ -4611,3 +4611,13 @@ El recuadro «UR» y el título de la banda comparten ahora la misma regla de ta
 ### 306. Cabecera: un paso más de tamaño (8/12/2026)
 
 **Luis:** «Amplía UR ANOMALÍA RUPESTRE un par de puntos y vamos ajustando hasta que se vea bien.» La regla común de «UR» y del título pasa a `clamp(1rem, 6,2vw − 5px, 5,8rem)`: a 1400 px, de 79 a 81,8 px; a 1920, de 89,6 a 92,8 px. Cabe sin desbordar y sin mover los logos en 1920, 1400, 1200, 1000, 700 y 420 px (a 700 y 420 el hueco entre el título y el símbolo ya es el mínimo de 16 px: ahí no se puede crecer más). El Marcador no varía.
+
+### 307. NATURPREHISTORIA II y III en el formato de V (8/12/2026)
+
+**Luis:** «Seguimos con NAT.»
+
+**II.** Negaciones pasadas a afirmativo («lo dejan abierto las excavaciones antiguas», «el ADN lo deja abierto», «entre ellos falta conexión genética», «el parentesco necesita genomas», «esos niveles carecen de arte mueble», «las sitúan en una fase antigua o media; desde Sonneville-Bordes se pensaba que eran del final», «se hallan siempre junto a los hogares, lejos de contextos funerarios y de cuevas pintadas»); la pregunta final queda «La mujer de Isturitz es un hueso con fecha y con ADN: una mujer, sin nombre de diosa»; frase de UR en el apartado del sílex («Los pasos del Pirineo y los valles del Oria, del Bidasoa y del Adour son las vías de ese mapa, agua en movimiento.»); definiciones en la primera entrada de glosa de haplogrupo, microranurado, clúster, DATES, buril de Noailles, microgravettes, modelo bayesiano y flysch. Sin frases de más de 58 palabras.
+
+**III.** La entradilla y el organigrama dicen «los caminos siguieron abiertos»; «El hielo dejó el camino abierto: a mitad del máximo glaciar llegó a Francia, de lejos, una mujer, o el linaje de una mujer, con tres orígenes»; «Lo notable es lo que el utillaje calla»; «Cada fuente va por su lado» sustituye a «ninguna fuente lo une/explica»; la Dama Roja y Cuzoul con sus afirmativos; definiciones de facies, navettes, Badegoliense y clúster en la glosa. III no lleva frase de UR (la acordada era para II, IV y V).
+
+**Marcador:** +78 palabras y +729 caracteres. URS 322.556 palabras (≈1290 pág.); piezas reales 411.853 (≈1647); TOTAL 429.192 (≈1717); TOTAL DEL LIBRO 410.078 (≈1640); espejo 121.939. `errores JS: 3 []` (el 4 anterior incluía la imagen remota de Flickr).
