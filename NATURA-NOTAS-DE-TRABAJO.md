@@ -4495,3 +4495,23 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Marcador:** +19 palabras y +85 caracteres respecto de la nota 295. URS 323.460 palabras (≈1294 pág.); TOTAL 430.096 (≈1720 pág.); TOTAL DEL LIBRO 410.982 (≈1644 pág.); fila espejo de NATURA 122.843. `errores JS: 4 []`.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 297. Calavera y marcadores en NATURPREHISTORIA II a VI; Relojero Ultra; ocho lectores (7 y 8/12/2026)
+
+**Luis:** «Revisa todas las pestañas de NAT que no tengan calavera y marcadores y pónselos. Luego pasa al relojero ultra por estas pestañas y termina pasando a los lectores para la calificación.»
+
+**1. Calavera y marcadores.** Las pestañas II a VI de NATURPREHISTORIA (la I ya los llevaba) reciben en el resumen la marca flotante a la derecha `☠ NO TOCAR!!! (*-tit) (*-red) (*-nor)`. Commit `ecc9f17`. Marcador sin variación de palabras en este paso.
+
+**2. Relojero Ultra (Norma 62).** Cinco informes, uno por pestaña (II a VI), más una hoja conjunta para Luis: `INFORME-RELOJERO-ULTRA-NATURPREHISTORIA-{II,III,IV,V,VI}-07-12-26.md` y `…-HOJA-08-12-26.md` (commit `70b3fc7`). Matriz de 112 normas (C/H/N/O/D/NM; orgánicos/fricciones): II 49/36/13/7/3/4; 22/15 · III 51/37/16/1/3/4; 18/16 · IV 49/44/11/5/3/0; 19/22 · V 51/38/16/2/3/2; 26/15 · VI 47/43/9/7/3/3; 23/13. **Ninguna pieza se ha corregido:** las cinco llevan ☠ NO TOCAR y la Norma 62 (II.8) exige la autorización expresa de Luis, pieza por pieza.
+   - **Incidente:** los cinco subagentes del Ultra murieron por límite de uso (HTTP 429, límite de cinco horas); se reanudaron con SendMessage tras el reinicio y los cinco terminaron. Se deja dicho porque el informe de cada pieza recoge el trabajo completo, no un tramo.
+   - **Alcance honesto:** el recorrido 1 (Baroja-Orwell) es lectura de lector; el contraste con fuentes es solo cuerpo frente a glosa y FUENTES.md, no frente al PDF; Marcador, perplejidad y otras medidas «no medida» donde la herramienta no corre. El análisis 18 usó la caché de canon `/tmp/ur-canon/datos_canon.pkl` (7 obras, generada el 02/12 por `preparar-entorno.sh`); **su procedencia hay que confirmarla con Luis** antes de dar por buenas las cifras de ese recorrido.
+
+**3. Ocho lectores** (Norma IV.3, método de `lectura-rubrica.md`). Dos rondas: R1 = II, III, IV; R2 = V, VI; cada una con Cultura y Kurt y Shakur como líneas base y Angostura (3,50) e Islandia I (3,16) como anclas. Notas ajustadas: **II 4,30 · III 4,25 · IV 3,86 · V 3,66 · VI 4,01**; las cinco **α**. II ≈ III (+0,05, ruido); IV por debajo de II y III en 8 de 8; **VI por encima de V en 8 de 8 (+0,35)**. Informe: `INFORME-LECTURA-OCHO-LECTORES-NATURPREHISTORIA-08-12-26.md` (notas, criterios, deberes con recuento, lo vivo, salida íntegra).
+   - **Dato corregido y declarado:** el lector 7 de R2 rotuló al revés sus dos últimos textos (su «T5» describía V y su «T6», VI, al contrario que el mapa); se invirtió su par en el cálculo y se deja el cálculo sin corregir en el apéndice (V 3,70 / VI 3,97 tal como llegó; 3,66 / 4,01 corregido).
+   - **Lo más repetido:** densidad de cifras/siglas/autores sin ancla (II 8/8, V 8/8); «lectura mía» repetido (III 8/8, VI 8/8, V 6/8, IV 5/8); VI: último apartado de más de 500 palabras en un solo párrafo (8/8 frío); V: ritmo de informe sin imagen (7/8); notas de proceso en el cuerpo de V y VI («no he leído a Rix», «Falta leer el artículo principal de Olalde»).
+   - **Deberes de forma propuestos, sin aplicar:** (a) declarar la licencia «lectura mía» una vez por apartado; (b) pasar las notas de proceso a «no consultado»; (c) citas explícitas en lugar de «la pestaña III»; (d) partir los párrafos monolíticos; (e) V: abrir con el Pirineo que une y el Ebro que separa y con la obsidiana de Lipari.
+   - **Cautela:** los lectores son subagentes del mismo modelo; ordenan y sacan reparos, no validan; la «evidencia» 4,8 a 5,0 es el aspecto de la glosa, la verdad la mide el Ultra.
+
+**Pendiente de Luis:** autorización (o no) para corregir lo que el Ultra marcó como «orgánico» en las cinco piezas; firma de las cinco filas tipo O por pieza; decisión sobre los deberes (a) a (e); confirmar la procedencia de la caché de canon; revisar las frases mías que el Ultra señaló como más fuertes que la fuente (V «solo se modelan», II «los tres» de Sunghir, IV «mismo ancestro», III tagline, VI «en los dos sentidos»).
+
+**Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado. `errores JS: 4 []` sin variación (no se ha tocado el HTML en este paso).
