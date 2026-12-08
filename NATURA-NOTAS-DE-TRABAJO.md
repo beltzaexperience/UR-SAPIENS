@@ -4538,3 +4538,17 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Fuera de NATURPREHISTORIA** quedan «lectura mía/observación mía» y notas de proceso en NATURCIENCIA (1), NATURPOLÍTICA (1) y en la pieza de borradores de NATURA (3 + 2): se limpian cuando Luis lo diga.
 
 **Solo NAT.** Nada de URS ni de URIM fuera de NAT tocado.
+
+### 299. Fuera los tics de primera persona en todo NAT; «eco» con respaldo (8/12/2026)
+
+**Luis:** «Limpia todas las "lecturas mías" y cualquier tic similar, usa las normas del libro en todo NAT. ¿Eco tiene respaldo?» (y acepta los puntos 2, 3 y 4 de la tanda anterior).
+
+**Criterio** (Normas XXV e IV.2.2 y IV.2.5): el texto no explica cómo se leyó ni de quién es cada inferencia; lo que la fuente no dice se dice como hecho de la fuente («El capítulo no dice que…»), no como autoría («es lectura mía»); lo que se leyó de un capítulo se cita como páginas, no como lectura.
+
+**Hecho en NAT (piezas del libro):** fuera «lectura mía», «observación mía», «recuento mío», «es la mía», «es mío», «la leí como imagen», «lo que me hace decir», «lo doy por probado», «Leídas las págs. …» (→ «Págs. …»), «Página(s) leída(s) en la imagen» (→ «Página(s) de la imagen») y «el resto, no», en ESPEJO NATURFILOLOGÍA, NATURETIMOLOGÍA I, NATURCIENCIA I y II, NATURPOLÍTICA y NATURPREHISTORIA I a VI.
+
+**Sin tocar:** (a) «traducción mía» y «traducciones mías» (atribuyen la traducción de una cita; unas 200 apariciones); (b) las autoatribuciones «del libro» («es lectura del libro», «licencia del libro», «es hipótesis del libro»), 12 casos, que son la licencia declarada del método y que Luis decide; (c) la pieza de borradores de NATURA (registro de trabajo con «Razonable (mío)», «Contrastado lo leído», «no sé si»), que no es texto del libro.
+
+**«Eco» (cierre de VI).** Tiene respaldo en el propio libro, no en VI: NATURPREHISTORIA I, «Eco: la cueva también responde» (Reznikoff 2006: Le Portel 80 %, Niaux 90 %, Arcy-sur-Cure más del 80 % de las imágenes en lugares que resuenan; Díaz-Andreu et al. 2015). Es una hipótesis en contraste y **ninguna fuente estudia la acústica de Isturitz**. VI recibe una entrada de glosa (14) que remite a esa sección y lo declara.
+
+**Marcador:** +26 palabras y +215 caracteres respecto de la nota 298. URS 323.139 palabras (≈1293 pág.); piezas reales 412.436 (≈1650); TOTAL 429.775 (≈1719); TOTAL DEL LIBRO 410.661 (≈1643); espejo 122.522. `errores JS: 4 []`.
