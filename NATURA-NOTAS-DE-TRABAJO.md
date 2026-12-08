@@ -4595,3 +4595,9 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Luis:** «Runas bien. Pero los logos tienen el fondo blanco y tiene que ser transparente.»
 
 El símbolo UR-SAPIENS se cargaba de una imagen remota (Flickr) que, por lo visto, trae el cuadrado en blanco. Se sustituye, en sus dos apariciones (banda roja de cabecera y portada), por el símbolo que Luis adjuntó, que sí es transparente (WebP con canal alfa, 896 × 896), **incrustado en el propio HTML** y guardado también como `UR_SIMBOLO_transparente.webp`. Comprobado en Chromium: el cuadrado exterior toma el color del papiro en la portada (242, 237, 230) y el rojo en la banda (176, 26, 26); las runas de Irulegi se ven. El puño de Beltza Records sigue siendo la imagen remota de GitHub Pages (el contenedor no la descarga y no se ha podido comprobar). Sin cambios de texto: el Marcador no varía.
+
+### 304. Cabecera: «UR ANOMALÍA RUPESTRE» en una línea (8/12/2026)
+
+**Luis:** «Si quitas SAPIENS, ¿entraría ANOMALÍA RUPESTRE? […] Me gustaría UR ANOMALÍA RUPESTRE al mismo tamaño […] ¿Y reduciendo un poco, para que no desplace los logos? […] No hay que hacer nada con el resto de UR-SAPIENS.»
+
+Solo cambia el título de la banda roja de cabecera: «SAPIENS» pasa a «ANOMALÍA RUPESTRE», en una línea, con la letra proporcional al ancho de pantalla (`clamp(1rem, 5,5vw − 6px, 5,6rem)`) y el espaciado de 0,12 a 0,08 em. Medido en Chromium: a 1400 px la letra baja de 112 a 71 px y el símbolo UR y el puño de Beltza quedan **en la misma posición que antes** (x = 1003 y 1138); a 1200, 1000 y 700 px caben sin desbordar; a 1920 px llega a 89,6 px. En móvil (420 px) el puño sobresale 24 px del borde, frente a los 80 px que ya sobresalía con SAPIENS. Sin más cambios: el resto de «UR-SAPIENS» (enlace de la barra, notas) se deja. El Marcador no varía.
