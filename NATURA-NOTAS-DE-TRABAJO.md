@@ -4607,3 +4607,7 @@ Solo cambia el título de la banda roja de cabecera: «SAPIENS» pasa a «ANOMAL
 **Luis:** «Hay que ajustar. UR tiene que tener el mismo tamaño que ANOMALÍA RUPESTRE.»
 
 El recuadro «UR» y el título de la banda comparten ahora la misma regla de tamaño y de espaciado (`font-size: clamp(1rem, 6vw − 5px, 5,6rem)`, `letter-spacing: 0,08em`). Medido en Chromium, UR y título tienen la misma altura de letra en todos los anchos: 89,6 px a 1920, 79 px a 1400, 67 a 1200, 55 a 1000, 37 a 700 y 20 a 420 px. El símbolo UR y el puño de Beltza quedan donde estaban (x = 1003 y 1138 a 1400 px) y a 420 px ya no sobresale nada de la banda. El Marcador no varía.
+
+### 306. Cabecera: un paso más de tamaño (8/12/2026)
+
+**Luis:** «Amplía UR ANOMALÍA RUPESTRE un par de puntos y vamos ajustando hasta que se vea bien.» La regla común de «UR» y del título pasa a `clamp(1rem, 6,2vw − 5px, 5,8rem)`: a 1400 px, de 79 a 81,8 px; a 1920, de 89,6 a 92,8 px. Cabe sin desbordar y sin mover los logos en 1920, 1400, 1200, 1000, 700 y 420 px (a 700 y 420 el hueco entre el título y el símbolo ya es el mínimo de 16 px: ahí no se puede crecer más). El Marcador no varía.
