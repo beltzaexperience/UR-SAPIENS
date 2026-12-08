@@ -4552,3 +4552,18 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **«Eco» (cierre de VI).** Tiene respaldo en el propio libro, no en VI: NATURPREHISTORIA I, «Eco: la cueva también responde» (Reznikoff 2006: Le Portel 80 %, Niaux 90 %, Arcy-sur-Cure más del 80 % de las imágenes en lugares que resuenan; Díaz-Andreu et al. 2015). Es una hipótesis en contraste y **ninguna fuente estudia la acústica de Isturitz**. VI recibe una entrada de glosa (14) que remite a esa sección y lo declara.
 
 **Marcador:** +26 palabras y +215 caracteres respecto de la nota 298. URS 323.139 palabras (≈1293 pág.); piezas reales 412.436 (≈1650); TOTAL 429.775 (≈1719); TOTAL DEL LIBRO 410.661 (≈1643); espejo 122.522. `errores JS: 4 []`.
+
+### 300. Fuera «traducción mía» de la glosa; fechas en AP; V en afirmativo y cierre de UR (8/12/2026)
+
+**Luis:** «"Traducción mía": 207 apariciones. Esto está en cuerpo o glosa. Si está en cuerpo tampoco es pertinente […] con las comillas no es suficiente? […] a. C. no me gusta, me gusta más siempre y en todo el libro "AP" […] todo en afirmativo, mismas normas que el resto del libro […] el libro los lee, no: se interpreta que es el libro el que lo lee así.»
+
+**Hecho.**
+- **«Traducción(es) mía(s)»:** las 207 estaban en glosa (ninguna en cuerpo); quitadas todas en NAT. Las dos que daban información se reescriben («3,5 en castellano:», «En castellano, pervenit es…»).
+- **Fechas en NATURPREHISTORIA I a VI:** «BP», «B.P.» y «cal BP» pasan a «AP» y «cal AP» fuera de las citas literales; las fechas «a. C.» y «d. C.» pasan a AP (año + 1950; los siglos, a su centro, «hacia 2.400 AP»; los milenios nominales del apartado de la obsidiana se dejan porque no llevan «a. C.»). Las citas entre comillas conservan la fecha de la fuente.
+- **V:** negaciones pasadas a afirmativo (se quedan al norte del Ebro, falla, queda abierto, puede ser otra señal, convivieron separados, es una huella débil, el R1b llega solo con el Bronce, solo se ve de forma indirecta); definición de Tardiglaciar, aziliense, mtDNA, Complejo Impreso-Cardial, cerámica lineal, Chasense, Sepulcros de Fossa, haplogrupos Y y campaniforme en la primera entrada de glosa en que aparecen; cierre con «Los valles, los ríos y el mar son las vías de todo esto, agua en movimiento.» (sin «el libro los lee»).
+
+**Normas que lo sustentan:** I.3 (UR no mendiga legitimidad: prohibidas las frases que distinguen «lectura documentada» de «lectura simbólica de UR»; techo de una frase de encuadre por pieza), VIII bis (sin coletilla justificativa), XXV (prohibida la justificación narrativa), IV.2.2 (sin notas de proceso en la glosa), IV.2.5 (inferencia del autor en voz de autor, sin muletillas) y 32 bis (la cobertura repetida es tic).
+
+**Pendiente de Luis:** lista de autoatribuciones «del libro» («Para el libro…», «es lectura del libro», «licencia declarada», «hipótesis del libro y no hallazgo») para eliminar o sustituir por UR; fechas históricas con «a. C.» fuera de NATURPREHISTORIA (NATURETIMOLOGÍA, NATURFILOSOFÍA, ESPEJO NATURFILOLOGÍA, NATURPOLÍTICA).
+
+**Marcador:** −444 palabras y −3.427 caracteres. URS 322.695 palabras (≈1291 pág.); piezas reales 411.992 (≈1648); TOTAL 429.331 (≈1717); TOTAL DEL LIBRO 410.217 (≈1641); espejo de NATURA 122.078. `errores JS: 4 []`.
