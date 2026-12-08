@@ -4589,3 +4589,9 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **IV en el formato de V.** Negaciones pasadas a afirmativo (quedan por explorar, la prueba queda pendiente, faltan datos, se explican sin…, «Tanto el ADN de Breslin como las puntas de Fasser señalan un solo sentido, de Italia hacia el oeste», «cada fuente va por su lado»); los cierres repetidos «ninguna fuente lo une/lo resuelve» sustituidos («las fuentes las tratan por separado», «la pregunta sigue abierta»); el cierre de la pieza con la frase de UR («El Po, el Adriático y el Ródano son las vías de todo esto, agua en movimiento.»); definiciones en la primera entrada de glosa en que aparecen clúster, haplogrupo, mtDNA, Bølling–Allerød, DATES, Aziliense, Dryas reciente y Laborien. La numeración de las 27 entradas cuadra.
 
 **Marcador:** +61 palabras y +398 caracteres. URS 322.478 palabras (≈1290 pág.); piezas reales 411.775 (≈1647); TOTAL 429.114 (≈1716); TOTAL DEL LIBRO 410.000 (≈1640); espejo 121.861. `errores JS: 4 []`.
+
+### 303. Símbolo UR transparente incrustado (8/12/2026)
+
+**Luis:** «Runas bien. Pero los logos tienen el fondo blanco y tiene que ser transparente.»
+
+El símbolo UR-SAPIENS se cargaba de una imagen remota (Flickr) que, por lo visto, trae el cuadrado en blanco. Se sustituye, en sus dos apariciones (banda roja de cabecera y portada), por el símbolo que Luis adjuntó, que sí es transparente (WebP con canal alfa, 896 × 896), **incrustado en el propio HTML** y guardado también como `UR_SIMBOLO_transparente.webp`. Comprobado en Chromium: el cuadrado exterior toma el color del papiro en la portada (242, 237, 230) y el rojo en la banda (176, 26, 26); las runas de Irulegi se ven. El puño de Beltza Records sigue siendo la imagen remota de GitHub Pages (el contenedor no la descarga y no se ha podido comprobar). Sin cambios de texto: el Marcador no varía.
