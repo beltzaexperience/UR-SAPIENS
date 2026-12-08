@@ -4601,3 +4601,9 @@ El símbolo UR-SAPIENS se cargaba de una imagen remota (Flickr) que, por lo vist
 **Luis:** «Si quitas SAPIENS, ¿entraría ANOMALÍA RUPESTRE? […] Me gustaría UR ANOMALÍA RUPESTRE al mismo tamaño […] ¿Y reduciendo un poco, para que no desplace los logos? […] No hay que hacer nada con el resto de UR-SAPIENS.»
 
 Solo cambia el título de la banda roja de cabecera: «SAPIENS» pasa a «ANOMALÍA RUPESTRE», en una línea, con la letra proporcional al ancho de pantalla (`clamp(1rem, 5,5vw − 6px, 5,6rem)`) y el espaciado de 0,12 a 0,08 em. Medido en Chromium: a 1400 px la letra baja de 112 a 71 px y el símbolo UR y el puño de Beltza quedan **en la misma posición que antes** (x = 1003 y 1138); a 1200, 1000 y 700 px caben sin desbordar; a 1920 px llega a 89,6 px. En móvil (420 px) el puño sobresale 24 px del borde, frente a los 80 px que ya sobresalía con SAPIENS. Sin más cambios: el resto de «UR-SAPIENS» (enlace de la barra, notas) se deja. El Marcador no varía.
+
+### 305. Cabecera: «UR» y «ANOMALÍA RUPESTRE» del mismo tamaño (8/12/2026)
+
+**Luis:** «Hay que ajustar. UR tiene que tener el mismo tamaño que ANOMALÍA RUPESTRE.»
+
+El recuadro «UR» y el título de la banda comparten ahora la misma regla de tamaño y de espaciado (`font-size: clamp(1rem, 6vw − 5px, 5,6rem)`, `letter-spacing: 0,08em`). Medido en Chromium, UR y título tienen la misma altura de letra en todos los anchos: 89,6 px a 1920, 79 px a 1400, 67 a 1200, 55 a 1000, 37 a 700 y 20 a 420 px. El símbolo UR y el puño de Beltza quedan donde estaban (x = 1003 y 1138 a 1400 px) y a 420 px ya no sobresale nada de la banda. El Marcador no varía.
