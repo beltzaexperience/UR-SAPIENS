@@ -4567,3 +4567,15 @@ Total de glosas: de 124 entradas y 35.189 palabras a 118 entradas y unas 13.000 
 **Pendiente de Luis:** lista de autoatribuciones «del libro» («Para el libro…», «es lectura del libro», «licencia declarada», «hipótesis del libro y no hallazgo») para eliminar o sustituir por UR; fechas históricas con «a. C.» fuera de NATURPREHISTORIA (NATURETIMOLOGÍA, NATURFILOSOFÍA, ESPEJO NATURFILOLOGÍA, NATURPOLÍTICA).
 
 **Marcador:** −444 palabras y −3.427 caracteres. URS 322.695 palabras (≈1291 pág.); piezas reales 411.992 (≈1648); TOTAL 429.331 (≈1717); TOTAL DEL LIBRO 410.217 (≈1641); espejo de NATURA 122.078. `errores JS: 4 []`.
+
+### 301. Logos sin fondo blanco; AP en todo NAT; fuera las autoatribuciones «del libro» (8/12/2026)
+
+**Luis:** «Primero revisa los logos UR: el fondo se ve blanco en vez de papiro. 3. AP extiende. Autoatribuciones "del libro": OK.»
+
+**Logos.** Los dos del signario de Irulegi (`IRULEGI_UR1_final.png`, `IRULEGI_UR2_final.png`) ya son PNG con fondo transparente (se comprobó el canal alfa). El símbolo UR-SAPIENS (dos veces: banda roja y portada) y el puño de Beltza Records son imágenes remotas (Flickr y GitHub Pages) que el contenedor no puede descargar, de modo que no se ha podido inspeccionar su fondo. Para que el fondo blanco deje ver el papiro (y, en la banda de cabecera, el rojo) **sin tocar los originales**, las cinco `<img>` llevan `mix-blend-mode: multiply`. Comprobado en Chromium con un logo de prueba de fondo blanco opaco: sin la regla, píxel (255,255,255); con ella, el color del papiro (242,237,230) en la portada y el rojo (176,26,26) en la banda. Si el defecto persiste, hay que sustituir el PNG remoto por uno transparente.
+
+**AP en todo NAT.** Las fechas históricas «a. C.» y «d. C.» de ESPEJO NATURFILOLOGÍA, NATURETIMOLOGÍA y NATURFILOSOFÍA pasan a AP fuera de las citas literales (año + 1950; los siglos, a su centro: «hacia 2.150 AP»). Las comillas conservan la fecha de la fuente; los títulos citados no se tocan.
+
+**Autoatribuciones «del libro» (lista B, 27 casos).** Eliminadas o sustituidas por UR, según la lista aprobada: «la lectura del libro» → «UR»; «Es una propuesta del libro», «es lectura del libro», «Una licencia, declarada», «esas fuentes no lo dicen», «identificación del libro», la cita de la «nota de verificación» y «la declara lectura falsa» (fuera); «Para el libro,» queda como «Para UR,» en dos casos y desaparece en cuatro; VI cierra con «UR pone el agua como hilo de los caminos que da la ciencia: URA el agua, UR el origen y URA la acción de nacer». Las 14 entradas de VI y la numeración de las seis pestañas de NATURPREHISTORIA cuadran con sus llamadas.
+
+**Marcador:** −278 palabras y −1.424 caracteres. URS 322.417 palabras (≈1290 pág.); piezas reales 411.714 (≈1647); TOTAL 429.053 (≈1716); TOTAL DEL LIBRO 409.939 (≈1640); espejo 121.800. `errores JS: 4 []`.
