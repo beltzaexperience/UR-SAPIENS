@@ -1,0 +1,276 @@
+lectores con resultados: 8 de 8
+
+criterio                 g1         g2         g3    cultura         ks  angostura  islandia1
+aporte                 4.06       3.56       3.38       4.19       3.31       3.00       2.19
+prosa                  3.50       3.25       3.06       3.56       3.31       3.88       2.69
+evidencia              4.25       4.69       4.69       3.88       3.62       1.94       1.94
+publico                3.19       2.62       2.50       3.75       4.00       3.69       2.56
+editores               3.81       3.50       3.19       4.00       3.25       2.50       2.06
+entrada                4.00       4.06       3.69       3.56       3.69       4.12       3.44
+emocion                2.81       2.56       2.50       3.25       3.62       3.81       2.19
+noespecialista         3.06       2.19       2.06       3.62       4.06       3.50       3.12
+memorabilidad          3.69       3.12       3.00       3.94       3.69       3.62       2.50
+
+g1         bruta 3.76 (calidad 3.94, impacto 3.50; desv 0.09; 3.60 a 3.90) · AJUSTADA 4.45 (4.13 a 4.78)
+g2         bruta 3.52 (calidad 3.83, impacto 3.06; desv 0.10; 3.40 a 3.70) · AJUSTADA 4.21 (3.93 a 4.68)
+g3         bruta 3.36 (calidad 3.71, impacto 2.84; desv 0.21; 3.00 a 3.70) · AJUSTADA 4.05 (3.53 a 4.48)
+cultura    bruta 3.88 (calidad 3.88, impacto 3.88; desv 0.17; 3.60 a 4.10) · AJUSTADA 4.56 (4.08 a 4.83)
+ks         bruta 3.50 (calidad 3.42, impacto 3.62; desv 0.19; 3.30 a 3.90) · AJUSTADA 4.19 (3.68 a 4.43)
+angostura  bruta 3.00 (calidad 2.94, impacto 3.09; desv 0.27; 2.60 a 3.40)
+islandia1  bruta 2.29 (calidad 2.27, impacto 2.31; desv 0.17; 2.10 a 2.60)
+
+Ajuste medio de calibración por lector: 1:+0.78, 2:+0.83, 3:+0.98, 4:+0.68, 5:+0.73, 6:+0.38, 7:+0.58, 8:+0.53
+
+Diferencia g1 − g2: media +0.24 (desv 0.12); a favor de g1: 8, empates: 0, a favor de g2: 0
+
+Letra: α desde 3,34 de nota ajustada; β de 2,74 a 3,33; γ por debajo (escala con calibración).
+
+=== g1: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «El agua elige el sitio y el peñón recibe el culto "luego".» (Cabré, 1915).
+  FRIO: «Agua y cerebro», con porcentajes y yacimientos encadenados bajo «Según el capítulo»; el tramo de Holm y Lommel; el apéndice final de sanguijuelas y esponjas, que parece de otra pieza.
+  VIVO: Ekain, la cueva «fósil» que tenía un río subterráneo; y Lascaux, donde por conservar se drenó el agua y se rompió el equilibrio.
+  REPAROS: «Según el capítulo» repetido hasta cansar; mucho resumen de terceros y poca voz propia; el juego UR/unconditioned response, forzado; remisiones opacas a otros textos del libro; la tesis del agua se da por supuesta.
+  SACA: «La boca se hace agua, y su sigla es UR.»; «Es la captura de ríos de NATURETIMOLOGÍA III.»
+--- lector 2
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: El bloque de agua corporal y simio acuático; la acumulación de resúmenes (Fossati, Utrilla, Holm, Lommel); Lascaux, Thaïs, Ishango y Nabta Playa; cierre sobre moneda y botica.
+  VIVO: Cabré y el orden de su frase («luego»); Ekain y el río oculto; «La boca se hace agua, y su sigla es UR» con Pavlov.
+  REPAROS: Largo y heterogéneo; hipótesis frágiles (simio acuático, Reznikoff, Esteve Blanch) a menudo apoyadas en un solo capítulo; algunas conexiones con UR forzadas.
+  SACA: «Se piensa con agua»; «La especie que nació del agua sigue buscando agua cuando mira al cielo»; «un millón a uno»; «oído de surfista».
+--- lector 3
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: «Agua y cerebro» al principio (porcentajes, simio acuático, pueblos del mar) y los resúmenes de Holm, Lommel, sanguijuelas y esponjas al final: cadena de datos prestados.
+  VIVO: Cabré en 1915 y su «luego»: «El agua elige el sitio y el peñón recibe el culto»; también el río hallado bajo Ekain y Lascaux «donde se quitó agua».
+  REPAROS: Hipótesis acuática y «Se piensa con agua» pesan más de lo que prueban; el bloque Rasilla se repite; el juego con la sigla UR; algún apartado sin vínculo claro con la tesis.
+  SACA: «La boca se hace agua, y su sigla es UR.»; «La especie que nació del agua sigue buscando agua cuando mira al cielo.»; «oído de surfista».
+--- lector 4
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: La sección inicial de porcentajes y pueblos buceadores, encadenada con «Según…», y los resúmenes de Utrilla, Fossati y el recuento de nombres aragoneses.
+  VIVO: Ekain, la cueva «fósil» con río; Cabré nombrando cuevas por el agua; Lascaux drenada; «El agua puso el color, lo guardó y lo gasta, y la peor es la que lleva la mano.»
+  REPAROS: Densidad de citas que frena el ritmo; el juego UR = unconditioned response es ingenioso pero forzado; el simio acuático descansa en hipótesis débiles; final disperso (sanguijuelas, esponjas).
+  SACA: «La boca se hace agua, y su sigla es UR.» / «El eco de una cueva pintada es la forma que el agua dejó al irse.»
+--- lector 5
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: Los párrafos de porcentajes sobre agua corporal y el tramo de resúmenes (Utrilla, Fossati, Lascaux, Thaïs): citas apiladas.
+  VIVO: Ekain, la cueva «fósil» con río oculto, y Cabré: el agua elige el sitio y el peñón recibe el culto «luego».
+  REPAROS: Mucho andamiaje de capítulos ajenos; salto a conciencia y Pavlov; el agua como causa se sugiere más que se prueba.
+  SACA: «La boca se hace agua, y su sigla es UR.»; «La especie que nació del agua sigue buscando agua cuando mira al cielo.»
+--- lector 6
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: Porcentajes de agua corporal y pueblos buceadores; migraciones de Homo; catálogo de resúmenes (Utrilla, Fossati); tramo de cauries, sanguijuelas y esponjas, de tesis más débil.
+  VIVO: Ekain, la cueva «fósil» que tenía un río; Cabré y su «luego» («El agua elige el sitio y el peñón recibe el culto»); Reznikoff y el sonar.
+  REPAROS: Capítulo-mosaico, con saltos (conciencia, rana, Pavlov, moneda); hipótesis acuática y Esteve Blanch avisadas pero ocupan sitio; el nexo con UR a veces solo es compañía; glosa muy pesada.
+  SACA: «La boca se hace agua, y su sigla es UR.»; «Se piensa con agua.»; «los sapiens habrían contado con lluvias monzónicas».
+--- lector 7
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: Primera sección, catálogo de pueblos y fechas (moken, Oceanía, Monte Verde); recuento de los 85 yacimientos de Royo Guillén; el tramo final de cauries, sanguijuelas y esponjas.
+  VIVO: «La boca se hace agua, y su sigla es UR»: el juego con Pavlov, y la cuenta de Reznikoff hecha a ciegas, con un zumbido en la oscuridad.
+  REPAROS: Muy denso en nombres; cada párrafo cierra con una cita; a veces el agua se impone a datos que no la piden; algunas conexiones de UR son más ingenio que prueba.
+  SACA: «desequilibrio entre uranio y torio»; «situlum»; «*situlone»; «espeleotemas»; «lixiviación».
+--- lector 8
+  ENGANCHA: «El nombre de la cueva de El Sidrón viene del agua, de la vasija que la recoge, y hoy se oye como un nombre de persona.»
+  FRIO: Primera mitad (porcentajes de agua corporal, lípidos, hipótesis acuática) y los resúmenes de Fossati, Utrilla e ICOMOS (Thaïs, Ishango, Nabta), apilados.
+  VIVO: Ekain, la cueva «fósil» con río subterráneo; Cabré y su «luego»; Pavlov: «lo que Pavlov enseñó a un perro fue a hacer agua con un timbre».
+  REPAROS: Apoya mucho en una sola obra colectiva. Simio acuático y encefalización dependen de hipótesis débiles. El juego UR = unconditioned response es coincidencia gráfica. Salto entre temas. Glosas muy largas.
+  SACA: «La especie que nació del agua sigue buscando agua cuando mira al cielo»; «Se piensa con agua»; «La boca se hace agua, y su sigla es UR».
+
+=== g2: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: Las cifras de sílex de Usategi, Gargas y Calvo y Arrizabalaga; el modelo bayesiano del Noailliense; las listas de yacimientos con siglas, que se encadenan sin respiro.
+  VIVO: La mujer de Isturitz y la duda genética: «Un genoma dice de quién desciende una persona; si ella viajó, o si fueron otros los que llegaron, el ADN lo deja abierto.»
+  REPAROS: Exceso de cautelas y de nombres propios; digresiones (Cosquer, Noailliense, Venus) que diluyen el hilo; el agua casi no aparece; remite a capítulos que el lector no tiene (III y IV).
+  SACA: «Los pasos del Pirineo y los valles del Oria, del Bidasoa y del Adour son las vías de ese mapa, agua en movimiento.»; «La hipótesis de UR es que el lugar importaba por el agua.»
+--- lector 2
+  ENGANCHA: «Un genoma dice de quién desciende una persona; si ella viajó, o si fueron otros los que llegaron, el ADN lo deja abierto.»
+  FRIO: Catálogos de sílex y porcentajes (Usategi, Gargas, Calvo y Arrizabalaga); cifras de bóvidos y patas; el apartado auriñaciense con Altxerri, White y Tomášková.
+  VIVO: La mujer de Isturitz y el pulso de mezcla; el cambio entre borrador y artículo publicado; el cierre: «una mujer, sin nombre de diosa».
+  REPAROS: Densidad de nombres, fechas y siglas sin respiro; la tesis de UR casi no aparece hasta el agua de Altxerri; cautelas constantes que frenan el avance; mucho catálogo de fuentes.
+  SACA: «clúster Věstonice», «haplogrupo mitocondrial M», «Fournol 85 sale como linaje hermano de Goyet Q116-1», «DATES», «teselas» culturales.
+--- lector 3
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: Los apartados de sílex de Calvo y Arrizabalaga y de Foucher (porcentajes, yacimientos, rutas) y el modelo bayesiano del Noailliense: densidad de fechas y nombres.
+  VIVO: «Un genoma dice de quién desciende una persona; si ella viajó, o si fueron otros los que llegaron, el ADN lo deja abierto.»; y el final, «sin nombre de diosa».
+  REPAROS: Frecuente «queda abierto»; mucha cita de terceros; el agua entra tarde y con calzador; la teselas, siglas y yacimientos pesan para un lector no experto.
+  SACA: «clúster Věstonice»; «Noailliense»; «Con el método DATES»; «teselas culturales»; «un tamaño efectivo de población de unos 200 a 500 individuos».
+--- lector 4
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: Los clústeres (Fournol, Věstonice, Goyet, DATES), los porcentajes de sílex de Gargas y la cronología noailliense del Riparo Mochi: nombres, fechas y cautelas en cascada.
+  VIVO: Sunghir, con el apareamiento evitado entre parientes, y el cierre: «Un genoma dice de quién desciende una persona; si ella viajó… el ADN lo deja abierto.»
+  REPAROS: Jerga genética y lítica sin explicar; el agua casi ausente pese a la tesis; muchas fuentes superpuestas; cautelas repetidas que diluyen el hilo; casi sin emoción.
+  SACA: «super-sitio» / «clúster Věstonice» / «teselas» culturales.
+--- lector 5
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: El tramo del Gravetiense: listas de yacimientos, porcentajes de sílex (Gargas, Usategi) y la cronología bayesiana del Noailliense.
+  VIVO: «Un genoma dice de quién desciende una persona» y el cierre: una mujer con fecha y ADN, sin nombre de diosa.
+  REPAROS: Densidad de autores, fechas y siglas; muletilla «queda abierto»; el agua entra con calzador; exceso de cautelas.
+  SACA: «La hipótesis de UR es que el lugar importaba por el agua.»; «agua en movimiento»; DATES, LGM y Z = 4,36 sin ayuda al lector.
+--- lector 6
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: Avalancha de autores, fechas y siglas en el tramo del sílex (Calvo y Arrizabalaga, Foucher con porcentajes de Gargas); Cosquer y sus tres fases; la cronología bayesiana del Noailliense.
+  VIVO: «Un genoma dice de quién desciende una persona; si ella viajó, o si fueron otros los que llegaron, el ADN lo deja abierto.» Y el cierre: «una mujer, sin nombre de diosa».
+  REPAROS: Muletilla «queda abierto»; densidad de nombres sin síntesis; el agua apenas aparece; la comparación borrador/artículo de 2025/2026 interesa más al especialista; pocas imágenes.
+  SACA: «con el método DATES, que fecha las mezclas a partir del propio genoma»; «el clúster Fournol»; «teselas» culturales; «Noailliense».
+--- lector 7
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: Todo el tramo de Calvo y Arrizabalaga: porcentajes de sílex, cuevas, rutas; Gargas con sus cifras; el modelo bayesiano del Noailliense.
+  VIVO: «Un genoma dice de quién desciende una persona; si ella viajó, o si fueron otros los que llegaron, el ADN lo deja abierto.» Y el cierre sobre «Venus» y la mujer sin nombre de diosa.
+  REPAROS: El «queda abierto» se repite hasta cansar; paso abrupto entre genoma, arte y piedra; el agua casi no aparece; lectura de especialista, sin escena que sostenga.
+  SACA: «haplogrupo mitocondrial M»; «con el método DATES»; «clúster Věstonice»; «Noailliense»; «microgravettes».
+--- lector 8
+  ENGANCHA: «La mujer de Isturitz murió hace unos treinta mil años, cuando el hielo aún crecía.»
+  FRIO: Tramo central de sílex de Usategi, Gargas y Calvo y Arrizabalaga, con porcentajes y yacimientos; luego Santaniello y el Noailliense, largo y con fechas apiladas.
+  VIVO: El cierre: «La mujer de Isturitz es un hueso con fecha y con ADN: una mujer, sin nombre de diosa». También Sunghir: parientes que no lo eran.
+  REPAROS: Ritmo de reseña de artículos. UR aparece forzado («agua en movimiento», «el lugar importaba por el agua») sin prueba. Muchas cautelas encadenadas. Glosa más larga que el cuerpo en algunos tramos.
+  SACA: «clúster Fournol»; «teselas culturales»; «difusión démica»; «Z = 4,36»; «GS-5.1».
+
+=== g3: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Lo notable es lo que el utillaje calla.»
+  FRIO: El tramo de Gorrotxategi con la lista de explicaciones ajenas; Béreiziat y el Ródano; Sécher y las facies; el epílogo de Gough's Cave, que cierra sin remate.
+  VIVO: La mujer de Cuzoul de Vers, con tres ascendencias y ADN compartido con Mal'ta a 6.900 km; y El Mirón, donde el genoma habla de gente y los objetos hablan de contacto.
+  REPAROS: «Cada fuente va por su lado» y «queda abierto», repetidos; siglas (MMA, FIR, BIR, DATES); el agua casi ausente; el lector corriente se pierde entre yacimientos y fechas.
+  SACA: «Es la pregunta de UR formulada en 1997 con plaquetas, con las fechas de entonces.»
+--- lector 2
+  ENGANCHA: «El hielo dejó el camino abierto: a mitad del máximo glaciar llegó a Francia, de lejos, una mujer, o el linaje de una mujer, con tres orígenes.»
+  FRIO: Enumeración de autores sobre semejanzas pirenaico-cantábricas (Gorrotxategi, Sécher, Langlais); facies y puntas de Lussac-Angles; plaquetas de Davidson; comparaciones entre mapas.
+  VIVO: La mujer de Cuzoul de Vers con tres ascendencias y 6.900 km hasta Mal'ta; el pulso de 19.200 años que «dejó poco o ningún rastro visible» en el utillaje.
+  REPAROS: Mismo molde que la pieza anterior: redundante en método y ritmo; fórmulas repetidas («queda abierto», «cada fuente va por su lado»); el final sobre cráneos se siente añadido.
+  SACA: «Facies a navettes», «IBD», «Lussac-Angles», «GoyetQ2», «balcano-itálica», «BIR», «DATES»; párrafos que acumulan siete yacimientos y tres siglas.
+--- lector 3
+  ENGANCHA: «El hielo dejó el camino abierto: a mitad del máximo glaciar llegó a Francia, de lejos, una mujer, o el linaje de una mujer, con tres orígenes.»
+  FRIO: Los párrafos de Gorrotxategi, Barandiarán, Sécher, Langlais y Béreiziat: catálogos de yacimientos, facies y paralelos ajenos, uno tras otro, sin respiro ni figura humana.
+  VIVO: «Lo notable es lo que el utillaje calla»: el pulso genético sin huella en las herramientas y los caninos de ciervo de la mujer de Saint-Germain-la-Rivière.
+  REPAROS: Muletilla «queda abierto» / «cada fuente va por su lado»; resumen de otros autores más que voz propia; densidad de nombres y fechas; la tesis de UR casi ausente, salvo Davidson.
+  SACA: «el clúster GoyetQ2 llegó de Francia occidental a Polonia»; «Es una enumeración, más que una medida.»; «facies a navettes»; siglas y nombres de yacimientos sin ancla.
+--- lector 4
+  ENGANCHA: «Durante el máximo glaciar los caminos siguieron abiertos».
+  FRIO: El bloque magdaleniense (Llonín, sílex de Chalosse, Gorrotxategi, plaquetas de Davidson), que enumera sitios y autores sin respiro, y las facies de Sécher.
+  VIVO: La mujer de Cuzoul de Vers con tres ascendencias, «Lo notable es lo que el utillaje calla» y el cierre con los cráneos tratados de Isturitz y Gough's Cave.
+  REPAROS: Redundante con II en redes y sílex; siglas en cascada (FIR, BIR, ANE, GoyetQ2); agua casi ausente; «cada fuente va por su lado» como muletilla.
+  SACA: «dejó poco o ningún rastro visible» / «facies a navettes» / «Magdaleniense medio antiguo».
+--- lector 5
+  ENGANCHA: «Durante el máximo glaciar los caminos siguieron abiertos»
+  FRIO: Las enumeraciones de facies, puntas y yacimientos (Sécher, Gorrotxategi, Béreiziat) y todo el bloque del Magdaleniense medio.
+  VIVO: La mujer de Cuzoul con tres ascendencias y los cráneos de Isturitz tratados como cadena ritual.
+  REPAROS: «Cada fuente va por su lado» y «queda abierto» repetidos; agua casi ausente; prosa de informe técnico.
+  SACA: «Es la pregunta de UR formulada en 1997 con plaquetas»; BIR, FIR, IBD sin definir; «Es una enumeración, más que una medida.»
+--- lector 6
+  ENGANCHA: «Durante el máximo glaciar los caminos siguieron abiertos»
+  FRIO: Magdaleniense en bloque (sílex de Chalosse, ballena, Llonín); Gorrotxategi y Béreiziat enumerando explicaciones; Davidson y las plaquetas, con fechas de 1997.
+  VIVO: «Lo notable es lo que el utillaje calla»: el pulso genético sin huella en las herramientas, con los caninos de ciervo de Saint-Germain; y los cráneos tratados de Isturitz.
+  REPAROS: «Cada fuente va por su lado» y «queda abierto» repetidos como cierre; apenas hay agua; mucha enumeración de otros autores; solapa con la II en Isturitz y las redes.
+  SACA: «cada fuente va por su lado»; «dejó poco o ningún rastro visible»; «Es la pregunta de UR formulada en 1997 con plaquetas».
+--- lector 7
+  ENGANCHA: «Durante el máximo glaciar los caminos siguieron abiertos: a mitad de él llegó a Francia, de lejos, el linaje de una mujer.»
+  FRIO: Enumeración de explicaciones de Gorrotxategi; los facies de Sécher; Béreiziat y los ejes fluviales; las plaquetas de Davidson; todo en forma de inventario.
+  VIVO: La mujer de Cuzoul de Vers con sus tres ascendencias y ADN compartido con Mal’ta a 6.900 km; y el pulso genético que «dejó poco o ningún rastro» en el utillaje.
+  REPAROS: Cautelas y «cada fuente va por su lado» muy repetidas; demasiados autores; pocas imágenes; el agua es apenas tema; cierre en Gough’s Cave que se dispersa.
+  SACA: «clúster GoyetQ2»; «ascendencia balcano-itálica»; «facies a navettes»; «Lussac-Angles»; «IBD».
+--- lector 8
+  ENGANCHA: «Durante el máximo glaciar los caminos siguieron abiertos: a mitad de él llegó a Francia, de lejos, el linaje de una mujer.»
+  FRIO: Casi todo el centro: catálogo de autores («Según… y su equipo…»), fechas calibradas y yacimientos encadenados, con la fórmula «deja abierto» repetida; Davidson, Sécher y Béreiziat se leen como reseña bibliográfica.
+  VIVO: El cierre de Isturitz: 74 % de cráneos tratados, cráneos en Gough's Cave, y la advertencia de que el ADN de los cráneos «queda por obtener».
+  REPAROS: Muy técnico, sin voz propia ni tesis UR casi hasta el final. Repetición de cautelas y de «cada fuente va por su lado». Acumulación de nombres e hitos para quien no es del gremio.
+  SACA: «El nombre de Lalinde figura así en dos mundos»; «clúster GoyetQ2»; «método DATES»; «IBD»; «Heinrich 2».
+
+=== cultura: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias, el pueblo se agota y obedecer deja de ser rentable.»
+  FRIO: El tramo de Edesa, el Mandylion y Kallirrhoé, que se aparta del hilo; la enumeración de Gunditjmara y Poverty Point; la lista de escrituras y tablillas.
+  VIVO: La Dama del Marfil tomada por varón por su ajuar; La Bastida y El Argar, con la desigualdad que acaba en revuelta.
+  REPAROS: Saltos temáticos entre Iberia, el euskera y Urhāy; el vínculo UR/Urhāy se da por hecho; tono de eslogan; cierre grandilocuente.
+  SACA: «la escritura, la lectura, la pintura, la escultura, la arquitectura, la agricultura, la literatura, la estructura y la tortura»; «Cuando la 'T' se desmorone, la Tierra se consuma».
+--- lector 2
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Párrafo del marfil de Valencina y Gavà (lista de materiales y yacimientos); tramo sobre Urhāy, Kallirrhoé y la leyenda de Abgar, que se aparta del hilo.
+  VIVO: Tribunal de las Aguas, jueves a las doce; y el final: la 'T' de Göbekli Tepe como coordinación sin coacción, «antes de que la 'T' se convierta en canal, tablilla e impuesto».
+  REPAROS: Salta de tema con rapidez (Iberia, Australia, Luisiana, Anatolia); el nombre Urhāy sostiene más de lo que prueba; la lista «escritura… tortura» es juego fónico.
+  SACA: «De ese trabajo salen la escritura, la lectura, la pintura… la tortura»; «Urhāy, "La Ciudad Bendita"» con Abgar y el Mandylion.
+--- lector 3
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: La cadena de materias y yacimientos del apartado «Cultivo y escritura» (marfil, variscita, obsidiana, cerveza) y el listado de culturas de «Agua y poder» van como inventario.
+  VIVO: El Tribunal de las Aguas, «todos los jueves a las doce», y la Dama del Marfil tomada por hombre; también el cierre sobre los pilares en 'T' de Göbekli Tepe.
+  REPAROS: Juego de sufijos (escritura, tortura…) que parece etimología; saltos Iberia-Australia-Urhāy sostenidos solo por el sonido UR; final cósmico grandilocuente; Kallirrhoé y Urhāy sin vínculo probado.
+  SACA: «En cada una, la secuencia UR queda bajo la 'T'.»; «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado.»
+--- lector 4
+  ENGANCHA: «Cultivar es decidir qué vive, qué se corta, qué se guarda y qué se deja morir.»
+  FRIO: El catálogo inicial (escritura… tortura), el repaso de marinos vascos (Red Bay, Urdaneta) y los saltos de la sección final: Gunditjmara, Poverty Point, Göbekli Tepe sin hilo claro.
+  VIVO: La Dama del Marfil tomada por hombre y el final de El Argar: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias, el pueblo se agota y obedecer deja de ser rentable.»
+  REPAROS: Muchos yacimientos acumulados sin jerarquía; el vínculo con UR a veces solo nominal (Urhāy); lo mejor es la glosa, que corrige el cuerpo; cierre cósmico algo retórico.
+  SACA: «En cada una, la secuencia UR queda bajo la 'T'.» / «UR seguirá su curso en un Universo helado.»
+--- lector 5
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: La lista de materiales de Gavà y los saltos a Gunditjmara y Poverty Point; la glosa de «Cultivo y escritura».
+  VIVO: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias», con la Dama del Marfil, La Almoloya y el Tribunal de las Aguas.
+  REPAROS: Serie en -ura forzada; Urhāy leído como UR por el sonido; secciones heterogéneas; cierre cósmico enfático.
+  SACA: «la escritura, la lectura, la pintura... y la tortura»; «Cuando la 'T' se desmorone, la Tierra se consuma»; «Anomalía Rupestre lee en las cuevas guipuzcoanas».
+--- lector 6
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Primer párrafo con la lista en -ura y su pretendida secuencia UR; salto brusco a Urhāy y Kallirrhoé; leyenda de Abgar y el Mandylion, que se aleja del hilo.
+  VIVO: La Dama del Marfil tomada por hombre; y Argar: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias, el pueblo se agota y obedecer deja de ser rentable.»
+  REPAROS: Bloques yuxtapuestos sin transición; juego de palabras tomado por demostración; UR de Urhāy sugerido sin argumento; cierre grandilocuente; pasajes de ficha sobre Valencina y Gavà.
+  SACA: «la estructura y la tortura. En cada una, la secuencia UR queda bajo la 'T'»; «Cuando la 'T' se desmorone, la Tierra se consuma».
+--- lector 7
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Cultivo y escritura: el rosario de marfil, variscita, obsidiana y cerveza; la cronología de El Argar con fechas apiladas; el recorrido por Colombia y Australia.
+  VIVO: La Bastida: la 'T' que «se apaga por dentro» cuando fallan cosechas y lluvias; la Dama del Marfil y la diadema; la 'T' de los pilares de Göbekli Tepe como atractor ritual sin coacción.
+  REPAROS: Mucha cosa por párrafo; saltos de Iberia a Urhāy sin puente; lista de «-ura» más juego que argumento; el UR vasco se afirma antes de probarse.
+  SACA: «la escritura, la lectura, la pintura, la escultura, la arquitectura, la agricultura, la literatura, la estructura y la tortura»; «Urhāy»; «oxalato cálcico».
+--- lector 8
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Listas de materiales (Gavà, variscita, obsidiana, cerveza) y el bloque de Urhāy/Edesa y Kallirrhoé, desviado respecto del hilo ibérico.
+  VIVO: La Dama del Marfil tomada por varón, la diadema de La Almoloya y el final de El Argar: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias».
+  REPAROS: Demasiados yacimientos por párrafo. Ruta hídrica rupestre, lectura del libro y no de los arqueólogos (la glosa lo confiesa). Final grandilocuente («Universo helado»). Urhāy, forzado como nexo.
+  SACA: «Cultura en Iberia es un recipiente con forma de continente»; «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado».
+
+=== ks: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: El párrafo de exámenes médicos del amianto; el bloque de PFAS y microplásticos de Murcia; el salto de la música a la química parece un pegado entre tres piezas.
+  VIVO: Wilbur Tennant y Bilott contra DuPont; y Afeni Shakur defendiéndose sola, embarazada, ante el tribunal.
+  REPAROS: Tres temas soldados a la fuerza; el vínculo con UR es débil; frases abstractas; riesgo legal (DuPont) aunque la glosa matiza; cifras de Newcastle ya cuestionadas.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza».
+--- lector 2
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: «No extrañamos los 90» se queda en comentario de moda y nostalgia; el párrafo médico de espirometrías; la cronología judicial del C8 con límites en ppb.
+  VIVO: Afeni Shakur, embarazada, defendiéndose sola ante el tribunal y absuelta; y la historia de Tennant y Bilott contra DuPont.
+  REPAROS: Unión forzada entre grunge, hip hop y químicos eternos; algunas frases oscuras; afirmaciones fuertes contra DuPont (cubiertas en la glosa); la tesis de UR aparece solo por pinceladas.
+  SACA: «3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema»; «perdiendo con esperanza»; «agua corporal… refrigerar los futuros servidores».
+--- lector 3
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: El tramo de DuPont, el C8, límites en ppb y paneles científicos se vuelve crónica judicial; los exámenes médicos del amianto («anamnesis clínico-laboral exhaustiva») suenan a informe.
+  VIVO: El pogo y «una mano que ayuda a levantarse»; también Afeni Shakur defendiéndose sola embarazada y el cierre de la rosa en el hormigón.
+  REPAROS: Kurt casi desaparece tras Shakur y el teflón; las tres partes (música, nostalgia, química) cuesta verlas como una; imágenes oscuras; el vínculo con UR se afirma más que se muestra.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema»; «UR volvió a desbordar la 'T', por necesidad, en el nombre de Wilbur.»
+--- lector 4
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: El párrafo médico sobre el amianto («anamnesis clínico-laboral exhaustiva…»), las cifras de indemnizaciones y estándares del agua, y el giro brusco a Afeni Shakur al final.
+  VIVO: Wilbur Tennant y Bilott contra DuPont, con los cigarrillos de teflón de 1962 dados a «voluntarios».
+  REPAROS: Cuatro asuntos (grunge/rap, nostalgia, PFAS, Afeni) con costuras forzadas; frases oscuras; afirmaciones sin apoyo; riesgo reputacional con DuPont y Saint Laurent, aunque la glosa matiza.
+  SACA: «3 millones de años(1) de tecnología analógica» / «desbordar la trigonometría del sistema para seguir perdiendo con esperanza».
+--- lector 5
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: La sección «Ruido compartido» (generalidades abstractas sobre odio y comunidad) y el final de «La rosa y el hormigón»; el salto de Kurt y Shakur al teflón se siente cosido.
+  VIVO: Los cigarrillos con teflón de 1962 y Tennant y Bilott contra DuPont: hechos concretos, indignación contenida y glosa cuidadosa con alegaciones marcadas como tales.
+  REPAROS: Costuras forzadas entre música y química; frases opacas; guiños a UR y 'T' que no se explican; Shakur y Kurt quedan menos desarrollados que DuPont.
+  SACA: «UR volvió a desbordar la 'T', por necesidad, en el nombre de Wilbur.»; «desbordar la trigonometría del sistema»; «Cirujanos de la autopsia global» (sin fuente).
+--- lector 6
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: «No extrañamos los 90» (encuestas, Saint Laurent, algoritmo); el párrafo de exámenes médicos del amianto; reflexiones abstractas sobre odio y comunidad en «Ruido compartido».
+  VIVO: Wilbur Tennant y Robert Bilott contra DuPont, con documentos internos y el límite «fabricado»; y Afeni Shakur defendiéndose sola embarazada.
+  REPAROS: Unión forzada entre música, nostalgia y PFAS; afirmaciones sin sostén en el umbral; el UR/'T' se añade; imágenes oscuras («trigonometría del sistema»); pivote jarring hacia el final.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «su agua corporal va camino de refrigerar los futuros servidores»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza».
+--- lector 7
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: La sección «Ruido compartido», más tesis que escena; el párrafo sobre exámenes médicos del amianto; el repaso de cifras y nombres de empresas en «Aguas oscuras».
+  VIVO: Wilbur Tennant y Bilott, y la rosa en el hormigón: Afeni embarazada defendiéndose sola ante el Estado, y el nombre de Túpac Amaru.
+  REPAROS: Tres temas pegados con costura visible; frases abstractas que no concretan; afirmaciones grandes (agua corporal, servidores) sin apoyo; DuPont con riesgo legal.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «trigonometría del sistema»; «anamnesis clínico-laboral exhaustiva».
+--- lector 8
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: Tramo de amianto, exámenes médicos y microplásticos (cifras de Murcia y Newcastle), más informe que relato; algunas frases del cierre son oscuras («trigonometría del sistema»).
+  VIVO: Wilbur Tennant, Bilott y DuPont: documentos internos, el límite «fabricado» y el estándar de 150 µg/L. Y Afeni Shakur absuelta embarazada.
+  REPAROS: Giros opacos («Compartida, la desesperanza adquiere peso y la temperatura necesaria»). Unión música–química forzada al inicio. Alegaciones sobre DuPont, bien rotuladas en glosa. Lo de «UR» y la «T» queda cifrado.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «UR volvió a desbordar la 'T'… en el nombre de Wilbur»; «trigonometría del sistema».

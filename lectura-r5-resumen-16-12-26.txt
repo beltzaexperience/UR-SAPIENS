@@ -1,0 +1,276 @@
+lectores con resultados: 8 de 8
+
+criterio                 g4         g5         g6    cultura         ks  angostura  islandia1
+aporte                 3.62       3.31       3.88       4.31       3.69       3.06       2.38
+prosa                  2.88       3.00       3.06       3.56       3.44       4.00       2.75
+evidencia              4.94       4.56       4.50       3.69       3.75       2.00       1.81
+publico                2.06       2.38       2.56       3.81       4.31       3.81       2.50
+editores               3.06       2.94       3.56       3.94       3.50       2.75       2.06
+entrada                3.25       3.62       3.12       3.75       3.81       4.12       3.50
+emocion                1.94       1.94       2.31       3.25       3.75       3.88       2.31
+noespecialista         1.75       2.25       2.31       3.69       4.31       3.62       3.19
+memorabilidad          2.50       2.94       3.00       3.88       3.94       3.75       2.50
+
+g4         bruta 3.31 (calidad 3.81, impacto 2.56; desv 0.08; 3.20 a 3.40) · AJUSTADA 3.93 (3.63 a 4.18)
+g5         bruta 3.24 (calidad 3.62, impacto 2.66; desv 0.21; 3.00 a 3.60) · AJUSTADA 3.85 (3.38 a 4.08)
+g6         bruta 3.51 (calidad 3.81, impacto 3.06; desv 0.30; 2.90 a 3.80) · AJUSTADA 4.13 (3.28 a 4.53)
+cultura    bruta 3.86 (calidad 3.85, impacto 3.88; desv 0.13; 3.70 a 4.10) · AJUSTADA 4.48 (4.18 a 4.83)
+ks         bruta 3.74 (calidad 3.62, impacto 3.91; desv 0.18; 3.40 a 4.00) · AJUSTADA 4.36 (4.08 a 4.63)
+angostura  bruta 3.12 (calidad 3.02, impacto 3.28; desv 0.28; 2.70 a 3.50)
+islandia1  bruta 2.30 (calidad 2.31, impacto 2.28; desv 0.12; 2.10 a 2.40)
+
+Ajuste medio de calibración por lector: 1:+0.73, 2:+0.83, 3:+0.78, 4:+0.68, 5:+0.63, 6:+0.43, 7:+0.48, 8:+0.38
+
+Diferencia g4 − g5: media +0.07 (desv 0.24); a favor de g4: 4, empates: 1, a favor de g5: 3
+
+Letra: α desde 3,34 de nota ajustada; β de 2,74 a 3,33; γ por debajo (escala con calibración).
+
+=== g4: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente», más la tensión final: el ADN dice recambio, las piedras dicen cambio gradual.
+  FRIO: Las cinco páginas centrales encadenan autor tras autor (Bertola, Montoya, Mussi, Naudinot, Fasser) con cifras y yacimientos; la fórmula «queda abierto» se repite hasta el cansancio.
+  VIVO: El cierre sobre Arene Candide y el corredor del Ródano, y el contraste entre sílex que deja de cruzar la llanura y genomas que se expanden.
+  REPAROS: Exceso de nombres, clústeres y siglas; cada fuente se resume por separado con «según»; casi sin voz propia ni imagen; la tesis del libro llega tarde y de pasada.
+  SACA: «Isturitz queda fuera de ese artículo.» / «clúster Věstonice gravetiense» / «El Po, el Adriático y el Ródano son las vías de todo esto, agua en movimiento.»
+--- lector 2
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente.»
+  FRIO: Los tramos de genomas y yacimientos encadenados (Fu, Posth, Bortolini, Scorrano, Aneli, Mathieson) y los párrafos de glosa interminables.
+  VIVO: La tensión «el ADN dice recambio, y las piedras dicen cambio gradual», y la niña de Roc de Cave como primer genoma del suroeste.
+  REPAROS: Muy largo y especializado; muletilla «queda abierto» y «cada fuente va por su lado»; apenas hay UR hasta la última línea; cuesta recordar quién dice qué.
+  SACA: «Posth le pone números a ese recambio… un 75 % de Arene Candide 16 y un 25 % de Goyet Q-2, o un 90 % y un 10 % si el segundo es Fournol 85»
+--- lector 3
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente» (subtítulo).
+  FRIO: El tramo Fasser–Naudinot sobre puntas de flecha; la hilera Mathieson, Scorrano y Aneli; casi toda la parte central.
+  VIVO: Remate: «el ADN dice recambio, y las piedras dicen cambio gradual, y la pregunta sigue abierta»; Arene Candide en Liguria.
+  REPAROS: Densidad de autores, fechas y siglas; cautela repetida hasta el cansancio; sin imagen ni escena; solapa con los textos 1 y 7.
+  SACA: «se modela con una sola fuente, Goyet Q-2»; «clúster Villabruna»; «DATES»; «BIR».
+--- lector 4
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente.» Es la tesis, clara y fuerte, en la primera línea.
+  FRIO: Casi todo el centro: cadena de autores y yacimientos (Fu, Posth, Bortolini, Charlton, Naudinot, Fasser, Scorrano, Aneli) con cifras de clústeres; nada respira entre ellas. Cada párrafo reabre «queda abierto».
+  VIVO: Las piedras frente al ADN: «el ADN dice recambio, y las piedras dicen cambio gradual». Y el sílex de 260 km «ya fabricado», cazadores cruzando el Po.
+  REPAROS: Revisión de literatura más que ensayo; muletilla «queda abierto»/«dicen». Demasiados nombres propios, siglas y haplogrupos; el hilo UR aparece solo en la última frase. Muy riguroso, poco legible.
+  SACA: «el clúster Villabruna, de 13 individuos»; «modela como mezcla de un 75 % de Arene Candide 16 y un 25 % de Goyet Q-2»; «haplogrupo mitocondrial U5b2b».
+--- lector 5
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente.» Afirmación nítida y sorprendente, aunque el texto no sostiene ese pulso.
+  FRIO: Casi todo: reseña autor tras autor («dicen», «escriben»), listas de yacimientos y porcentajes, tres cuartos de página por fuente sin hilo narrativo; el tramo de arte epigravetiense.
+  VIVO: El sílex de 260 km cruzando la llanura del Po con las armas hechas; y «el ADN dice recambio, y las piedras dicen cambio gradual».
+  REPAROS: Denso e ilegible sin formación; siglas (LGM, BIR, FIR, DATES); «queda abierto» demasiadas veces; UR casi ausente hasta la última línea; informe bibliográfico más que ensayo.
+  SACA: «el clúster Villabruna»; «el suceso 4»; «cladales»; «Pradis 1, del nordeste, aunque tiene 13.000 años».
+--- lector 6
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente.»
+  FRIO: Casi todo el tramo central: sucesión de autores y siglas («Posth… Breslin… Fasser… Scorrano… Aneli…») sin respiro; el sílex y las puntas de flecha se leen como informe de literatura.
+  VIVO: El choque final: «el ADN dice recambio, y las piedras dicen cambio gradual»; y la niña de Roc de Cave como rostro del recambio.
+  REPAROS: Exceso de cautelas y de «queda abierto»; demasiadas fuentes seguidas, repetitivas; ritmo de revisión académica; el hilo con UR aparece solo al final; muy poca carga emocional.
+  SACA: «clúster Věstonice gravetiense»; «DATES… el suceso 4»; «(1)(2)(3)» apilados como «(5)(6)»; siglas BIR, FIR, ANE sin explicar en el cuerpo.
+--- lector 7
+  ENGANCHA: «Hacia 14.000 años el oeste de Europa cambió de gente.»
+  FRIO: Largas cadenas de «X y su equipo secuenciaron…» con fechas y nombres de yacimientos en cascada; el bloque Naudinot-Fasser-Montoya y el de Mathieson-Scorrano-Aneli se leen como inventario de fuentes.
+  VIVO: El choque entre fuentes: «el ADN dice recambio, y las piedras dicen cambio gradual»; también el sílex que cruza el Po con las armas ya hechas.
+  REPAROS: Densidad extrema y poco relieve narrativo; muy pocas imágenes; demasiados «queda abierto»; una síntesis sin voz propia. El cierre, «agua en movimiento», parece añadido a la fuerza.
+  SACA: «clúster Věstonice», «DATES», «BIR», «FIR», «ANE»: siglas sin explicar; «(12)(14)» y «(27)(12)(13)» apiladas en mitad de la frase.
+--- lector 8
+  ENGANCHA: «Entonces cambió el paisaje.»
+  FRIO: El tramo sobre Fasser y Naudinot (puntas, azilianización, epigravetianización) y la sucesión de cuatro o cinco estudios genéticos encadenados; la glosa, aunque ejemplar, es casi tan larga como el texto.
+  VIVO: El recambio de hace 14.000 años: la niña de Roc de Cave, Gough's y Kendrick's Cave, y el párrafo en que Italia pasa de refugio a origen del oeste.
+  REPAROS: Tecnicismo sin glosario, frases larguísimas, «queda abierto» como muletilla. Cuesta seguir quién dice qué. Clima emocional casi nulo. Cierre de UR muy corto frente al volumen de datos.
+  SACA: «clúster Villabruna»; «DATES»; «BIR con un componente FIR menor»; «el transecto de Breslin deja un hueco de genomas».
+
+=== g5: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.»
+  FRIO: Las proporciones de El Mirón/KO1, Anatolia_N y las listas de sitios del primer bloque genético; la secuencia de obsidianas por milenio es un inventario.
+  VIVO: Los cromosomas Y de los dólmenes vascos: del I2a2 al R1b, con el U5b materno que sigue en 7 de 37.
+  REPAROS: Texto-inventario sin hilo emocional; demasiadas cifras porcentuales; cierre «agua en movimiento» repetido de la pieza anterior; el Pirineo vasco queda sin evidencia directa.
+  SACA: «Leído con cuidado, es la forma de una mezcla» / «Anatolia_N, El Mirón y KO1» / «agua en movimiento».
+--- lector 2
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.»
+  FRIO: Los párrafos de proporciones genómicas (El Mirón/KO1, Olalde, Allentoft, Posth) y la sucesión de fuentes de obsidiana por milenios; cifras sin respiro narrativo.
+  VIVO: El cierre vasco: cromosomas Y de dólmenes, de I2a2 a R1b, y el linaje materno U5b que persiste en 7 de 37 individuos.
+  REPAROS: Densidad de siglas, autores y porcentajes; casi sin imagen; la tesis de UR aparece solo en la última frase; cada párrafo se cierra con cautelas parecidas.
+  SACA: «modelan a los cazadores-recolectores mesolíticos como mezcla de dos fuentes: El Mirón… y KO1»
+--- lector 3
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.»
+  FRIO: Proporciones El Mirón/KO1 de Olalde; el recuento de obsidiana por milenios y fuentes; la reseña de Allentoft.
+  VIVO: La obsidiana de Lipari en Toulouse, a 1.500 km; el cierre con los cromosomas Y de los dólmenes vascos y el U5b que persiste.
+  REPAROS: Cifras y siglas sin respiro; reseña artículo tras artículo; el caso vasco, central para la tesis, queda mínimo.
+  SACA: «Anatolia_N, El Mirón y KO1»; «R1b-M269»; «Italy_15000BP_9000BP» en glosa.
+--- lector 4
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.» Y la obsidiana de Lipari en Toulouse, a 1.500 km.
+  FRIO: Los párrafos de proporciones genéticas de Olalde (El Mirón/KO1, Anatolia_N) y el recuento de cromosomas Y de los dólmenes vascos; la lista de obsidianas por milenio.
+  VIVO: El ámbar: «un Pirineo que une y un Ebro que separa». Y el reemplazo masculino por R1b frente al linaje materno U5b que sigue.
+  REPAROS: Mismo formato de resumen de papers; salta de conchas a genomas y a ámbar sin hilo emocional. Honesto con los límites (muestras de dólmenes, fuentes del nordeste), pero deja sin responder lo que importa al libro.
+  SACA: «Anatolia_N, El Mirón y KO1»; «R1b1a1a2a1a o sus ramas»; «succinita báltica».
+--- lector 5
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.» Frase-tesis clara, con la obsidiana de Toulouse enseguida.
+  FRIO: Los párrafos de proporciones genómicas (El Mirón/KO1, Anatolia_N) y la tabla de haplogrupos vascos; modelos estadísticos apilados sin imagen.
+  VIVO: La obsidiana de Lipari llegando a Toulouse, a 1.500 km; el Pirineo que une y el Ebro que separa.
+  REPAROS: Jerga genética sin explicar en el cuerpo; cifras apiladas; las fuentes «se tratan por separado» y no se integran; poco UR; no llega a decir nada sobre el País Vasco atlántico.
+  SACA: «R1b1a1a2a1a o sus ramas»; «Anatolia_N, El Mirón y KO1»; «Italy_15000BP_9000BP».
+--- lector 6
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.»
+  FRIO: Los porcentajes de El Mirón y KO1; el tramo de Allentoft, Posth y Olalde en cascada de cifras; los recuentos de haplogrupos vascos.
+  VIVO: Las obsidianas que cruzan el mar hasta Toulouse y Gavà, y el ámbar báltico que sube por el Pirineo; la tensión Ebro frontera, Ebro vía.
+  REPAROS: Densidad de cifras y de autores; modelos estadísticos difíciles de seguir; conclusión algo plana («agua en movimiento»); la sección vasca de cromosomas Y pide conocimientos previos.
+  SACA: «Anatolia_N, El Mirón y KO1»; «R1b1a1a2a1a o sus ramas»; «el modelo con Villabruna en lugar de KO1 falla».
+--- lector 7
+  ENGANCHA: «Un valle puede ser camino para unas materias y barrera para otras.»
+  FRIO: Las proporciones de El Mirón/KO1 y los porcentajes anatolios del Neolítico de Iberia central; la lista de procedencias de obsidiana por milenios; la tabla de cromosomas Y vascos.
+  VIVO: La obsidiana de Lipari que llega a Toulouse, a 1.500 km, y el ámbar báltico que cruza el Pirineo pero se detiene en el Ebro: objetos que dibujan caminos.
+  REPAROS: Mucho dato y poca tensión; la tesis UR apenas se nota; pasa de conchas a ámbar y estepa sin hilo emocional; la glosa es modélica, pero el cuerpo la duplica en detalle.
+  SACA: «Anatolia_N, El Mirón y KO1»; «U5a2a», «R1b1a1a2a1a»; «Sepulcros de Fossa» sin explicar; «Calcolítico» y «campaniforme» a pelo.
+--- lector 8
+  ENGANCHA: «Una obsidiana de la isla de Lipari llegó a Toulouse, a unos 1.500 kilómetros de su origen.»
+  FRIO: Los párrafos de proporciones genéticas (El Mirón/KO1, Anatolia_N, porcentajes por individuo); la tabla de cromosomas Y de dólmenes vascos; la cadena de autores (Olalde, Allentoft, Posth, Scorrano).
+  VIVO: La obsidiana que cruza el mar desde Palmarola, Lipari y Cerdeña, y la frase «Un valle puede ser camino para unas materias y barrera para otras».
+  REPAROS: Ilegible sin formación genética. Frases con siglas y nombres de modelo. Apenas ritmo ni imagen; casi sin voz. Conclusión de agua en movimiento añadida sin tejerla.
+  SACA: «Anatolia_N, El Mirón y KO1»; «R1b1a1a2a1a o sus ramas»; «Sidelkino»; «Car1, de la Carigüela».
+
+=== g6: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.»
+  FRIO: Los porcentajes de sílex en Riparo Mochi y Grotte des Enfants; la serie de inscripciones etruscas; el repaso final de fechas en «De vuelta a Isturitz» se vuelve letanía.
+  VIVO: El etrusco que sobrevive con genomas que cambian, y la frontera escrita en el Var; el plomo de Pech Maho bilingüe.
+  REPAROS: Muletilla «fuera de las fuentes»/«queda abierto»; salto brusco del Paleolítico a los etruscos; los genomas y las lenguas se declaran incomparables y aun así se comparan.
+  SACA: «UR pone el agua como hilo de los caminos que da la ciencia: URA el agua, UR el origen y URA la acción de nacer.» / «Lo traza el agua y la gente.»
+--- lector 2
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.»
+  FRIO: Listados de porcentajes de sílex por abrigo (Riparo Mochi, Grotte des Enfants) y el repaso de inscripciones y yacimientos languedocianos.
+  VIVO: El plomo de Pech Maho y el contraste final: lenguas que sobreviven con genomas que cambian; lo escrito se detiene en el Var.
+  REPAROS: Sobrecarga de topónimos; la repetición de «queda abierto» y «fuera de las fuentes»; el último apartado añade un cierre sobre UR algo postizo respecto al rigor previo.
+  SACA: «UR pone el agua como hilo de los caminos que da la ciencia: URA el agua, UR el origen y URA la acción de nacer.»
+--- lector 3
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.»
+  FRIO: Porcentajes de sílex de Riparo Mochi y Grotte des Enfants; el bloque de inscripciones etruscas (Pech Maho, Garrigues, Empúries) pierde el hilo del corredor paleolítico.
+  VIVO: El plomo de Pech Maho, etrusco por una cara y griego por la otra; y el cierre: lenguas que sobreviven con genomas que cambian.
+  REPAROS: Cada frase lleva su cita; «queda abierto» y «fuera de las fuentes» se repiten; el salto del Paleolítico al etrusco es largo; la tesis UR llega solo al final.
+  SACA: «UR pone el agua como hilo de los caminos que da la ciencia: URA el agua, UR el origen y URA la acción de nacer.» (etimología dada como hecho); «radiolaritas de la Emilia-Romaña occidental (39 %)».
+--- lector 4
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.» Y «¿Eran clanes aislados?».
+  FRIO: El arranque con porcentajes de sílex de Riparo Mochi y Grotte des Enfants; el tramo de inscripciones etruscas (Aleria, Pech Maho) con el nombre de cada poblado.
+  VIVO: «De vuelta a Isturitz»: la cronología de episodios de 32.000 a 14.000 años, y la salvedad sobre el sentido este-oeste. También el etrusco que sobrevive con genomas que cambian.
+  REPAROS: Admite que lengua, genes y corredor no se enlazan, y el cierre «URA el agua, UR el origen y URA la acción de nacer» queda sin respaldo propio. Repite Fasser, Montoya y Bertola ya vistos en otras piezas.
+  SACA: «desafía las suposiciones simplistas de que los genes equivalen a lenguas»; «Protoauriñaciense»; «digamma».
+--- lector 5
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.» Sitúa el mapa, aunque exige conocer Isturitz.
+  FRIO: Inventario de porcentajes de sílex en Riparo Mochi y Grotte des Enfants; el resumen de inscripciones etruscas y su lista de poblados.
+  VIVO: «De vuelta a Isturitz»: la cronología por episodios, la admisión honesta de huecos y el etrusco que sobrevive mientras cambian los genomas.
+  REPAROS: Depende de piezas anteriores (III); salto de treinta mil años al etrusco; cierre UR/URA algo forzado; abuso de «queda abierto» y «fuera de las fuentes».
+  SACA: «URA el agua, UR el origen y URA la acción de nacer»; «los “contactos sexuales” como tales»; «Todo ello es compatible con grupos pequeños y exógamos».
+--- lector 6
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.»
+  FRIO: Los porcentajes de sílex de Riparo Mochi y de la Grotte des Enfants; el tramo de Varenna sobre ánforas y bucchero; el repaso de cada autor en «De vuelta a Isturitz».
+  VIVO: «Lenguas que sobreviven con genomas que cambian»: los etruscos y el plomo de Pech Maho; y el cierre sobre la cueva con flautas y el agua que baja del Pirineo.
+  REPAROS: Mucha enumeración en el balance final; reiteración de «queda abierto» y «fuera de las fuentes»; el salto a URA/UR/URA llega de golpe y sin apoyo en lo anterior.
+  SACA: «UR pone el agua como hilo… URA el agua, UR el origen y URA la acción de nacer»; «Pyrgi-Caere»; «digamma».
+--- lector 7
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.»
+  FRIO: Los porcentajes de sílex de Riparo Mochi y de la Grotte des Enfants; el repaso de inscripciones etruscas (Aleria, Pech Maho); el inventario cronológico de «De vuelta a Isturitz».
+  VIVO: El etrusco que sobrevive con genomas cambiados («desafía las suposiciones simplistas de que los genes equivalen a lenguas») y el plomo de Pech Maho con dos lenguas en una lámina.
+  REPAROS: Es la pieza más honesta (separa lo medido de lo hipotético), pero se queda en cautela continua; el cierre con «URA el agua, UR el origen» aparece sin apoyo en las fuentes; mucho «queda fuera de las fuentes».
+  SACA: «URA el agua, UR el origen y URA la acción de nacer»; «Foucher habla de ejes recorridos en ambos»; cadena de apellidos «Tomasso, Naudinot, Binder y Grimaldi».
+--- lector 8
+  ENGANCHA: «Entre Isturitz y Roma está el Ródano, y las fuentes no dejan de nombrarlo.»
+  FRIO: Casi todo el apartado del sílex (porcentajes de PA1/PA2, Grotte des Enfants); la parte etrusca (inscripciones, Pech Maho, Garrigues, Empúries); la repetición de «según las fuentes» y «queda fuera».
+  VIVO: «De vuelta a Isturitz»: la cronología de pulsos (23.000, 19.200, 14.200) y el límite honesto sobre clanes aislados; también el plomo de Pech Maho, bilingüe.
+  REPAROS: Prosa de informe, con tanto «queda abierto» que el texto se vuelve negativo. Mucha cita de autores para decir poco. Redundante con otras piezas de la serie. UR entra solo al final.
+  SACA: «URA el agua, UR el origen y URA la acción de nacer»; las listas «Aleria, […] Lattes, Saint-Blaise»; «lo que las fuentes dan se parece más a lo contrario».
+
+=== cultura: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Tramo de Urhāy/Edesa y la leyenda de Abgar; la lista de yacimientos del segundo apartado; la glosa de Göbekli Tepe se alarga.
+  VIVO: Valencina y La Almoloya: la Dama del Marfil confundida con un hombre, la diadema sobre el cráneo de ella, La Bastida que se vacía.
+  REPAROS: Salto de Iberia a Australia, Luisiana y Anatolia sin transición; serie «escritura…tortura» forzada; ambición de abarcarlo todo en pocas páginas.
+  SACA: «En cada una, la secuencia UR queda bajo la 'T'.» / «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado.»
+--- lector 2
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: La enumeración de materias en Gavà y Valencina, y el tramo de Urhāy/Kallirrhoé y la leyenda de Abgar, que se apartan del hilo.
+  VIVO: «Quien escribe la lista decide qué existe.» Y el final de El Argar: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias».
+  REPAROS: El juego «escritura… tortura» fuerza una secuencia UR que es solo sufijo; la «joven con el sexo mal asignado» es brusca; Urhāy suena a calzador; datos y tesis a veces se solapan.
+  SACA: «De ese trabajo salen la escritura, la lectura, la pintura, la escultura… la tortura. En cada una, la secuencia UR queda bajo la 'T'.»
+--- lector 3
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Inventario veloz de materias (Gavà, obsidiana, cerveza) en «Cultivo y escritura»; el desvío por Urhāy, Kallirrhoé y Abgar, que se aparta del hilo.
+  VIVO: El tribunal de regantes, «todos los jueves a las doce»; La Almoloya con la diadema sobre su cráneo; el final de La Bastida.
+  REPAROS: Ambición excesiva: Iberia, Australia, Luisiana, Edesa; la serie en -ura es juego sonoro vendido como secuencia; algún salto de tono.
+  SACA: «la escritura, la lectura, la pintura, la escultura, la arquitectura, la agricultura, la literatura, la estructura y la tortura»; «la Tierra se consuma, UR seguirá su curso en un Universo helado».
+--- lector 4
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.» Y el cierre: «UR seguirá su curso en un Universo helado».
+  FRIO: El catálogo de materias (marfil, variscita, obsidiana, cerveza) y el bloque Urhāy/Kallirrhoé/Abgar, que se desvía de la tesis y se lee como apéndice. La lista de palabras en -ura del arranque suena a juego.
+  VIVO: La Dama del Marfil tomada por hombre, y el tribunal de regantes cada jueves ante la puerta de los Apóstoles; luego el final de El Argar: «obedecer deja de ser rentable».
+  REPAROS: Mucha cifra y yacimiento por párrafo; saltos entre Iberia, Australia y Anatolia sin transición. La glosa admite que la «ruta hídrica» es lectura del libro; el lector lo agradece, pero el texto principal la presenta más firme.
+  SACA: «el continente ibérico es el extremo que retiene las culturas de Eurasia y África»; «con el sexo mal asignado»; «Arameos, judíos, árabes, griegos y otros grupos convivieron en Urhāy» (párrafo suelto).
+--- lector 5
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.» Condensa la tesis del libro en una línea.
+  FRIO: El catálogo de Valencina, Gavà, obsidiana y cerveza; el desvío por Urhāy, Kallirrhoé y la leyenda de Abgar; la rama de Australia y Luisiana.
+  VIVO: La Almoloya, con la diadema sobre el cráneo de ella, y el final de El Argar: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias».
+  REPAROS: La serie «escritura… tortura» es juego fónico, no argumento; saltos geográficos; UR y la 'T' de Göbekli Tepe unidos solo por sonido y forma; cierre cósmico grandilocuente.
+  SACA: «la estructura y la tortura. En cada una, la secuencia UR queda bajo la 'T'.» «Cuando la 'T' se desmorone, la Tierra se consuma».
+--- lector 6
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Digresión sobre Urhāy, Kallirrhoé y la leyenda de Abgar; la cadena Gunditjmara, Poverty Point y Göbekli Tepe, que se enumera deprisa.
+  VIVO: La Dama del Marfil tomada por hombre; el Tribunal de las Aguas; «La 'T' se apaga por dentro cuando fallan cosechas y lluvias… obedecer deja de ser rentable».
+  REPAROS: Juego de palabras en -ura («tortura», «estructura») cercano a etimología; saltos de tema; Urhāy y Göbekli Tepe forzados hacia la tesis; cierre cósmico enfático.
+  SACA: «la escritura, la lectura… la estructura y la tortura»; «Cuando la 'T' se desmorone, la Tierra se consuma»; «la joven con el sexo mal asignado».
+--- lector 7
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: La lista «escritura, lectura, pintura… tortura», que busca la rima y no el sentido; el salto a Australia, Luisiana y Edesa, que suena a catálogo; la leyenda de Abgar.
+  VIVO: La Dama del Marfil, tomada por hombre por el lujo del ajuar, y el final de El Argar: «La 'T' se apaga por dentro cuando fallan cosechas y lluvias».
+  REPAROS: Muchos temas en poco espacio; la «ruta hídrica» y las raíces UR son lecturas del libro (la glosa lo admite); el nexo Urhāy-UR es sugerente pero débil; la prosa a veces se acelera hasta ser telegráfica.
+  SACA: «la estructura y la tortura»; «Cultura en Iberia es un recipiente con forma de continente»; «Anomalía Rupestre lee… una posible ruta hídrica».
+--- lector 8
+  ENGANCHA: «De ese trabajo salen la escritura, la lectura, la pintura […] la estructura y la tortura. En cada una, la secuencia UR queda bajo la 'T'.»
+  FRIO: Párrafo de Valencina/Gavà con marfil, variscita, obsidiana y cerveza, muy cargado; la glosa extensa; los saltos finales a Gunditjmara, Poverty Point y Urhāy encadenan lugares sin pausa.
+  VIVO: El Tribunal de las Aguas de Valencia, jueves a las doce, y la Dama del Marfil tomada por hombre; el final con la 'T' que se apaga por dentro.
+  REPAROS: Salto de Edesa/Kallirrhoé a UR sostenido por semejanza de nombre. Göbekli Tepe 'T' como pilar y 'T' como poder: juego sugerente pero forzado. Densidad de datos. La «ruta hídrica» es lectura propia, admitida.
+  SACA: «la 'T' se apaga por dentro cuando fallan cosechas y lluvias»; «La mujer coronada en plata fue enterrada […]»; «Urhāy, "La Ciudad Bendita"» (el pasaje del Mandylion se desvía).
+
+=== ks: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: Resumen del caso DuPont/Bilott, cifra tras cifra, casi un guion de película; la transmisión cultural definida en abstracto en «Ruido compartido».
+  VIVO: El pogo: la mano que levanta al caído; también Afeni Shakur defendiéndose sola embarazada, y la rosa en el hormigón.
+  REPAROS: Costura forzada entre grunge, rap y teflón; frases vagas y sentenciosas; hipérboles; el eje UR/'T' aparece apenas; riesgo legal por acusaciones a DuPont, aunque glosadas.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica» / «desbordar la trigonometría del sistema para seguir perdiendo con esperanza».
+--- lector 2
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: El tramo médico sobre amianto (exámenes, espirometrías) y los pasos burocráticos del litigio (estándares, panel, abogados en el regulador).
+  VIVO: La mano que levanta en el pogo, «Compartir el miedo tampoco garantiza entenderlo», y Afeni Shakur defendiéndose sola embarazada.
+  REPAROS: Kurt desaparece a mitad; el salto de la nostalgia al teflón es forzado; frases oscuras («trigonometría del sistema»); riesgo legal por DuPont, aunque la glosa lo matiza bien.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica; su agua corporal va camino de refrigerar los futuros servidores»
+--- lector 3
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: La sección «Ruido compartido», abstracta y vaga; el párrafo de exámenes médicos del amianto; la cifra de microplásticos.
+  VIVO: Wilbur Tennant, Bilott y los documentos de DuPont; y Afeni Shakur defendiéndose sola en el estrado.
+  REPAROS: Une grunge, PFAS y UR con costuras forzadas; Kurt y Shakur casi no dialogan; riesgo legal con DuPont, matizado en glosa; cifras de Newcastle discutidas.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica; su agua corporal va camino de refrigerar los futuros servidores»; «desbordar la trigonometría del sistema».
+--- lector 4
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.» Y «Rebeldía convertida en prenda».
+  FRIO: «Ruido compartido», con abstracciones sobre el odio y el amor sin imagen concreta; el tramo del amianto y las pruebas médicas («anamnesis clínico-laboral exhaustiva») suena a informe.
+  VIVO: «Aguas oscuras»: Tennant, Bilott, los cigarrillos de teflón de 1962, el límite «fabricado». Es narración con hechos y es lo mejor del texto. También Afeni en el estrado.
+  REPAROS: El nexo Kurt/Shakur con el agua y los PFAS se siente forzado; el texto son tres ensayos pegados. Riesgo legal en DuPont (la glosa cautela bien). Frases vagas o enfáticas sin apoyo.
+  SACA: «3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza»; «El algoritmo decide a conciencia».
+--- lector 5
+  ENGANCHA: «Bajo una misma canción caben los que buscan compañía y los que necesitan un enemigo.» El pogo y la mano que levanta abren pronto la tensión central.
+  FRIO: El tramo DuPont se vuelve crónica judicial con cifras y límites en ppb; el puente teflón-amianto-exámenes médicos; el paso de Kurt y Shakur a los PFAS tarda en justificarse.
+  VIVO: La mano que ayuda a levantarse en el pogo, y Afeni Shakur, embarazada, defendiéndose sola ante el tribunal del Estado.
+  REPAROS: Metáforas opacas; el empalme música-química parece forzado; afirmaciones sin apoyo (el agua corporal para servidores); algún relleno abstracto; final con imágenes confusas.
+  SACA: «La transmisión cultural es escuchar el dolor de un artista que perdura con la actitud que se merece.» «UR volvió a desbordar la 'T', por necesidad, en el nombre de Wilbur.»
+--- lector 6
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: El bloque «No extrañamos los 90», más explicativo; la lista de tratamientos médicos del amianto; la cronología de sentencias y de límites del agua.
+  VIVO: Afeni Shakur defendiéndose embarazada, y la rosa en el hormigón; también el pogo: «una mano que ayuda a levantarse».
+  REPAROS: El puente entre grunge, hip hop y PFAS es forzado; DuPont exige cautela legal (las alegaciones constan en la glosa); abstracciones sueltas; final en cadena de imágenes.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza».
+--- lector 7
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: La primera sección («Ruido compartido») se disuelve en abstracciones: «La transmisión cultural es escuchar el dolor de un artista que perdura con la actitud que se merece.»
+  VIVO: Wilbur Tennant, Bilott y el C8: «UR volvió a desbordar la 'T', por necesidad, en el nombre de Wilbur»; también Afeni Shakur defendiéndose sola, embarazada.
+  REPAROS: El puente entre grunge/hip hop y los PFAS es audaz y no siempre se sostiene; frases vagas («Es una realidad comprometida»); la glosa corrige el cuerpo (Newcastle, Murcia); la tesis llega por insistencia.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «su agua corporal va camino de refrigerar los futuros servidores»; «desbordar la trigonometría del sistema».
+--- lector 8
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: «Umbral» y «Ruido compartido», abstractos y de lógica turbia; el listado clínico de exámenes del amianto; las cifras de estándares de agua, densas hasta que el caso Tennant las rescata.
+  VIVO: La historia de DuPont, Tennant y Bilott, con los cigarrillos de teflón de 1962; luego Afeni Shakur embarazada defendiéndose sola, y la rosa como cierre.
+  REPAROS: Costuras forzadas entre música, nostalgia y química. Frases opacas («perdiendo con esperanza», «trigonometría del sistema»). Cierre algo apresurado. Vínculo UR poco explicado.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «su agua corporal va camino de refrigerar los futuros servidores»; «Compartida, la desesperanza adquiere peso y la temperatura necesaria».
