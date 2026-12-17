@@ -880,3 +880,10 @@ De las 107 que siguen igual, 40 siguen en H; en 23 de ellas el hallazgo **cambia
 - Fechas: 0 a. C., 0 d. C., 0 BP en el cuerpo; 5 AP explícitas (conversiones comprobadas, salvo 250 AP); 9 «hace N años» sin sigla AP; 17 años modernos (los de edición se respetan); «hace poco» y «medio siglo» piden ancla.
 - Los cinco más graves hoy: **F19/K50** (S95), **F18** (pronombres sin antecedente), **V13/K82** (¿quién propone la etimología del Sidrón?), **V9/K75** (la cría de sanguijuelas, siglos XVIII-XIX frente a «250-100 AP»), y **K18** («piernas largas» de ergaster «a lo largo del año»).
 - **No medido:** perplejidad; versos accidentales; hipérbaton; Marcador; inventario oro/estaño; ortografía contra el DLE; duplicados exhaustivos frente a todo URTZ; recuento de enumeraciones de 3 o más elementos (fila 69); y todo cotejo de la glosa con el texto de las fuentes (no están los PDF: los 42 puntos del cotejo son «verificar contra fuente»).
+
+## Firmas de Luis (17/12/2026)
+
+- **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** **cumple.** Luis acepta las propuestas del Ultra y deja pendientes para la corrección final todas las fricciones «leves» y «con aviso» que cada lectura anota (y las dos fricciones sin adjetivo, la fila 7 de II y la fila 6 de IV, que quedan en el mismo apartado).
+- **Fila 4 (registro):** se adopta «exposición de lecturas de fuentes con una tesis declarada» para NATURPREHISTORIA.
+- **Filas 28, 102 y 111 (firmas globales):** cerradas con las cinco filas anteriores.
+- **Filas 53, 66 y 85 (solo I y VI donde constan):** aceptadas las propuestas del Ultra y de Claude (jeroglífico de I: «La boca se hace agua, y su sigla es UR», con «Agua dice el nombre de la cueva de El Sidrón» como apoyo; desbordes de los cierres de I ganados salvo la nota sobre «La especie que nació del agua sigue buscando agua cuando mira al cielo», que queda anotada para la corrección final; imágenes de I más fuertes: «la cueva que se creía muerta tenía un río en su karst» y «el eco de una cueva pintada es la forma que el agua dejó al irse»).

@@ -678,3 +678,9 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra/pieza_III_v16.txt` copi
 
 Perplejidad (no se calcula); versos accidentales; hipérbaton; Marcador (fila 106); recuento exacto de enumeraciones de tres o más elementos (fila 69, por lectura: ≈25 frases); entrada 4 de la glosa y páginas de Gorrotxategi, Sécher y Langlais contra su texto; frontera del lector general (F11); `verificar-matriz.py` no ejecutado; Delta de Burrows y corredor del canon **sí medidos** con el caché (si no se da por válido, vuelven a «no medida»). Del cuerpo y la glosa de otras pestañas solo comparé n-gramas de 8 palabras; no leí lo que dicen.
 
+## Firmas de Luis (17/12/2026)
+
+- **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** **cumple.** Luis acepta las propuestas del Ultra y deja pendientes para la corrección final todas las fricciones «leves» y «con aviso» que cada lectura anota (y las dos fricciones sin adjetivo, la fila 7 de II y la fila 6 de IV, que quedan en el mismo apartado).
+- **Fila 4 (registro):** se adopta «exposición de lecturas de fuentes con una tesis declarada» para NATURPREHISTORIA.
+- **Filas 28, 102 y 111 (firmas globales):** cerradas con las cinco filas anteriores.
+- **Filas 53, 66 y 85 (solo I y VI donde constan):** aceptadas las propuestas del Ultra y de Claude (jeroglífico de I: «La boca se hace agua, y su sigla es UR», con «Agua dice el nombre de la cueva de El Sidrón» como apoyo; desbordes de los cierres de I ganados salvo la nota sobre «La especie que nació del agua sigue buscando agua cuando mira al cielo», que queda anotada para la corrección final; imágenes de I más fuertes: «la cueva que se creía muerta tenía un río en su karst» y «el eco de una cueva pintada es la forma que el agua dejó al irse»).

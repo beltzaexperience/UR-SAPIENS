@@ -441,3 +441,10 @@ Todas pasan de 40 palabras (la forma telegráfica no rige en NATURA, 03/12). Las
 - **Frente al 07/12:** mejoran 10 filas de la matriz (3, 13, 16, 25, 27, 31, 34, 58, 86, 103), ninguna empeora de estado, 1 pasa de H a NM (65); empeoran con cifras la 40, la 52/73, la 63, la 74 (esqueleto 0,0 → 8,0 %) y la 55. En los 18 análisis mejoran 1 y 17 y empeora 18.
 - **Hallazgos nuevos de hoy:** racha de dos puntos en Cosquer (C8); tres citas en inglés y atribución en la entrada (27) (F3, C11); dos frases de UR (F1); «la dificultad» sin antecedente único (F2); definición repetida y recapitulación en el párrafo partido de Santaniello (C5, F5); poda incompleta (C1-C4).
 - **No medido:** perplejidad; versos accidentales; hipérbaton; frases ancladas; enumeraciones de 3 o más; Marcador; duplicados exhaustivos frente a todo URTZ; ortografía contra el DLE (`dle.rae.es` bloquea las consultas); y el cotejo de Foucher 2015 y de Rasilla 2022, cuyos textos no están en el entorno.
+
+## Firmas de Luis (17/12/2026)
+
+- **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** **cumple.** Luis acepta las propuestas del Ultra y deja pendientes para la corrección final todas las fricciones «leves» y «con aviso» que cada lectura anota (y las dos fricciones sin adjetivo, la fila 7 de II y la fila 6 de IV, que quedan en el mismo apartado).
+- **Fila 4 (registro):** se adopta «exposición de lecturas de fuentes con una tesis declarada» para NATURPREHISTORIA.
+- **Filas 28, 102 y 111 (firmas globales):** cerradas con las cinco filas anteriores.
+- **Filas 53, 66 y 85 (solo I y VI donde constan):** aceptadas las propuestas del Ultra y de Claude (jeroglífico de I: «La boca se hace agua, y su sigla es UR», con «Agua dice el nombre de la cueva de El Sidrón» como apoyo; desbordes de los cierres de I ganados salvo la nota sobre «La especie que nació del agua sigue buscando agua cuando mira al cielo», que queda anotada para la corrección final; imágenes de I más fuertes: «la cueva que se creía muerta tenía un río en su karst» y «el eco de una cueva pintada es la forma que el agua dejó al irse»).

@@ -512,3 +512,10 @@ C1-C10 cortan en un punto natural (casi siempre un punto y coma o una coma ante 
 ## 11 · Tabla Margarita
 
 Sin crítica externa pendiente en esta tarea: nada que litigar. Las objeciones de los lectores (R5, nota 318: siglas 8/8, UR solo en la última línea 5/8) ya pasaron por ella en las notas 319 y 323; este informe solo comprueba su ejecución (apartado 6).
+
+## Firmas de Luis (17/12/2026)
+
+- **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** **cumple.** Luis acepta las propuestas del Ultra y deja pendientes para la corrección final todas las fricciones «leves» y «con aviso» que cada lectura anota (y las dos fricciones sin adjetivo, la fila 7 de II y la fila 6 de IV, que quedan en el mismo apartado).
+- **Fila 4 (registro):** se adopta «exposición de lecturas de fuentes con una tesis declarada» para NATURPREHISTORIA.
+- **Filas 28, 102 y 111 (firmas globales):** cerradas con las cinco filas anteriores.
+- **Filas 53, 66 y 85 (solo I y VI donde constan):** aceptadas las propuestas del Ultra y de Claude (jeroglífico de I: «La boca se hace agua, y su sigla es UR», con «Agua dice el nombre de la cueva de El Sidrón» como apoyo; desbordes de los cierres de I ganados salvo la nota sobre «La especie que nació del agua sigue buscando agua cuando mira al cielo», que queda anotada para la corrección final; imágenes de I más fuertes: «la cueva que se creía muerta tenía un río en su karst» y «el eco de una cueva pintada es la forma que el agua dejó al irse»).

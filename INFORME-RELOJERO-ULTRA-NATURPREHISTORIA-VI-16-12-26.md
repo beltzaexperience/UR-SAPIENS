@@ -576,3 +576,10 @@ Sin crítica externa pendiente (fila 72). Ledger del Ultra de hoy: **falsos posi
 - **18 análisis:** C 3 (13, 14, 18), H 9 (1, 2, 3, 4, 5, 8, 9, 16, 17), O 5 (6, 7, 10, 11, 12), N 1 (15).
 - **Hallazgos:** 8 correcciones (C1-C8: 6 de TEXTO, 2 de GLOSA), 17 fricciones (F1-F17) y 9 por verificar (V1-V9).
 - **Cinco más relevantes para Luis:** (1) los tres restos de la poda (C2, C4, C6) y sus variantes (F4); (2) C1, la frase de Riparo Mochi contra su entrada; (3) la entrada 14: la muestra «del País Vasco» y las dos definiciones sin fuente (V1, V2) y el respaldo directo de «sobrevivió a la estepa» (F17, V8); (4) la racha de dos puntos del cierre y la frase puente (F3, F11); (5) lo que empeora respecto del 07/12: el sujeto «artículo + sustantivo» al 41,8 % (fila 75), la apertura por preposición al 34 % (fila 74) y los duplicados con II, IV, V y la pestaña de apertura (fila 23, F13).
+
+## Firmas de Luis (17/12/2026)
+
+- **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** **cumple.** Luis acepta las propuestas del Ultra y deja pendientes para la corrección final todas las fricciones «leves» y «con aviso» que cada lectura anota (y las dos fricciones sin adjetivo, la fila 7 de II y la fila 6 de IV, que quedan en el mismo apartado).
+- **Fila 4 (registro):** se adopta «exposición de lecturas de fuentes con una tesis declarada» para NATURPREHISTORIA.
+- **Filas 28, 102 y 111 (firmas globales):** cerradas con las cinco filas anteriores.
+- **Filas 53, 66 y 85 (solo I y VI donde constan):** aceptadas las propuestas del Ultra y de Claude (jeroglífico de I: «La boca se hace agua, y su sigla es UR», con «Agua dice el nombre de la cueva de El Sidrón» como apoyo; desbordes de los cierres de I ganados salvo la nota sobre «La especie que nació del agua sigue buscando agua cuando mira al cielo», que queda anotada para la corrección final; imágenes de I más fuertes: «la cueva que se creía muerta tenía un río en su karst» y «el eco de una cueva pintada es la forma que el agua dejó al irse»).
