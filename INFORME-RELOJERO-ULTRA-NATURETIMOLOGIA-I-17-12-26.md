@@ -1002,3 +1002,10 @@ No hay informe previo del Ultra para esta pieza; lo que sigue contrasta el texto
 - Los cinco más graves hoy: **el formato V** (6 párrafos de hasta 330 palabras y 2 frases de 64 y 62: C1-C4 y C18-C22); **la 'T' sin comillas ×9** (C17, C20, C28-C34); **las fechas históricas sin AP** (C23-C27, C45-C47); **«es el Odiel de ahora» frente a «llegaría»** (C15, V4) y **el «ur = ciudad» en sumerio sin respaldo** (K04, V5); la repetición de la fórmula de la ausencia (F3) cierra la lista.
 - **Reparos de los lectores del 03/12 que siguen vivos:** el arranque árido de [P1] (F1) y el rótulo «Clave del capítulo y pregunta del libro» (F13).
 - **No medido:** perplejidad; versos accidentales; hipérbaton; Marcador; inventario oro/estaño; ortografía contra el DLE; duplicados exhaustivos frente a todo URTZ; recuento de enumeraciones de 3 o más elementos (fila 69); cotejo de las citas del DLE, de las fuentes alemanas y vascas, de Lewis y Short, de Nebrija y de Plinio XXXIII, 75 con el texto de la fuente (V1, V9).
+
+## Firmas de Luis (17/12/2026)
+
+- **Propuestas aceptadas y aplicadas (F2 y F3):** «el libro» como sujeto pasa a «UR» o al verbo solo, y se conserva S120 como único encuadre; de la fórmula «Ninguna… nombra el agua» se conserva S4, se quita S57 (repetía S4) y S61, S63-S66 y S71 pasan a afirmativo (con las cifras del DLE de la entrada (10)); la entrada (10) conserva su frase como respaldo de S4.
+- **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** se firman con las propuestas del Ultra (6 fricción leve; 7 cumple; 10 fricción; 11 fricción; 12 cumple). Las fricciones anotadas, con las de las filas 6, 10 y 11, quedan **pendientes para la corrección final**, como en NATURPREHISTORIA.
+- **Siguen sin decidir (Luis):** F1 (el arranque de [P1], reparo vivo de los lectores), F13 (el rótulo «Clave del capítulo y pregunta del libro»), «ur = ciudad» en sumerio (verificar o retirar), y las filas 4, 53, 66 y 85.
+
