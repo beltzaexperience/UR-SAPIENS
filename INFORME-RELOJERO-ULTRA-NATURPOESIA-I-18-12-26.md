@@ -686,3 +686,15 @@ Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F11, la autoriz
 ## Aplicado (18/12/2026)
 
 Aplicadas las **23 correcciones** del lote C (12 de TEXTO y 11 de GLOSA, sin fallos) y las cursivas **M1 a M6** (*Metamorfosis*, *Odas*, *Sátiras*, *Epístolas*, *Paraíso*, *Inferno*, *Matrix*, *Églogas*, *De finibus*; 23 apariciones en cuerpo y glosa). **No aplicado:** M7 (doble marca del título del poema en la entrada (10): decide Luis) y M8 (palabras españolas citadas como palabra: sin propuesta). Comprobado: 16 llamadas y 16 entradas, estructura de cada `<li>` intacta, párrafos de 150 palabras o menos y frases de 58 o menos. **Pendiente de Luis:** F1–F11, las filas O 6, 7, 10, 11, 12, 4, 53, 66 y 85, y V1–V12.
+
+## Firmas de Luis (18/12/2026)
+
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F1:** la entradilla pasa a «La palabra natura sigue en los versos, de Lucrecio a los poetas vascos del siglo XX: unas veces el poema dice «naturaleza» y otras la dice quien lo comenta».
+- **F2:** la llamada (9) pasa al final del párrafo de las cifras de Dante.
+- **F3:** la sección «Jung y Lacan en la cultura popular» sale de NATURPOESÍA I y queda guardada, con sus entradas (14)-(16), en `BORRADOR-NATURPOESIA-III-MATERIAL-RETIRADO-18-12-26.md` para NATURPOESÍA III; en el organigrama, J.6 pasa a «NATURPOESÍA III, por abrir». La pestaña queda con 16 párrafos y 13 entradas.
+- **F6:** se deja (S40, el contraste paisaje / naturaleza).
+- **F11:** fundida con la frase de UR: «UR lee en los verbos que los poetas latinos y medievales dan a natura —parir, criar, gobernar, renovar— la acción de nacer que la palabra lleva dentro».
+- **F4, F5, F7–F10 y V1–V12:** a la corrección final. M7 y M8 quedan abiertas.
+- **Filas O:** 10 y 12 cumple; 6, 7 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
