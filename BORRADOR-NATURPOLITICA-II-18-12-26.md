@@ -40,7 +40,7 @@ En la ley antigua, al particular le quedaba el agua que cae del lago al suelo; e
 
 ## GLOSA · NATURPOLÍTICA
 
-(1) **Frontino: el cargo y el informe.** Sexto Julio Frontino, *De aquaeductu urbis Romae* I, 1 (texto latino de The Latin Library; la numeración de los párrafos es la de esa edición): «nunc mihi ab Nerva Augusto, nescio diligentiore an amantiore rei publicae imperatore, aquarum iniunctum officium ad usum, tum ad salubritatem atque etiam securitatem urbis pertinens». Datación: bajo Nerva, a fines del siglo I d. C. (hacia 1.850 AP).
+(1) **Frontino: el cargo y el informe.** Sexto Julio Frontino, *De aquaeductu urbis Romae* I, 1 (texto latino de The Latin Library; la numeración de los párrafos es la de esa edición): «nunc mihi ab Nerva Augusto, nescio diligentiore an amantiore rei publicae imperatore, aquarum iniunctum officium ad usum, tum ad salubritatem atque etiam securitatem urbis pertinens». Datación: bajo Nerva, hacia 1.850 AP.
 
 (2) **Frontino: la ley antigua.** *De aquaeductu* II, 94: «Apud quos omnis aqua in usus publicos erogabatur et cautum ita fuit: “Ne quis privatus aliam aquam ducat, quam quae ex lacu humum accidit”… eam nos caducam vocamus. Et haec ipsa non in alium usum quam in balnearum aut fullonicarum dabatur, eratque vectigalis, statuta mercede quae in publicum penderetur».
 
