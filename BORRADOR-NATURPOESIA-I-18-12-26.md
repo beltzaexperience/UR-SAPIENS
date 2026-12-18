@@ -62,7 +62,7 @@ Lacan llega sobre todo por los intérpretes. Según resúmenes de buscador, Ži�
 
 (1) **Lucrecio: De rerum natura.** Libros I, II y V, texto latino de The Latin Library; la numeración de los versos es la de esa edición. Cicerón, De finibus IV, 16: *conservatrix sui* (NATURFILOSOFÍA I).
 
-(2) **Virgilio: natura en las Églogas IV y V.** María Delia Buisel, «Natura en las Églogas IV y V de Virgilio», pp. 113-133.
+(2) **Virgilio: natura en las Églogas IV y V.** María Delia Buisel, «Natura en las Églogas IV y V de Virgilio», pp. 113-133, en *Concepción de la naturaleza en la literatura latina* (SEDICI, Universidad Nacional de La Plata).
 
 (3) **Horacio: natura en las Sátiras y las Epístolas.** María Delia Buisel, «Natura en Horacio», pp. 159 y siguientes, para los recuentos y la cita sobre la abstracción. Texto latino cotejado con The Latin Library: en Epístolas I, 10, 24 la edición dice *expelles* y el estudio escribe *expellas*.
 
@@ -99,7 +99,7 @@ Lacan llega sobre todo por los intérpretes. Según resúmenes de buscador, Ži�
 - **Volpini** (Enciclopedia dantesca): sin abrir; los recuentos (3, 8, 128, 69) y «natura naturans a Dios» vienen de Frangi. Las citas italianas de Frangi sin cotejar con una edición.
 - **Gómez-Chacón** (2023): citas traducidas por la autora sin cotejar con los textos originales. Ella dice también que Natura aparece en el *Timeo* y en la *Física* de Aristóteles; esa afirmación no se usa, por no estar comprobada.
 - **Alfonso X**: la datación del siglo XIII fue de memoria; el borrador quita la fecha. Primera Partida y cantiga 179 por Disalvo, de segunda mano.
-- **Buisel** (entradas 2, 3 y 4): el volumen que reúne los tres estudios no está identificado (el PDF no trae la revista). Las traducciones del latín son propias y las cotejó solo con The Latin Library.
+- **Buisel** (entradas 2, 3 y 4): el volumen de Virgilio consta en `FUENTES.md` (*Concepción de la naturaleza en la literatura latina*, SEDICI-UNLP; ficha completa sin confirmar); el de Horacio y Ovidio no consta en el PDF. Las traducciones del latín son propias y las cotejó solo con The Latin Library.
 - **Lorca**: el título del poema y del libro y el año (1921) se identificaron de memoria; el texto de los versos es el que pegó Luis.
 - **Rosalía**: la ficha es material escolar; el título «Naturaleza gris» es de la ficha.
 - **Mujika**: el PDF de Esnaola no trae revista ni año en el texto leído (el nombre del archivo apunta a un boletín de 1998, sin confirmar).
