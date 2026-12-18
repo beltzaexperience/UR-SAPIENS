@@ -925,3 +925,15 @@ No hay informe previo del Ultra para esta pieza; lo que sigue contrasta el texto
 ## Firmas de Luis
 
 Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F15, la autorización de las 40 correcciones (31 de TEXTO y 9 de GLOSA) y de las 8 marcas de cursiva, y las filas 4, 53, 66 y 85, a la espera de tu respuesta a la hoja.
+
+## Firmas de Luis (18/12/2026)
+
+**Luis:** «Aplicar y pasar a III.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F1 (fórmula de la ausencia):** S22 y S50 cortadas; S27 queda «En abertura el agua entra por dos palabras vecinas, ensenada y valle.»; S67-S68 fundida en afirmativo («En la geología llevan agua el paso entre montañas, la bahía, la fractura y el conducto kárstico; en el diccionario de la lengua, abertura y apertura la dejan fuera»).
+- **F2:** se deja (A); es la declaración de Luis (§258, 4).
+- **F3:** (B): «En los cinco primeros casos el diccionario nombra el hueco y la geología nombra el agua que lo abrió o que pasa por él; en los otros dos, la apertura es obra humana.»
+- **F6 (muestra):** fusiones S4-S5, S12-S13, S29-S30 y S137-S138 aplicadas; S21-S22 y S67-S68 resueltas por F1.
+- **F4, F5, F11, F12, F13:** se dejan.
+- **F7, F8, F9, F10, F14, F15 y los puntos V1–V12:** a la corrección final.
+- **Filas O:** 6 (Semántico) cumple; 12 (Intención) cumple; 7, 10 y 11 fricción, pendiente para la corrección final; 4, 53, 66 y 85 abiertas, con ETIM I.
