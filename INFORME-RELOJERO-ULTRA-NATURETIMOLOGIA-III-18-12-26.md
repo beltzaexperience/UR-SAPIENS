@@ -972,3 +972,16 @@ No hay informe previo del Ultra para esta pieza; lo que sigue contrasta el texto
 ## Firmas de Luis
 
 Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F15, la autorización de las 47 correcciones (32 de TEXTO y 15 de GLOSA) y de las 8 marcas de cursiva, y las filas 4, 53, 66 y 85, a la espera de tu respuesta a la hoja.
+
+## Firmas de Luis (18/12/2026)
+
+**Luis:** «Aplicar y pasar a IV.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F1:** (B) «Presa lleva el agua; captura se queda en el apresar.»
+- **F2:** se deja S33 (único par de la pieza) y S110; S98-S99 y S102-S103 se funden («…de la misma terminación: una ve un barrido, la otra un entierro»; «Para UR, la basura sepulta el agua; para la hidrogeología, la contamina»); S25 queda sin la recapitulación y abre con «Represar un río ponía en juego la edad de lo que el río tenía en sus orillas».
+- **F3:** (B) cortada «El agua está en la pintura antes que en la palabra»; la tesis queda en S75 y S89.
+- **F4:** «Pasados los milenios, el agua dejó en la roca un aglutinante» (la película de sinter de la frase siguiente es lo que Bandi llama aglutinante).
+- **F5:** «se aplicó probablemente como un líquido fino». **F6:** «El agua es una de las materias que unen el color».
+- **F10:** «dos verbos de sentido distinto»; «contradicción» se conserva (término de NAT).
+- **F7, F13 y F14:** se dejan. **F8, F9, F11, F12, F15 y V1–V8:** a la corrección final.
+- **Filas O:** 10 y 12 cumple; 6, 7 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de ETIM I y II.
