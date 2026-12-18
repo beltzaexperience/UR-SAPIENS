@@ -1127,3 +1127,12 @@ No hay informe previo del Ultra para esta pieza; lo que sigue contrasta el texto
 ## Firmas de Luis
 
 Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F20, la autorización de las 56 correcciones (34 de TEXTO y 22 de GLOSA) y de las 7 marcas de cursiva, y las filas 4, 53, 66 y 85, a la espera de tu respuesta a la hoja.
+
+## Firmas de Luis (18/12/2026)
+
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F5:** «quizá para negársela a los sitiadores» → «según Horovitz, para negársela a los sitiadores». **F20:** «viene probablemente de burdo, ayudado por burdégano». **F8:** cortada la analogía del blanco y el negro («UR lee la frontera entre vulgar y culto como política: separa el uso cotidiano del archivo académico»).
+- **Se dejan:** F1, F2, F3, F4, F6, F7, F9 (el cierre S178 es el de Luis, §258,1), F10 (1897 y 1915 en calendario), F16 y F17.
+- **A la corrección final:** F11–F15, F18, F19 y V1–V16. M2 (*huaicos*, *argayos*), M3 (*delírium*) y M5 (letras citadas) pendientes de verificar en el DLE.
+- **Filas O:** 10 y 12 cumple; 6, 7 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de ETIM I, II y III.
