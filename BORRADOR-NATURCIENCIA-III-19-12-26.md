@@ -10,7 +10,7 @@
 
 **[Entradilla]**
 
-NATURCIENCIA I y II siguieron el agua del Big Bang a la acústica submarina. Esta pestaña vuelve a Roma para ver cómo se mide: de Tales y el agua como elemento primero a la quinaria, la unidad con la que un funcionario contó, hacia 1.850 AP, el agua de una ciudad.
+NATURCIENCIA I y II siguieron el agua del Big Bang a la acústica submarina. En Roma el agua se mide: de Tales y el agua como elemento primero a la quinaria, la unidad con la que un funcionario contó, hacia 1.850 AP, el agua de una ciudad.
 
 **El agua, elemento primero**
 
