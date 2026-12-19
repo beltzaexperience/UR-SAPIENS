@@ -622,6 +622,12 @@ UR concepto nunca va en cursiva: S25 va en redonda con el rojo (cumple). Los tí
 
 Aplicadas las **23 correcciones** (13 de TEXTO y 10 de GLOSA; las de glosa C16-C23 que cruzan cursivas, con el texto en bruto) y las cursivas **M1, M2 y M3** (*curator* ×2, *quinarias*; en la glosa, *castellum*, *quinaria*, *calix* y «*modulus aeneus*» de C19 y los términos latinos que añaden C16-C23). **Consecuencia de C10:** «Frontino los encuentra… los usurpaban» pasa a «las encuentra… las usurpaban» (concordancia con *quinarias*, femenino). **Pendiente de verificar contra fuente** (el DLE y el diccionario latino no responden en el entorno): las definiciones de C16, C18, C20 y C22 (V6, V7) y el año de Nerva III (V8). Comprobado: 9 llamadas y 9 entradas, 11 párrafos de 150 palabras o menos, ninguna frase de más de 58 palabras, estructura de cada `<li>` intacta, 61 `<em>` abiertos y 61 cerrados, `errores JS: 3` (los de siempre, Flickr). **Marcador:** +249 palabras y +1.529 caracteres (URS 2.038.013 · 334.522 ≈1338 pág.; piezas reales 2.556.688 · 423.819 ≈1695; TOTAL 2.661.543 · 441.158 ≈1765; «441.058 palabras = el total»; TOTAL DEL LIBRO 422.044 ≈1688; espejo 133.905).
 
-## Firmas de Luis
+## Firmas de Luis (19/12/2026)
 
-Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F5, la autorización de las 23 correcciones (13 de TEXTO y 10 de GLOSA) y de las marcas de cursiva M1-M3, y las filas 4, 53, 66 y 85, a la espera de tu respuesta a la hoja.
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F1:** «tomar el agua exige una carta del poder, con sello» (sin «tarifa»: la tarifa es de la *caduca* en II, 94 y ningún pasaje dice que las concesiones del príncipe la paguen).
+- **F2:** S24 se recorta a su segunda mitad («En el sistema que describe Frontino, tomar el agua exige una carta del poder, con sello. UR lee en ese vocabulario…»); la ley antigua queda en la sección del cuerpo que ya la cuenta, y C13 pierde su objeto (S6 conserva «estanque»).
+- **F4:** los 11 «(II, n)» salen del cuerpo; las entradas (2)–(9) los traen todos.
+- **F3 y F5:** se dejan para la corrección final. **V1–V13:** a la corrección final (se cierran con los textos cuando estén en el entorno).
+- **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
