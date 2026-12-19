@@ -541,3 +541,13 @@ Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F7, la autoriza
 ## Aplicado (19/12/2026)
 
 Aplicadas las **13 correcciones** del lote C (10 de TEXTO y 3 de GLOSA, sin fallos) y las cursivas **M1, M2 y M4** (*Caput*, *Églogas*, el verso de la entrada (1)). **No aplicado:** M3 (*siler*, depende de F4). Comprobado: 5 llamadas y 5 entradas, párrafos de 150 palabras o menos y frases de 58 o menos. **Pendiente de Luis:** F1–F7, las filas O 6, 7, 10, 11, 12, 4, 53, 66 y 85, y V1–V10.
+
+## Firmas de Luis (19/12/2026)
+
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F1:** nueva entrada (6), «DLE: *verdura*» (hortaliza; «color verde, verdor»; follaje pintado en lienzos y tapicerías; remite a NATURETIMOLOGÍA IV, «Verdura y desembocadura»); el cuerpo dice ahora «El diccionario da a *verdura* el sentido de «color verde, verdor»{6}» en lugar de describir lo que sigue NATURETIMOLOGÍA IV.
+- **F3:** el cuerpo sin lugares de verso (los de Virgilio, Lucano y Fray Luis quedan en la glosa; Garcilaso, sin número hasta cotejar una edición impresa).
+- **F4:** *siler* sale de la lista de árboles (cierra M3).
+- **F5 y F7:** se dejan. **F2, F6 y V1–V10:** a la corrección final.
+- **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
