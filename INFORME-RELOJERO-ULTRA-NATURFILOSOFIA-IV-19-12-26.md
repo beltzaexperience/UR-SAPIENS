@@ -679,6 +679,13 @@ UR concepto nunca va en cursiva: S26 va en redonda con el rojo (cumple). *Libro 
 
 Aplicadas las **29 correcciones** (17 de TEXTO y 12 de GLOSA; C20 y C27 con el texto en bruto por cruzar cursivas) y la marca de cursiva **M1** (las dos citas inglesas de Morgan y la frase francesa de Bétolaud de las entradas (8) y (9), y *De architectura*). Comprobado: 9 llamadas y 9 entradas, 11 párrafos de 150 palabras o menos, ninguna frase de más de 58 palabras, estructura de cada `<li>` intacta, 28 `<em>` abiertos y 28 cerrados, `errores JS: 3` (los de siempre, Flickr). **Marcador:** +338 palabras y +2.067 caracteres (URS 2.036.495 · 334.277 ≈1337 pág.; piezas reales 2.555.170 · 423.574 ≈1694; TOTAL 2.660.025 · 440.913 ≈1764; «440.813 palabras = el total»; TOTAL DEL LIBRO 421.799 ≈1687; espejo 133.660).
 
-## Firmas de Luis
+## Firmas de Luis (19/12/2026)
 
-Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F7, la autorización de las 29 correcciones (17 de TEXTO y 12 de GLOSA) y de la marca de cursiva M1, y las filas 4, 53, 66 y 85, a la espera de tu respuesta a la hoja.
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
+
+- **F1:** «Los dos textos matizan de modo distinto cuánto depende la vida del agua.» (salida b).
+- **F3:** «…nombra un eje que NATURFILOSOFÍA I recorre con otras palabras: del nacer y la fuerza que nutre a la respuesta fijada.» (salida b).
+- **F4:** «UR busca el agua en la naturaleza y Jung la busca en el alma: Jung lee el agua entre los símbolos del lugar de nacimiento, y la palabra natura, en el sentido de lo que nace, queda fuera de su lectura.» (salida c).
+- **F5:** los 8 «(cap. n)» salen del cuerpo (las entradas (7)-(9) los traen); «En 1865», «En 1913» y «en 2007» se quedan; «con aguas de hasta 65 grados» pasa a «con aguas muy calientes» (la entrada (5) conserva «algunas a 65 grados»).
+- **F7:** se dejan las dos grafías. **F2, F6 y V1–V9:** a la corrección final.
+- **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
