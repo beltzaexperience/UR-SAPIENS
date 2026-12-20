@@ -771,7 +771,18 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra/pieza_POLITICA_III_v20.
 
 Aplicadas las **34 correcciones** (14 de TEXTO y 20 de GLOSA; C25 y C26, que cruzan cursivas, con el texto en bruto) y las cursivas **M1-M5** (*Código de Hammurabi* en el cuerpo y en la entrada (2); «*media*» y «*mínima*»; la cita latina y *De aqua cottidiana et aestiva*; la cita de Smith completa; *Rivers of Empire* y *Water Markets: Priming the Invisible Pump*). Se restauran las cursivas que el reemplazo en texto plano había quitado en las entradas (4), (6) y (11). **No aplicado:** nada. **Pendiente de verificar contra fuente** (el DLE no responde; la traducción castellana no se contrasta con una publicada): las definiciones de C26 («gobierno o Estado hidráulico») y C31 (la Corporación Financiera Internacional), la numeración «II, 1, 1 y 2» de las *Instituciones* (C17), la página 49 de Wittfogel (C25), «533 d. C.» y «dique» frente a ediciones modernas del Código (V2, V3, V5, V6, V11). Comprobado: 17 llamadas y 17 entradas, 13 párrafos de 150 palabras o menos, ninguna frase de más de 58 palabras, estructura de cada `<li>` intacta, 48 `<em>` abiertos y 48 cerrados, `errores JS: 3` (los de siempre, Flickr). **Marcador:** +242 palabras y +1.481 caracteres (URS 2.060.014 · 338.123; piezas reales 2.578.689 · 427.420 ≈1710 pág.; TOTAL 2.683.544 · 444.759 ≈1779; «444.659 palabras = el total»; TOTAL DEL LIBRO 425.645 ≈1703; espejo 137.506).
 
-## Firmas de Luis
+## Firmas de Luis (20/12/2026)
 
-Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F8, la autorización de las 34 correcciones y de las marcas de cursiva, y las filas 4, 53, 66 y 85, a la espera de la hoja.
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
 
+- **F1:** se deja la entradilla (con C1).
+- **F2:** la cita de Klíma queda «aquél que […] pudiera decir la última palabra sobre el sistema de riegos…» (la entrada (1) trae la frase completa).
+- **F3:** sale el puente «Shiva sigue esa idea hasta el Oeste norteamericano» y el párrafo abre «Shiva recoge a Worster: el derecho ribereño antiguo…».
+- **F4:** se deja «La respuesta fue la acción directa»; sale «Cochabamba abrió una vía institucional» y el manual de AEOPAS «señala que la guerra del agua de Cochabamba «supuso el inicio de la quiebra…»».
+- **F5:** S13 y S20 abren por el sujeto («Adam Smith ya describía en 174 AP que…»; «La Conferencia Internacional sobre el Agua y el Medio Ambiente de Dublín fijó en 1992…»); el resto, se deja.
+- **F6:** «Según Shiva, de los 40 préstamos que el FMI otorgó a través de la Corporación Financiera Internacional en 2000, 12 incluían el requisito…» (fiel a la fuente).
+- **F7:** se dejan las cifras y los años exactos.
+- **F8:** la entrada (8) identifica a Wittfogel con lo que dice su prefacio (el apoyo del Instituto del Lejano Oriente y Rusia de la Universidad de Washington); Klíma y el Cato Institute, como están.
+- **V1–V13:** a la corrección final.
+- **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+- **Marcador tras la hoja:** +17 palabras y +62 caracteres (URS 2.060.076 · 338.140; piezas reales 2.578.751 · 427.437; TOTAL 2.683.606 · 444.776 ≈1779 pág.; «444.676 palabras = el total»; TOTAL DEL LIBRO 425.662; espejo 137.523).
