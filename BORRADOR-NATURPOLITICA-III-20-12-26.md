@@ -1,6 +1,6 @@
 # NATURPOLÍTICA III · borrador de redacción (20/12/2026)
 
-**Estado:** borrador para Luis. **No está en `urtz.html`.** Se redacta sobre las fuentes abiertas de `FUENTES-CANDIDATAS-NATURPOLITICA-III-19-12-26.md` (Klíma, Hammurabi, *Instituciones* y *Digesto*, Smith, Marx, Wittfogel, Dublín 1992, Shiva, Herbas y el manual de AEOPAS). Cubre la tesis de la usurpación sistémica del agua como herramienta de control, de Mesopotamia a Cochabamba. Mismo formato que NAT: todo en afirmativo, párrafos de 150 palabras o menos, frases de 58 o menos, una sola frase de UR, sin notas de proceso. Las traducciones del inglés y del latín son de la pieza. Lo que falta por contrastar va en «Reservas» y **no** va al libro.
+**Estado:** INSERTADO en `urtz.html` el 20/12/2026 («Insertar en urtz», Luis), tal como está aquí salvo «a veces a los predios y a veces a las personas», que pasa a «a los predios o a las personas». Se redacta sobre las fuentes abiertas de `FUENTES-CANDIDATAS-NATURPOLITICA-III-19-12-26.md` (Klíma, Hammurabi, *Instituciones* y *Digesto*, Smith, Marx, Wittfogel, Dublín 1992, Shiva, Herbas y el manual de AEOPAS). Cubre la tesis de la usurpación sistémica del agua como herramienta de control, de Mesopotamia a Cochabamba. Mismo formato que NAT: todo en afirmativo, párrafos de 150 palabras o menos, frases de 58 o menos, una sola frase de UR, sin notas de proceso. Las traducciones del inglés y del latín son de la pieza. Lo que falta por contrastar va en «Reservas» y **no** va al libro.
 
 **Título propuesto:** NATURPOLÍTICA · ESTUDIO DEL GOBIERNO DE LA VIDA III.
 
@@ -22,7 +22,7 @@ El Código de Hammurabi trata el canal como una obligación del que lo usa. Quie
 
 Las *Instituciones* de Justiniano, de hacia 1.420 AP, declaran que por derecho natural son comunes a todos «el aire, el agua corriente y el mar» y que «todos los ríos y puertos son públicos»{3}. El *Digesto*, compilado en la misma época, recoge del jurista Ulpiano el edicto del pretor sobre el agua de uso diario, que protege a quien la ha conducido *non vi, non clam, non precario*: con una posesión libre de violencia, de ocultación y de permiso revocable{4}.
 
-Sobre el agua que llega a las fincas, Ulpiano escribe que se permite conducirla de un *castellum*, de un arroyo o de otro lugar público; que eso lo concede el príncipe, y que solo él tiene el derecho de dar agua. Ese derecho se da a veces a los predios y a veces a las personas, y el que se da a las personas «se pierde con las personas» y termina con su titular{5}. Es la regla que Frontino cuenta en NATURPOLÍTICA II: la concesión por carta del príncipe, personal, que acaba con quien la recibió.
+Sobre el agua que llega a las fincas, Ulpiano escribe que se permite conducirla de un *castellum*, de un arroyo o de otro lugar público; que eso lo concede el príncipe, y que solo él tiene el derecho de dar agua. Ese derecho se da a los predios o a las personas, y el que se da a las personas «se pierde con las personas» y termina con su titular{5}. Es la regla que Frontino cuenta en NATURPOLÍTICA II: la concesión por carta del príncipe, personal, que acaba con quien la recibió.
 
 **La red y quien la controla**
 
