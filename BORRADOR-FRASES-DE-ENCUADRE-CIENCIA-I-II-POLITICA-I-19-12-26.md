@@ -1,6 +1,6 @@
 # Frases de encuadre de UR · NATURCIENCIA I y II · NATURPOLÍTICA I (borrador, 19/12/2026)
 
-**Estado:** BORRADOR para que Luis lo revise. **No está en `urtz.html`.** Nada se toca en las tres pestañas hasta que Luis diga «Aplicar».
+**Estado:** APLICADO en `urtz.html` el 20/12/2026 («Aplicar frases», Luis), tal como está en este borrador.
 
 **Para qué:** las tres pestañas llevan 11 frases «Para el libro, …» (2 en CIENCIA I, 6 en CIENCIA II, 3 en POLÍTICA I). La regla de Luis dice **una sola frase de encuadre de UR por pestaña como máximo, con «UR» de sujeto** («el libro» como sujeto pasa a «UR»). Aquí cada una de las 11 recibe un destino: **la frase de UR** (una por pestaña), **frase llana** (el «Para el libro,» se quita y la frase queda como síntesis de lo que la pestaña acaba de contar) o **fuera** (repite el título de la sección).
 
