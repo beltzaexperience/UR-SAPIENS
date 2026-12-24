@@ -251,3 +251,9 @@ Agrupados por pestaña. Las que ya constan en `FUENTES.md` van sin marcar.
 ## Lote C · hecho (24/12/2026)
 
 Ver `CORRECCION-FINAL-LOTE-C-FUENTES-PRIMARIAS-24-12-26.md`: aplicados Isidoro (ETIM I V3), Cavendish (CIENCIA II V1) y Lost City (CIENCIA I V8); cerrados sin cambio Homero, Éxodo, Nerva III, Celio Rufo, Plioceno y Madoz (1845-1850); V11 de ETIM I a tu decisión; Plutarco, Plinio XXXIII, Festo y las traducciones españolas siguen abiertos.
+
+---
+
+## DLE · hecho (24/12/2026)
+
+Pegado por Luis y contrastado con el libro (notas §374-§376): NATURCIENCIA II (*zinc*, *sonar*, *tepuy*, *saín*, *obturación*, *higroscópico*, *micra*, *pasividad*), NATURCIENCIA I y NATURPOLÍTICA I (*anfótero*, *dieléctrico*, *angiospermo*, *fanerógamo*, *madrugar*, *ración*, *traída*, *arbitrio*, *aprovechamiento*, *dictadura*), POESÍA I y II, FILOSOFÍA IV, POLÍTICA II y III y CIENCIA III (*poemario*, *artífice*, *fontana*, *estampa*, *sauzal*, *aguamanil*, *epígrafe*, *votivo*, *medicalización*, *pretor*, *interdicto*, *ribereño*, *cabildo*, *albayalde*, *dioptra*). **Quedan sin DLE:** *paja de agua*, *yazidí*, *ahwarí* y *planetésimo*. Los lemas de ETIM II, III y IV constan en `FUENTES.md`.
