@@ -93,3 +93,28 @@ Una hoja con lo que cada informe propone para las cuatro filas de análisis que 
 - **Fila 53** · 22 — ¿cuál es el jeroglífico de la pieza? Candidatas: la «red» (título y S35, dos sentidos) o «agua de todos, agua del príncipe»: decide Luis
 - **Fila 66** · 34 — el único tramo que sube de registro es S35 (la frase de UR): ¿lo ha ganado lo anterior? Decide Luis
 - **Fila 85** · Inventario de imágenes (qué imagen tiene fuerza descomunal lo decide Luis): «agua de todos, agua del príncipe» (h4); «la máquina política» (S18, de la cita de Wittfogel); «cristalicen en cuerpos independientes» (S18, de la cita); «una vía institucional» (S33); «la respuesta fue la acción directa» (S29); «tomada» (S1, S30: «mantener tomada Cochabamba», de la presentación de la entrevista); «quien controla la red decide quién usa el agua, con qué permiso y a qué precio» (S35). Todas llevan un dato verificable salvo S33 y S35, que son lecturas de la pieza (S35, la de UR, decidida con «Insertar en urtz»).
+
+---
+
+## Propuesta de firma (para que firmes con un «sí» o con tus cambios)
+
+**Criterio.** *Fila 4 (registro):* se fija la frase propuesta de cada pestaña y la fila cumple. *Fila 53 (jeroglífico):* se elige la imagen que sostiene la pieza entera y que no es la frase de UR. *Fila 66 (desborde):* el único tramo que sube de registro es la frase de UR (tu tesis); lo ganan los datos que la preceden, así que cumple. *Fila 85 (imágenes):* cumple; las frases que son lectura de la pieza (no dato) se anotan como fricción leve y no se tocan.
+
+| Pestaña | 4 · registro | 53 · jeroglífico (propuesta) | 66 · desborde | 85 · imágenes |
+|---|---|---|---|---|
+| ETIM I | cumple | S120 «el morfema de sustrato que el latín vació de agua y que el euskera conserva mojado» | cumple | cumple |
+| ETIM II | cumple | S141 «la inauguración que hoy suena a estreno conserva dentro a quien la autorizaba» | cumple | cumple |
+| ETIM III | cumple | S123 «Hay un campo, una deuda y una escoba» | cumple | cumple |
+| ETIM IV | cumple | S18 «Exportar verdura es exportar agua» | cumple | cumple |
+| FILO IV | cumple | S28 «Osiris es el Nilo» | cumple | cumple |
+| CIEN I | cumple | S94 «la vida salió del agua muchas veces y muchas veces volvió a ella» | cumple | cumple (S32, S94 lecturas: fricción leve) |
+| CIEN II | cumple | S99 «Primero toma el agua, pues, el sodio que lo hace fundible» | cumple | cumple |
+| CIEN III | cumple | S34 «poner lado a lado lo que el registro dice y lo que la medida encuentra» | cumple | cumple (S33: fricción leve) |
+| POES I | cumple | S36 «la palabra falta en los versos» | cumple | cumple |
+| POES II | cumple | S21 «la palabra naturaleza falta» | cumple | cumple (S16: fricción leve) |
+| POL I | cumple | «dictar sobre el agua» (título y S4) | cumple | cumple (S41, S56, S65, S69: fricción leve) |
+| POL II | cumple | el verbo *usurpar* (título del apartado, S19, S25) | cumple | cumple (S17: fricción leve) |
+| POL III | cumple | «agua de todos, agua del príncipe» | cumple | cumple (S33: fricción leve) |
+
+**Registros que se fijan (fila 4):** ETIM I–IV y POES I, «exposición razonada de investigación abierta» (con la especificación de cada informe); FILO IV, CIEN I–III, POES II y POL I–III, «lectura de fuentes … con una frase de UR» (con la especificación de cada informe).
+
