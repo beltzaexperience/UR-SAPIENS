@@ -909,14 +909,6 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra/pieza_CIENCIA_I_v21.txt
 | Marshall, «Hydrology» (Elsevier, 2013); García Mora (TFM, Jaén) | ABIERTAS | NATURCIENCIA I, entradas (10) y (11); la fila de García Mora ya está (255) |
 | Plan de Acción de Aguas Subterráneas, Plan Nacional de Regadíos (4.6), Fornés y Llamas (resumen, p. 339), nota CSIC y informe del Marco (Doñana) | ABIERTAS (partes citadas) | NATURCIENCIA I, entradas (12)-(17); la fila 252 las da como de «NATURETIMOLOGÍA III» |
 
-## Aplicado (21/12/2026)
-
-**No aplicado: nada.** La pieza lleva `☠ NO TOCAR!!!`; el Ultra diagnostica y propone, y ninguna de las 42 correcciones ni de las 4 cursivas se ha escrito en `urtz.html`. Las correcciones están comprobadas sobre una copia (`/tmp/ur-trabajo/ultra21/CIENCIA_I/work/pieza_CIENCIA_I_corregida.txt`): 27 llamadas y 27 entradas, párrafo máximo de 149 palabras y frase máxima de 54.
-
-## Firmas de Luis (21/12/2026)
-
-Pendiente de Luis: autorizar la pieza ☠, marcar F1-F12, firmar las filas O (6, 7, 10, 11, 12) y decidir las abiertas (4, 53, 66, 85).
-
 ## Aplicado (24/12/2026)
 
 Aplicadas las **42 correcciones** (19 de TEXTO y 23 de GLOSA, sin fallos) y las cursivas **M1-M4** (*Reference Module in Earth Systems and Environmental Sciences*; las dos citas inglesas de la entrada (10); *et al.* ×4; *island hopping*). **Ajuste al aplicar:** con C2 y C3 el cuarto párrafo quedaba en 151 palabras con el recuento de la casa (el informe contaba 149); «el hidrógeno del viento solar» pasa a «el hidrógeno solar». **No aplicado:** nada. **Pendiente de verificar contra fuente:** V1-V9 (el DLE, la errata «cuento» de García Mora, el 40 % frente al 45,8 %, la detección de 2018 en Marte, las referencias del capítulo, Auñamendi, la fecha de Lost City, la paginación del libro). Comprobado: 27 llamadas y 27 entradas, ningún párrafo de más de 150 palabras ni frase de más de 58, estructura de cada `<li>` intacta, 25 `<em>` abiertos y 25 cerrados, `errores JS: 3` (los de siempre, Flickr). **Marcador:** +242 palabras y +1.675 caracteres (URS 2.061.751 · 338.382; piezas reales 2.580.426 · 427.679 ≈1711 pág.; TOTAL 2.685.281 · 445.018 ≈1780; «444.918 palabras = el total»; TOTAL DEL LIBRO 425.904 ≈1704; espejo 137.765).
