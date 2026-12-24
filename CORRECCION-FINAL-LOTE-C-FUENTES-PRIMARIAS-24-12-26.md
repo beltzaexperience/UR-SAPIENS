@@ -20,9 +20,9 @@ Contrastado hoy contra texto abierto (The Latin Library, Project Gutenberg, es.w
 - **Plioceno** (NATURCIENCIA II V5): de 5,333 a 2,58 millones de años (ICS, versión 2022/02); «entre 5,3 y 2,6» es correcto.
 - **Madoz** (NATURPOLÍTICA I V7): la obra se publicó entre 1845 y 1850 en 16 tomos (INE); el capítulo da «1861», que no corresponde. Queda abierto en qué tomo y año está *Oviedo* (V7).
 
-## Propuesta que decide Luis
+## Decidido por Luis (24/12/2026)
 
-- **NATURETIMOLOGÍA I (V11), S118:** «Y *aquā nātus* es «nacido del agua» en latín» es forma construida; la Vulgata usa *renatus ex aqua*. Propuesta: «Y el latín sabe decir «nacido del agua»: *natus ex aqua*.» (la Vulgata, dos frases antes, ya dio *renatus ex aqua*). Es la frase que prepara la pregunta de UR, por eso no se toca sin tu firma.
+- **NATURETIMOLOGÍA I (V11), S118: aplicado** («Aplicar S118»). «Y *aquā nātus* es «nacido del agua» en latín» → «Y el latín sabe decir «nacido del agua»: *natus ex aqua*.»; la pregunta siguiente dice «con *aqua*». Marcador: +2 palabras y +12 caracteres.
 
 ## Pendiente (no abre desde el entorno)
 
