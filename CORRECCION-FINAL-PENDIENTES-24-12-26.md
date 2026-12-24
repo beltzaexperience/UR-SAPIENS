@@ -235,3 +235,14 @@ Agrupados por pestaña. Las que ya constan en `FUENTES.md` van sin marcar.
 1. **Lote A (ahora, sin fuentes nuevas):** cotejos internos entre pestañas (fechas AP, nombres, remisiones «véase NATURxxx»), las filas O 4, 53, 66 y 85 de todas las pestañas con propuesta y las fricciones leves que Luis dejó «para la corrección final».
 2. **Lote B (necesita a Luis):** pegar las entradas del DLE de la lista de arriba y subir las fuentes que faltan (por ejemplo `PA_5.pdf` y `cel_comustible.pdf`: autoría; Barlow, *Blue Gold*; el libro de PIEB o el de Salazar sobre Cochabamba).
 3. **Lote C (se puede intentar con las fuentes abiertas):** puntos de texto primario con The Latin Library, Gutenberg, marxists.org y archive.org (Isidoro, Plinio, Festo, Homero, Éxodo, Vitruvio VI, etc.).
+
+---
+
+## Lote A · hecho (24/12/2026)
+
+- **Pies de pieza:** las piezas NATURCIENCIA I y II, NATURPOLÍTICA I y NATURPREHISTORIA I llevaban el pie «Urtz · NATURETIMOLOGÍA» (copia de la plantilla); ahora dicen NATURCIENCIA, NATURPOLÍTICA y NATURPREHISTORIA. NATURPREHISTORIA II–VI no tenían pie; lo llevan ya (mismo formato que las demás). Marcador: +50 palabras y +238 caracteres.
+- **Remisiones entre pestañas:** comprobadas las 21 («NATURPREHISTORIA I, «Cueva, gota y nombre»», «Eco: la cueva también responde», NATURETIMOLOGÍA IV «Verdura y desembocadura», NATURPOLÍTICA II entradas (5) y (6), etc.): todos los apartados remitidos existen.
+- **Fechas AP y calendario:** revisados los cuerpos de las 19 piezas. Sin fallos de formato salvo dos dudas que necesitan la fuente: **NATURETIMOLOGÍA II** («en 73 AP» y «73-72 AP» en la entrada, obras de la curva de Elorrieta: por la regla serían años de calendario desde 1850; falta abrir Munibe, Suplemento 26, para dar el año exacto) y **NATURPOLÍTICA I** («Madoz cuenta hacia 100 AP»: V7, el tomo de Oviedo es de 1849). El resto de cifras de cuatro dígitos son metros, libras o quinarias.
+- **Filas O 4, 53, 66 y 85:** reunidas en `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md` para que firmes.
+- **Fricciones leves «para la corrección final»:** siguen en cada informe con su propuesta; no se tocan sin tu firma.
+
