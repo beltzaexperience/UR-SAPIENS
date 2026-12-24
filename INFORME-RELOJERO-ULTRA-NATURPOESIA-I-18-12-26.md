@@ -698,3 +698,13 @@ Aplicadas las **23 correcciones** del lote C (12 de TEXTO y 11 de GLOSA, sin fal
 - **F11:** fundida con la frase de UR: «UR lee en los verbos que los poetas latinos y medievales dan a natura —parir, criar, gobernar, renovar— la acción de nacer que la palabra lleva dentro».
 - **F4, F5, F7–F10 y V1–V12:** a la corrección final. M7 y M8 quedan abiertas.
 - **Filas O:** 10 y 12 cumple; 6, 7 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «exposición razonada de investigación abierta: antología comentada de cómo cada lengua poética dice natura y naturaleza, con una lectura de UR declarada en una frase».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S36 «la palabra falta en los versos».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple.
+

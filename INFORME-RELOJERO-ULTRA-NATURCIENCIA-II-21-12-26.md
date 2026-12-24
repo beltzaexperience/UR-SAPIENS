@@ -1166,3 +1166,13 @@ Aplicadas las **70 correcciones** (41 de TEXTO y 29 de GLOSA; C44, que cruza una
 - **F1:** fuera S22 («Su reacción es la del agua.») y S56 («También sin llama el resultado es agua.»). **F2:** fuera «Es, a su manera, la química del sodio y la humedad que Vitro describe…». **F3:** Vitro se identifica en la entrada (27) («anteriormente PPG Industries»); Moratal, con C8. **F4:** S90 y S101 abren «De Guichen explica que…». **F5:** la fórmula general del hidrocarburo pasa a la entrada (12). **F6:** «…244 kilojulios por mol de agua gaseosa, menos que con la líquida.» **F9:** fuera la frase de las barbas y la carne (la llamada {11} pasa a la frase anterior). **F10:** el cierre dice «el sonido que llega a la superficie desde el agua se refleja casi entero y sigue en el agua».
 - **F7, F8, F11 y F12:** se dejan (F8 ya con C24). **V1–V14:** a la corrección final. **Pendiente de Luis:** la autoría de `PA_5.pdf` y `cel_comustible.pdf`.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de fuentes científicas y técnicas (química, conservación, acústica) con una frase de UR».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S99 «Primero toma el agua, pues, el sodio que lo hace fundible».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple.
+

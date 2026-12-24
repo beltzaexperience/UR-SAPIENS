@@ -920,3 +920,13 @@ Aplicadas las **42 correcciones** (19 de TEXTO y 23 de GLOSA, sin fallos) y las 
 - **F1:** «La química nombró al elemento por lo que hace, hidro-geno…, y la fórmula que sustituyó el nombre del agua, H2O…». **F2:** «UR lee lo que la ciencia cuenta del agua…» (sin «aquí»). **F3:** «La hipótesis más estudiada hace empezar la vida donde el agua libera hidrógeno.» **F4:** fuera «Lo que dice la fuente es que…». **F5:** «abre su introducción con el agua». **F6:** S56 y S74 abren por el sujeto. **F8:** se separan los dos tiempos de la oxigenación. **F9:** fuera el apellido Llamas Madurga y el DLE de *madrugar* de la entrada (15).
 - **F7, F10, F11 y F12:** se dejan. **V1–V9:** a la corrección final.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de ciencia con fuentes secundarias (un libro de divulgación universitaria, un artículo de revista, un manual y cuatro informes públicos) y una frase de UR».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S94 «la vida salió del agua muchas veces y muchas veces volvió a ella».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple. S32 y S94 son lecturas de la pieza: fricción leve, texto sin tocar.
+

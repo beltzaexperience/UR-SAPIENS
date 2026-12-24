@@ -985,3 +985,13 @@ Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F15, la autoriz
 - **F10:** «dos verbos de sentido distinto»; «contradicción» se conserva (término de NAT).
 - **F7, F13 y F14:** se dejan. **F8, F9, F11, F12, F15 y V1–V8:** a la corrección final.
 - **Filas O:** 10 y 12 cumple; 6, 7 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de ETIM I y II.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «exposición razonada de investigación abierta: contraste de diccionarios con la geomorfología, la técnica pictórica y el derecho romano, con una lectura de UR declarada».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S123 «Hay un campo, una deuda y una escoba».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple.
+

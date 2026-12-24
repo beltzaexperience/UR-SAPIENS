@@ -689,3 +689,13 @@ Aplicadas las **29 correcciones** (17 de TEXTO y 12 de GLOSA; C20 y C27 con el t
 - **F5:** los 8 «(cap. n)» salen del cuerpo (las entradas (7)-(9) los traen); «En 1865», «En 1913» y «en 2007» se quedan; «con aguas de hasta 65 grados» pasa a «con aguas muy calientes» (la entrada (5) conserva «algunas a 65 grados»).
 - **F7:** se dejan las dos grafías. **F2, F6 y V1–V9:** a la corrección final.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de estudios y de un texto clásico sobre el agua: cinco fuentes y una frase de UR en la sección de Jung».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S28 «Osiris es el Nilo».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple.
+

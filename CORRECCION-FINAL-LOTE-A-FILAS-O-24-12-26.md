@@ -118,3 +118,6 @@ Una hoja con lo que cada informe propone para las cuatro filas de análisis que 
 
 **Registros que se fijan (fila 4):** ETIM I–IV y POES I, «exposición razonada de investigación abierta» (con la especificación de cada informe); FILO IV, CIEN I–III, POES II y POL I–III, «lectura de fuentes … con una frase de UR» (con la especificación de cada informe).
 
+## Firmado (24/12/2026)
+
+**Luis:** «Firmar como propones.» La tabla anterior queda firmada tal cual en las 13 pestañas; las firmas están copiadas en la sección «Firmas de Luis · filas O» al final de cada informe.

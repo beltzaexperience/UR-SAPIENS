@@ -786,3 +786,13 @@ Aplicadas las **34 correcciones** (14 de TEXTO y 20 de GLOSA; C25 y C26, que cru
 - **V1–V13:** a la corrección final.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
 - **Marcador tras la hoja:** +17 palabras y +62 caracteres (URS 2.060.076 · 338.140; piezas reales 2.578.751 · 427.437; TOTAL 2.683.606 · 444.776 ≈1779 pág.; «444.676 palabras = el total»; TOTAL DEL LIBRO 425.662; espejo 137.523).
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de fuentes primarias y de testimonios (once fuentes) con una frase de UR en el cierre».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: «agua de todos, agua del príncipe».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple. S33: fricción leve, texto sin tocar.
+

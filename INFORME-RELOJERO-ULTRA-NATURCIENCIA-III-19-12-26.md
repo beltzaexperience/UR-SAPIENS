@@ -638,3 +638,13 @@ Aplicadas las **20 correcciones** (11 de TEXTO y 9 de GLOSA; las de glosa C12, C
 - **F4:** se aplican C1, C2 y C8 y se dejan las seis aperturas restantes (17,6 %). **F3, F5 y F7:** se dejan. **V1–V12:** a la corrección final.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
 - **Marcador tras la hoja:** −10 palabras y −63 caracteres (URS 2.039.351 · 334.734; piezas reales 2.558.026 · 424.031; TOTAL 2.662.881 · 441.370 ≈1765 pág.; «441.270 palabras = el total»; TOTAL DEL LIBRO 422.256; espejo 134.117).
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de dos fuentes primarias antiguas, Vitruvio (en la traducción inglesa de Morgan) y Frontino (en latín), con una frase de UR en el cierre».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S34 «poner lado a lado lo que el registro dice y lo que la medida encuentra».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple. S33: fricción leve, texto sin tocar.
+

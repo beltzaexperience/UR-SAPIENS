@@ -551,3 +551,13 @@ Aplicadas las **13 correcciones** del lote C (10 de TEXTO y 3 de GLOSA, sin fall
 - **F4:** *siler* sale de la lista de árboles (cierra M3).
 - **F5 y F7:** se dejan. **F2, F6 y V1–V10:** a la corrección final.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de textos primarios: tres poetas y una palabra, con una lectura de UR en la última frase».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S21 «la palabra naturaleza falta».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple. S16: fricción leve, texto sin tocar.
+

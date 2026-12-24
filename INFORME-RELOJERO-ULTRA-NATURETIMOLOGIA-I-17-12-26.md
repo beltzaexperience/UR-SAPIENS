@@ -1009,3 +1009,12 @@ No hay informe previo del Ultra para esta pieza; lo que sigue contrasta el texto
 - **Filas 6, 7, 10, 11 y 12 de los 18 análisis:** se firman con las propuestas del Ultra (6 fricción leve; 7 cumple; 10 fricción; 11 fricción; 12 cumple). Las fricciones anotadas, con las de las filas 6, 10 y 11, quedan **pendientes para la corrección final**, como en NATURPREHISTORIA.
 - **Siguen sin decidir (Luis):** F1 (el arranque de [P1], reparo vivo de los lectores), F13 (el rótulo «Clave del capítulo y pregunta del libro»), «ur = ciudad» en sumerio (verificar o retirar), y las filas 4, 53, 66 y 85.
 
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «exposición razonada de investigación abierta: auditoría filológica de una palabra con tesis declarada, UR lee el -ur- de natura».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S120 «el morfema de sustrato que el latín vació de agua y que el euskera conserva mojado».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple.
+

@@ -4920,3 +4920,7 @@ Al habilitar Luis `www.gutenberg.org` (tarjeta de aprobación), se abrió *De ar
 
 **Luis:** «Aplicar S118.» «Y *aquā nātus* es «nacido del agua» en latín» pasa a «Y el latín sabe decir «nacido del agua»: *natus ex aqua*.» (la forma *aquā nātus*, construida, sale; la Vulgata ya dio *renatus ex aqua* dos frases antes) y la pregunta siguiente dice «con *aqua*». **Marcador:** +2 palabras y +12 caracteres (URS 2.063.085 · 338.582; piezas reales 2.581.760 · 427.879; TOTAL 2.686.615 · 445.218 ≈1781 pág.; «445.118 palabras = el total»; TOTAL DEL LIBRO 426.104; espejo 137.965).
 
+### 373. Corrección final, filas O firmadas (24/12/2026)
+
+**Luis:** «Firmar como propones.» Las filas O 4 (registro), 53 (jeroglífico), 66 (desborde) y 85 (imágenes) quedan **cumple** en las 13 pestañas (ETIM I–IV, FILO IV, CIEN I–III, POES I–II, POL I–III), con el registro de cada informe y estos jeroglíficos: ETIM I S120; ETIM II S141; ETIM III S123; ETIM IV S18; FILO IV S28; CIEN I S94; CIEN II S99; CIEN III S34; POES I S36; POES II S21; POL I «dictar sobre el agua»; POL II *usurpar*; POL III «agua de todos, agua del príncipe». Fricciones leves anotadas en la fila 85, sin tocar el texto: CIEN I (S32, S94), CIEN III (S33), POES II (S16), POL I (S41, S56, S65, S69), POL II (S17), POL III (S33). Firmas copiadas al final de cada informe. **Quedan abiertas en la corrección final:** entradas del DLE (lista de lemas), Plutarco cap. 9, Plinio XXXIII, Festo, traducciones españolas de Vitruvio y Frontino, textos pegados por Luis y la autoría de `PA_5.pdf` y `cel_comustible.pdf`.
+

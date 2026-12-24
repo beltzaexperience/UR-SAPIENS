@@ -1136,3 +1136,13 @@ Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F20, la autoriz
 - **Se dejan:** F1, F2, F3, F4, F6, F7, F9 (el cierre S178 es el de Luis, §258,1), F10 (1897 y 1915 en calendario), F16 y F17.
 - **A la corrección final:** F11–F15, F18, F19 y V1–V16. M2 (*huaicos*, *argayos*), M3 (*delírium*) y M5 (letras citadas) pendientes de verificar en el DLE.
 - **Filas O:** 10 y 12 cumple; 6, 7 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de ETIM I, II y III.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «exposición razonada de investigación abierta: contraste de la entrada del diccionario con la hidrología, la química, la clínica y la historia, con la lectura de UR declarada».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: S18 «Exportar verdura es exportar agua».
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple.
+

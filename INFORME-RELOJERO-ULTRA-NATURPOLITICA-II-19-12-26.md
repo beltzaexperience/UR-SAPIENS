@@ -631,3 +631,13 @@ Aplicadas las **23 correcciones** (13 de TEXTO y 10 de GLOSA; las de glosa C16-C
 - **F4:** los 11 «(II, n)» salen del cuerpo; las entradas (2)–(9) los traen todos.
 - **F3 y F5:** se dejan para la corrección final. **V1–V13:** a la corrección final (se cierran con los textos cuando estén en el entorno).
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de una fuente primaria (Frontino, De aquaeductu I y II) con una frase de UR en el cierre».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: el verbo usurpar (título del apartado, S19 y S25).
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple. S17: fricción leve, texto sin tocar.
+

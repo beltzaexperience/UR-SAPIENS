@@ -965,3 +965,13 @@ Aplicadas las **51 correcciones** (18 de TEXTO y 33 de GLOSA, sin fallos) y las 
 - **Ajuste al aplicar:** «han llevado a plantear como teoría que» → «han llevado a teorizar que» (el párrafo de Oviedo pasaba de 150 palabras).
 - **F1, F5, F6, F7, F9 y F10:** se dejan (F5: definiciones cuando el DLE responda). **V1–V12:** a la corrección final.
 - **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
+
+## Firmas de Luis · filas O 4, 53, 66 y 85 (24/12/2026)
+
+**Luis:** «Firmar como propones.» (Corrección final, lote A; hoja `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md`.)
+
+- **Fila 4 · registro:** cumple. Registro fijado: «lectura de fuentes primarias y secundarias sobre el poder del agua, con una frase de UR en el cierre de la primera sección».
+- **Fila 53 · jeroglífico:** cumple. Jeroglífico: «dictar sobre el agua» (título y S4).
+- **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
+- **Fila 85 · imágenes:** cumple. S41, S56, S65 y S69: fricción leve, texto sin tocar.
+
