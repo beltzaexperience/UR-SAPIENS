@@ -246,3 +246,8 @@ Agrupados por pestaña. Las que ya constan en `FUENTES.md` van sin marcar.
 - **Filas O 4, 53, 66 y 85:** reunidas en `CORRECCION-FINAL-LOTE-A-FILAS-O-24-12-26.md` para que firmes.
 - **Fricciones leves «para la corrección final»:** siguen en cada informe con su propuesta; no se tocan sin tu firma.
 
+---
+
+## Lote C · hecho (24/12/2026)
+
+Ver `CORRECCION-FINAL-LOTE-C-FUENTES-PRIMARIAS-24-12-26.md`: aplicados Isidoro (ETIM I V3), Cavendish (CIENCIA II V1) y Lost City (CIENCIA I V8); cerrados sin cambio Homero, Éxodo, Nerva III, Celio Rufo, Plioceno y Madoz (1845-1850); V11 de ETIM I a tu decisión; Plutarco, Plinio XXXIII, Festo y las traducciones españolas siguen abiertos.
