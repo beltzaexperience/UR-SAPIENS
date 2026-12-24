@@ -913,7 +913,10 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra/pieza_CIENCIA_I_v21.txt
 
 Aplicadas las **42 correcciones** (19 de TEXTO y 23 de GLOSA, sin fallos) y las cursivas **M1-M4** (*Reference Module in Earth Systems and Environmental Sciences*; las dos citas inglesas de la entrada (10); *et al.* ×4; *island hopping*). **Ajuste al aplicar:** con C2 y C3 el cuarto párrafo quedaba en 151 palabras con el recuento de la casa (el informe contaba 149); «el hidrógeno del viento solar» pasa a «el hidrógeno solar». **No aplicado:** nada. **Pendiente de verificar contra fuente:** V1-V9 (el DLE, la errata «cuento» de García Mora, el 40 % frente al 45,8 %, la detección de 2018 en Marte, las referencias del capítulo, Auñamendi, la fecha de Lost City, la paginación del libro). Comprobado: 27 llamadas y 27 entradas, ningún párrafo de más de 150 palabras ni frase de más de 58, estructura de cada `<li>` intacta, 25 `<em>` abiertos y 25 cerrados, `errores JS: 3` (los de siempre, Flickr). **Marcador:** +242 palabras y +1.675 caracteres (URS 2.061.751 · 338.382; piezas reales 2.580.426 · 427.679 ≈1711 pág.; TOTAL 2.685.281 · 445.018 ≈1780; «444.918 palabras = el total»; TOTAL DEL LIBRO 425.904 ≈1704; espejo 137.765).
 
-## Firmas de Luis
+## Firmas de Luis (24/12/2026)
 
-Pendiente: las cinco filas (6, 7, 10, 11, 12), las fricciones F1-F12, y las filas 4, 53, 66 y 85, a la espera de la hoja.
+**Luis:** «Aplicar propuestas.» Se aplican las propuestas de la hoja y se firman las filas de lectura según la propuesta de cada una.
 
+- **F1:** «La química nombró al elemento por lo que hace, hidro-geno…, y la fórmula que sustituyó el nombre del agua, H2O…». **F2:** «UR lee lo que la ciencia cuenta del agua…» (sin «aquí»). **F3:** «La hipótesis más estudiada hace empezar la vida donde el agua libera hidrógeno.» **F4:** fuera «Lo que dice la fuente es que…». **F5:** «abre su introducción con el agua». **F6:** S56 y S74 abren por el sujeto. **F8:** se separan los dos tiempos de la oxigenación. **F9:** fuera el apellido Llamas Madurga y el DLE de *madrugar* de la entrada (15).
+- **F7, F10, F11 y F12:** se dejan. **V1–V9:** a la corrección final.
+- **Filas O:** 7, 10 y 12 cumple; 6 y 11 fricción pendiente para la corrección final; 4, 53, 66 y 85 abiertas con las de las otras pestañas.
