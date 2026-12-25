@@ -35,3 +35,28 @@
 | «Las maravillas de Roma» (cloacas) | Las cloacas y los torrentes de la ciudad. | POLÍTICA IV, la ciudad |
 | «Las maravillas de Egipto» (p. 147 ss.) | La gran pirámide, con «un pozo de 86 codos»; la crecida del Nilo que habría disuelto los montones de tierra de la obra; el lago Meris y el laberinto; el Tíber, que «no llevaba menos agua que el Nilo» (obelisco de Calígula). | FILOSOFÍA IV (Egipto y el Nilo), PREHISTORIA VII |
 | Libro 35, «Los colores» | El albayalde (*cerussa*) como carbonato básico de plomo (nota de la editora); el agua en el pintor del combate naval en el Nilo («cuya agua es como la del mar»: un asno que bebe y un cocodrilo al acecho). | ETIMOLOGÍA III (pintura), CIENCIA III (entrada del albayalde: ya cubierta con el DLE) |
+
+---
+
+## Pliny XXXIII, 66-78: la minería del oro con agua (Bostock y Riley, Project Gutenberg, ebook 62704)
+
+**Fuente.** Hallada con la búsqueda web del 25/12/2026. *The Natural History of Pliny*, trad. John Bostock y H. T. Riley (Londres, Bohn, 1855-1857), vol. 6, libro XXXIII, cap. 21 («How gold is found»). Inglés, sin castellano; la traducción castellana del pasaje existe en el estudio de Pérez González y Matías Rodríguez (2008) sobre PLIN. *Nat.* 33.66-78 y en Lewis y Jones (traducción inglesa moderna): ninguno abierto aquí.
+
+**Qué da.** (1) **Cierra el punto de NATURETIMOLOGÍA I (V9, *urium*)**: «The kind of earth that yields this mud is known as “urium”»; (2) la minería hidráulica a gran escala: los mineros traen ríos «desde las alturas de los montes, a veces desde cien millas» por canales (*corrugi*), sostenidos sobre acueductos y troncos de madera por obreros colgados de cuerdas; depósitos de 200 pies de lado y 10 de hondo con cinco compuertas, y el torrente suelta de golpe y arrastra la roca; el *arrugia*, el derrumbe del monte («ruina montium») y la figura del centinela que avisa. Material para **NATURPOLÍTICA IV** (agua y poder en la minería romana de la península) o para **NATURCIENCIA** (hidráulica y energía del agua).
+
+**Pendientes.** Latin (The Latin Library no tiene el libro XXXIII), el castellano de Torrego no cubre el libro 33; los dos estudios citados arriba darían castellano con aparato.
+
+## Resultados web del 25/12/2026: qué sirve y qué no
+
+| Resultado | Sirve |
+|---|---|
+| UPM, tesis de Arroyo | Ya está (nota §380) |
+| Archive.org, Plinio de Torrego | Ya está (nota §381-§382) |
+| Archive.org / Gutenberg, Bostock y Riley | Sí: cierra *urium* (arriba) |
+| UCM, historia de la literatura romana de Wolf (1787) | No |
+| PHTE, Arcaz (traducción de las letras latinas en el XVIII) | No (traducciones de obras militares de Frontino, las *Estratagemas*) |
+| *Fortunatae* 25 (2014) | Sin contenido visible; no se ha comprobado |
+| Academia.edu, «Vitruvio y utilidad pública» | Menor: remite al libro 33 de Plinio para los colores de Vitruvio |
+| Biblioteca Cervantes, bibliografía hispano-latina | Contexto de traductores; sin uso |
+| Estudios Clásicos 80 (1974) | No (Plutarco, Rivaud y Cornford sobre Platón) |
+| Fundación Séneca (Murcia), tesis de 626 págs. | Por abrir: ingeniería romana y vías (Plinio 34, 20, 2); posible material de POLÍTICA IV |
