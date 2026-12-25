@@ -796,3 +796,9 @@ Aplicadas las **34 correcciones** (14 de TEXTO y 20 de GLOSA; C25 y C26, que cru
 - **Fila 66 · desborde:** cumple (el único tramo que sube de registro es la frase de UR, ganada por los datos que la preceden).
 - **Fila 85 · imágenes:** cumple. S33: fricción leve, texto sin tocar.
 
+## Firmas de Luis · filas O (25/12/2026)
+
+**Luis:** «Firmar como propones.» (Hoja `FIRMAS-FILAS-O-25-12-26.md`, sobre el texto con las correcciones, las fricciones y el cierre B aplicados.)
+
+- **6:** cumple (definición de «gobierno o Estado hidráulico» aplicada el 20/12). **11:** **fricción** (se mantiene: las tres voces de Cochabamba son de un solo lado). **12:** cumple.
+- **53, 66 y 85:** cumple, firmadas de nuevo sobre el cierre B («UR compara el dique de Hammurabi y la ley de Cochabamba…»). Jeroglífico: «agua de todos, agua del príncipe». Registro de la fila 4 sin cambio.

@@ -654,3 +654,10 @@ UR concepto nunca va en cursiva: S29 va en redonda con el rojo (cumple). Los tí
 ## Aplicado (25/12/2026)
 
 Autorizado por Luis («OK a todo»). **Aplicado en `urtz.html`:** C1-C14 (C9 y C14 en HTML: la definición de *piscina* y el índice de NAT: «depósito a tierra», «título de concesión imperial», «impuesto»); F1 (b): a las entradas (7) y (8) se añade lo que dice Frontino (I, 7, p. 9; I, 10, p. 14; I, 14-15, pp. 17-18, versión de González Rolán); F3 (a), solo los ocho nombres nuevos (Marcio Rex, pretura y edilidad, Aqua Virgo, Curcia y Cerúlea, Anio Novus, lago Fucino) más Agripa y Celio Rufo; F5 (b) («con su sentido de la honestidad»); F6 (b) (S2: «y Plinio da lo que costó traerla»); F8 (b) (S23 y S28 abren por «Frontino»); M1 (*publicabantur*) y M2 (cursivas de las entradas (3), (8) y (11)). **Dejado como estaba:** F2 (lo resuelve C13), F4, F7, F9; los seis nombres del 19/12 de F3 que no están arriba. **Pendiente de Luis:** las filas O 4, 66 y 85 (la 53 sigue firmada) y la fricción de las filas 7 y 11.
+
+## Firmas de Luis · filas O (25/12/2026)
+
+**Luis:** «Firmar como propones.» (Hoja `FIRMAS-FILAS-O-25-12-26.md`, sobre el texto con las correcciones, las fricciones y el cierre B aplicados.)
+
+- **6, 7, 10, 11 y 12:** cumple. **53:** cumple (jeroglífico: *usurpar*). **66:** cumple. **85:** cumple.
+- **Fila 4 · registro fijado:** «lectura de dos fuentes primarias (Frontino, *De aquaeductu* I y II; Plinio, *Historia natural* XXXVI, 121-124) con una frase de UR en el cierre».

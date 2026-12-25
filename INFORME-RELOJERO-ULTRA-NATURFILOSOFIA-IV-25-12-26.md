@@ -583,3 +583,10 @@ UR concepto nunca va en cursiva: S26 va en redonda con el rojo (cumple). *Libro 
 ## Aplicado (25/12/2026)
 
 Autorizado por Luis («OK a todo»). **Aplicado en `urtz.html`:** C1-C11; F1 (b) (S26: «queda fuera de su lectura del agua»); F2 (C1 baja las aperturas por preposición a 7 de 37); F3 (a), solo lo que dicen las notas de Gredos (Tifón, Tetis, Horus, Eudoxo de Cnido, Sais, en la entrada (7)); F4 (b) (el castellano de Ortiz y Sanz, 1787, tras cada cita inglesa de la entrada (8)); M1-M3 (cursivas). **Dejado sin aplicar por falta de fuente a mano:** identificación de Solón, Salus, Mercurio Aguaeco, Plutarco y Vitruvio (sin época) y Sancho. **Para Luis:** las filas O 6 y 11 en fricción; 53, 66 y 85 (propuesta: mantener «cumple»); los V.
+
+## Firmas de Luis · filas O (25/12/2026)
+
+**Luis:** «Firmar como propones.» (Hoja `FIRMAS-FILAS-O-25-12-26.md`, sobre el texto con las correcciones, las fricciones y el cierre B aplicados.)
+
+- **6, 7, 10, 11 y 12:** cumple. **Fila 6:** «naturaleza» (cinco sentidos, cada uno atribuido a su fuente en su frase) se deja sin declarar.
+- **53, 66 y 85:** cumple, firmadas de nuevo sobre el texto de Gredos. **Fila 4:** sin cambio («lectura de estudios y de un texto clásico sobre el agua: cinco fuentes y una frase de UR en la sección de Jung»).

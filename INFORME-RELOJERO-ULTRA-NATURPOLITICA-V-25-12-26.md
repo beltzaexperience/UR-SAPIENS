@@ -590,3 +590,10 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/PL5/pieza_PL5_v25.txt
 ## Aplicado (25/12/2026)
 
 Autorizado por Luis («OK a todo»). **Aplicado en `urtz.html`:** C1-C11; F5 (se quitan «30 de anchura máxima y 10 de media»); F7 (se poda de la entrada (2) el cierre de Filé en 531; el texto podado, para GLOSAS EXTENDIDAS si Luis lo pide: «Filé, «último santuario egipcio», lo cerraron en el 531 d. C. las tropas de Narsés (p. 61).»); F9 (se cierra Meroe en C5; «faraón de Biga» sigue en V2); M1-M3 (cursivas); y el crédito de la traducción de Gredos en la entrada (3) («Francisca Pordomingo Pardo»). **Dejado como estaba:** F2, F3, F4, F6, F8. **Pendiente de Luis:** F1 (la forma nueva del cierre de UR, que se repite en II, III, IV y V) y las filas O 6, 7, 10, 11, 12 y 4, 53, 66, 85; los V.
+
+## Firmas de Luis · filas O (25/12/2026)
+
+**Luis:** «Firmar como propones.» (Hoja `FIRMAS-FILAS-O-25-12-26.md`, sobre el texto con las correcciones, las fricciones y el cierre B aplicados.)
+
+- **6, 7, 10 y 12:** cumple. **11:** **fricción** (la voz institucional del folleto sin atribución y la población nubia ausente de las fuentes abiertas). **53:** cumple (jeroglífico: «lo que se salva se regala»). **66:** cumple. **85:** cumple.
+- **Fila 4 · registro fijado:** «crónica de patrimonio sobre dos fuentes divulgativas y Plutarco, con una frase de UR en el cierre».

@@ -582,3 +582,10 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/CC3/pieza_CC3_v25.txt
 ## Aplicado (25/12/2026)
 
 Autorizado por Luis («OK a todo»). **Aplicado en `urtz.html`:** C1-C10 (12 sustituciones: C6 y C7 en dos partes); F1 (b) (la entrada (3) declara que las comillas de Ortiz en el texto llevan la ortografía actualizada); F2 (b) (la entrada (12): *ad capita* = «junto al depósito de toma», *in piscinis* = «en las arquillas»); M1-M3 (cursivas del latín y del título de la edición de González Rolán). **Dejado como estaba:** F3. **Para Luis:** la fila 4 (registro propuesto en la hoja), la 85, y las filas O 6, 7, 10, 11, 12; los V; la «vasija» de Morgan queda sostenida por el latín de la Latin Library (la decisión de §381 puede cerrarse sin tocar el cuerpo).
+
+## Firmas de Luis · filas O (25/12/2026)
+
+**Luis:** «Firmar como propones.» (Hoja `FIRMAS-FILAS-O-25-12-26.md`, sobre el texto con las correcciones, las fricciones y el cierre B aplicados.)
+
+- **6, 7, 10, 11 y 12:** cumple. **53 y 66:** cumple (se mantienen). **85:** cumple (lista nueva).
+- **Fila 4 · registro fijado:** «lectura de dos fuentes primarias antiguas, Vitruvio (en la traducción castellana de Ortiz y Sanz y la inglesa de Morgan) y Frontino (en latín y en la traducción castellana de González Rolán), con una frase de UR en el cierre».
