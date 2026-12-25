@@ -60,3 +60,12 @@ Plinio cierra con la cuenta: algunos han referido que Asturia, Gallaecia y Lusit
 - **V4.** Fecha de la muerte de Plinio y AP: 79 d. C. = 1.871 AP (Torrego, introducción).
 - **V5.** Los vestigios de Las Médulas y la fecha de la explotación no se tratan: la revista no los fecha y la pieza no los menciona.
 - **V6.** Si la pieza va a una pestaña nueva, hace falta una fila en el organigrama, la fila de «letra por letra» y el recuento de piezas del Marcador.
+
+---
+
+## Ampliación (25/12/2026): Sastre y Sánchez-Palencia
+
+Luis sube Inés Sastre y F. Javier Sánchez-Palencia, «La red hidráulica de las minas de oro hispanas: aspectos jurídicos, administrativos y políticos», *Archivo Español de Arqueología* 75 (2002), pp. 215-233 (CSIC, licencia CC BY-NC; PDF escaneado, leído página a página). La pieza ya insertada en `urtz.html` añade la sección **«Quién manda sobre el canal»** (2 párrafos de 137 y 112 palabras, llamadas {6}-{8}, entradas (6)-(8)): minas y canales como *res fiscales*, franjas de *ager publicus* sobre el territorio de las *civitates*, los salasos y el río Durias (Estrabón IV, 6, 7), las *operae* de las comunidades, el Edicto del Bierzo (15 a. C.) y los castros «canaleros» de la Cabrera. La frase de UR del cierre incorpora «declarada bien del fisco» y «con el trabajo de las comunidades». La entrada (3) añade su lectura del *urium* (limo, *vitium lavandi*, «piscinas limarias», Frontino CXXII). Las entradas antiguas (6) y (7) pasan a (9) y (10).
+
+**Por comprobar:** las citas salen de un PDF escaneado leído a mano; confirmar las comillas literales (sobre todo las de las pp. 219-221 y 226-227). El Edicto del Bierzo lo fechan los autores «ya en el año 15 a. C.».
+

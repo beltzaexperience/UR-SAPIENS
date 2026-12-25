@@ -60,3 +60,10 @@
 | Biblioteca Cervantes, bibliografía hispano-latina | Contexto de traductores; sin uso |
 | Estudios Clásicos 80 (1974) | No (Plutarco, Rivaud y Cornford sobre Platón) |
 | Fundación Séneca (Murcia), tesis de 626 págs. | Por abrir: ingeniería romana y vías (Plinio 34, 20, 2); posible material de POLÍTICA IV |
+
+---
+
+## Sastre y Sánchez-Palencia (2002): ya aplicado y vetas que quedan
+
+**Aplicado** en NATURPOLÍTICA IV (nota §386). **Quedan sin usar:** las inscripciones de los canales de Las Médulas (IRPL 314-317; la de Castrillo de la Cabrera con la cifra XXXV, a unas 35 millas romanas de la mina, leída como marca de tramo de cada *civitas*); el caso de Nonius Datus, el veterano de la *legio III Augusta* que dirigió el acueducto de Saldae (CIL VIII 2728, 151-152 d. C.) y su relación con el ejército; las *familiae aquarum* (la *publica* y la *Caesaris*) de Frontino y la tensión entre senado y emperador; las terrazas de cultivo de Las Cavenes (El Cabaco, Salamanca), regadas con la red de la mina; la Bessa (Piamonte) y los *Victumulae*, con la *lex censoria* de los 5.000 obreros (Plinio, XXXIII, 78); y la bibliografía de Domergue (1990, 1998), Sánchez-Palencia (2000) y Matías (2006).
+
