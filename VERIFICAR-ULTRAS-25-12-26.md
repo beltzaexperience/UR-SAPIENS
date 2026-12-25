@@ -45,3 +45,10 @@ Fuentes abiertas hoy para esto: Estrabón (*Geografía*, trad. Hamilton y Falcon
 
 1. **Pegar el DLE de «peplo»** (y, si quieres cerrar V3 de NATURPOLÍTICA V y V4 de IV: *speos*, *pilono*, *naos*, *meroita*, *derrubio*, *urce*, *múrice*, *fisco*).
 2. **Autorizar cuatro cambios de una palabra o de unas comillas:** «Thot» en NATURPOLÍTICA V; sin comillas la cita de Henderson y «expuso» en lugar de «acuñó» en NATURFILOSOFÍA IV; «halla» en lugar de «cuenta» en NATURCIENCIA III S27.
+
+## Actualización posterior (25/12/2026)
+
+- **NATURFILOSOFÍA IV:** aplicados los cambios V1 (Henderson sin comillas), V3 (Bernard «expuso») y el DLE de *peplo*; **NATURPOLÍTICA V:** «Thot»; **NATURCIENCIA III:** «halla» (nota §401).
+- **DLE pegados por Luis:** *pilono*, *naos* (NATURPOLÍTICA V) y *derrubio*, *urce*, *múrice*, *fisco* (NATURPOLÍTICA IV), ya en las glosas (nota §402). *Speos* y *meroita* no están en el DLE: *speos* conserva la definición de la pieza y *meroita* se define junto a Meroe (nota §403).
+- **Siguen abiertos, sin fuente a mano:** el latín de Plinio XXXIII y XXXVI, Sancho, Paracelso, el griego de Plutarco, el libro impreso de Torrego, los acentos del OCR de Ortiz y González Rolán, las fichas oficiales de Debod (solo el resumen del buscador) y la identificación de Solón, Salus, Mercurio Aguaeco, Plutarco, Vitruvio y Sancho en NATURFILOSOFÍA IV.
+
