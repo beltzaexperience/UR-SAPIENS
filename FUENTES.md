@@ -639,3 +639,13 @@ Todas las descargas se hicieron en la sesión y **no se guardan en el repositori
 
 Isidoro, *Etimologías* XI, 1, 2 (*genus* de *gignere*, «linaje»); Cavendish, *Phil. Trans.* 56 (1766), con la nota de Moratal (1776); Lost City (4/12/2000); *Ilíada* 8, 13-16 y 18, 607-608; Éxodo 15, 22-25; Frontino II, 76 y 102 (Nerva III y Verginio Rufo III, 97 d. C.); Plioceno (5,333-2,58 Ma): contrastados con búsqueda o texto abierto, sin cambio de texto salvo los tres casos de las notas §371-372. El detalle está en `CORRECCION-FINAL-LOTE-C-FUENTES-PRIMARIAS-24-12-26.md`.
 
+### Fuentes abiertas el 25/12/26 para cerrar los puntos «verificar» de los Ultras
+
+| Fuente | Estado | Páginas o pasajes | Para qué se usa |
+|---|---|---|---|
+| Estrabón, *The Geography of Strabo*, vol. 1, trad. H. C. Hamilton y W. Falconer (Londres, 1854; Project Gutenberg 44884) | ABIERTA (libros I-VI) | III, 2, 10 (minas de oro y plata); IV, 6, 7 (los salasos, el Doria Baltea, el agua vendida a los publicanos); notas 1521 y 1534 | NATURPOLÍTICA IV: cierra V1 y V10 |
+| Floro, *Epitome* II, 33 (The Latin Library, `florus2.html`) | ABIERTA | II, 33, 60: «circa enim omnis aurifera… Itaque exerceri solum iussit» | NATURPOLÍTICA IV, V1: Floro dice que Augusto ordenó explotar el suelo; la propiedad estatal es inferencia de Sastre y Sánchez-Palencia |
+| Lawrence J. Henderson, *The Fitness of the Environment* (1913; archive.org `fitnessofenviron01hend`) | ABIERTA (texto completo) | «maximal fitness»; **no** trae «render it in certain respects maximally fit» (es de Cannon, 1943) | NATURFILOSOFÍA IV, V1 |
+| Claude Bernard, *Introduction à l'étude de la médecine expérimentale* (1865; Project Gutenberg 16234) | ABIERTA (texto completo) | «milieu intérieur» ×44; «Chaque année, je développe dans mon cours… ces idées nouvelles sur les milieux organiques» | NATURFILOSOFÍA IV, V3 |
+| Ayuntamiento de Madrid, fichas del Museo Templo de Debod (`madrid.es`) | **RESUMEN** (extracto del buscador; la página responde «Access Denied») | 1968: entrega por el gobierno egipcio; Elefantina, Alejandría; reconstrucción desde 1970; apertura el 20/07/1972 | NATURPOLÍTICA V, V6-V8 |
+
