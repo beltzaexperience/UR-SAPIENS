@@ -34,7 +34,7 @@ Al llegar al llano se cavan fosas por las que corre el agua, las agogas, cubiert
 
 Plinio cierra con la cuenta: algunos han referido que Asturia, Gallaecia y Lusitania superan cada año las veinte mil libras de oro, unos 6.549 kilos, y que Asturia produce la mayor cantidad, con una abundancia que dura más que en cualquier otra parte del mundo{7}. UR lee en esas cien millas de canal una usurpación sistémica: el agua de las cumbres, llevada a donde el oro la necesita, y el barro que sobra, devuelto al río y al mar.
 
-*Medidas:* cuerpo 678 palabras y entradilla 34; párrafos de 79 a 131 palabras; frase más larga, 51; todo en afirmativo (sin «no», «ni» ni «ninguno»); fechas en AP (muerte de Plinio, 1.871 AP); **una sola frase de UR** (la última); sin recorrido ni pestañas; nombres presentados en el texto (Pérez González, Matías Rodríguez).
+*Medidas:* cuerpo 666 palabras y entradilla 34 (700 en total); párrafos de 79 a 131 palabras; frase más larga, 51; todo en afirmativo (sin «no», «ni» ni «ninguno»); fechas en AP (muerte de Plinio, 1.871 AP); **una sola frase de UR** (la última); sin recorrido ni pestañas; nombres presentados en el texto (Pérez González, Matías Rodríguez).
 
 ## Entradas de glosa propuestas
 
