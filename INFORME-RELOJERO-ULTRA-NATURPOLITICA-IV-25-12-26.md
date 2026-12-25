@@ -698,3 +698,7 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/PL4/pieza_PL4_v25.txt
 | Plinio, XXXIII, 66-78, en latín | SIN ABRIR (la Latin Library da 404) | solo la traducción de Pérez González y Matías (texto de Mayhoff, Teubner) y la inglesa |
 | Frontino, *Los acueductos de Roma*, trad. González Rolán (CSIC, 1985), II, 122, p. 85 | ABIERTA (OCR de archive.org) | versión castellana literal; el latín de la Latin Library trae «qui» |
 | Torrego, Plinio, *Textos de historia del arte* (Visor, 2001), introducción, p. 11 | ABIERTA el 25/12 según `FUENTES.md`; no reabierta aquí | muerte de Plinio en 79 d. C. (1.871 AP): falta en la glosa de la IV (C14) |
+
+## Aplicado (25/12/2026)
+
+Autorizado por Luis («OK a todo»). **Aplicado en `urtz.html`:** C1-C26; F1 (se corta S24: «El mantenimiento recaía en las comunidades»), F2 (S4 abre por «En Dalmacia, durante el principado de Nerón»), F4 (S16 con «en León, donde un canal…»), F6 («más de seis toneladas»), F8 (los autores se identifican en la entrada (3): Sastre, de la Universidad de Perugia; Sánchez-Palencia, del Instituto de Historia del CSIC, p. 215); M1 (`múrices` con la `úr` en rojo, cuerpo y entrada (2)), M2, M3 y M4 (cursivas); y el índice de NAT, que ya no atribuye a Plinio el fisco ni el *ager publicus* (son de Sastre y Sánchez-Palencia). **Dejado como estaba:** F3, F5, F7. **Pendiente de Luis:** las filas O 6, 7, 10, 11, 12 y 4, 53, 66, 85; los V (Estrabón y Floro, Torrego p. 11, el Durias = Dora Baltea).

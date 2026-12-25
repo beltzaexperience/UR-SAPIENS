@@ -579,3 +579,7 @@ UR concepto nunca va en cursiva: S26 va en redonda con el rojo (cumple). *Libro 
 | Díez de Velasco (2010), Fuentes y Amábile-Cuevas (2013), Carbajal y González (2012) | ABIERTAS (los tres textos completos, recuperados del historial de git y cotejados otra vez el 25/12/26: páginas 152-154, 158, 162-164; 86-88; cap. 3) | las de las entradas (1)-(4) | NATURFILOSOFÍA IV. Los PDF siguen borrados de la línea de trabajo; se recuperan con `git show <commit>^:<archivo>` (los cuatro del informe del 19/12) |
 | Vitruvio, trad. Ortiz y Sanz (1787) | ya consta en `FUENTES.md` | proemio del libro VIII, pp. 188-189 | además, comparación con la entrada (8) de NATURFILOSOFÍA IV (F4) |
 | DLE (RAE) | las entradas pegadas el 24/12 constan; **falta «peplo»**; el texto de «epígrafe», «votivo» y «medicalización» no está en el repositorio | — | NATURFILOSOFÍA IV, entrada (4) (V2) y C11 |
+
+## Aplicado (25/12/2026)
+
+Autorizado por Luis («OK a todo»). **Aplicado en `urtz.html`:** C1-C11; F1 (b) (S26: «queda fuera de su lectura del agua»); F2 (C1 baja las aperturas por preposición a 7 de 37); F3 (a), solo lo que dicen las notas de Gredos (Tifón, Tetis, Horus, Eudoxo de Cnido, Sais, en la entrada (7)); F4 (b) (el castellano de Ortiz y Sanz, 1787, tras cada cita inglesa de la entrada (8)); M1-M3 (cursivas). **Dejado sin aplicar por falta de fuente a mano:** identificación de Solón, Salus, Mercurio Aguaeco, Plutarco y Vitruvio (sin época) y Sancho. **Para Luis:** las filas O 6 y 11 en fricción; 53, 66 y 85 (propuesta: mantener «cumple»); los V.
