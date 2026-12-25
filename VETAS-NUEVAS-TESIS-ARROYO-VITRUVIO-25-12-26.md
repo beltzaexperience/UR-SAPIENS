@@ -22,3 +22,16 @@
 | pp. 33, 48, 65-67, 121-122, 160, 185, 196, 318 | Lázaro de Velasco (1564), primer traductor al español (con Urrea, 1582, y Ortiz y Sanz, 1787); anota en el cuento de Mileto «Si los cuerpos no tienen bastante respiración no pueden vivir». | Cotejo de traducciones (CIENCIA III V1, V12) |
 
 **Para cotejar más traducciones de CIENCIA III (V1, V12):** la tesis solo cubre los prólogos; los pasajes del libro VIII (5, 6) y del VII, 12, 1 siguen pidiendo Ortiz y Sanz, Blánquez o Callebat completos.
+
+---
+
+## Plinio el Viejo, *Textos de historia del arte* (M.ª Esperanza Torrego, Visor, La balsa de la Medusa 13, 1987; 2.ª ed. 2001)
+
+**Fuente.** Subida como enlace por Luis (archive.org, `2.textosdehistoriadelarte.plinioelviejo`; texto con OCR, 457.000 caracteres). Contiene en castellano, con notas críticas, el **libro 34** (bronce y estatuaria), el **libro 35** (pintura: colores, pintores, encáustica, teñido y arcilla) y el **libro 36** (mármol y escultores; maravillas de Egipto, de Grecia y de Roma; los acueductos; modos de construcción; columnas; pavimentos). **No contiene el libro 33**, así que el punto de NATURETIMOLOGÍA I (V9, *urium*, Plinio XXXIII, 75) sigue abierto. Del libro 34 solo trae el bronce, no el plomo ni la cerusa.
+
+| Dónde (libro 36, índice del volumen) | Qué hay | Adónde puede ir |
+|---|---|---|
+| «Los acueductos» (§§ 121-125; p. 167 del volumen) | Q. Marcio Rex hace en su pretura un acueducto nuevo, por galerías excavadas en los montes; Agripa, en su edilidad, añade el Aqua Virgo, construye 700 depósitos, 500 fuentes y 130 torres de distribución, con 300 estatuas y 400 columnas, en un año y con 160 baños gratuitos; el último acueducto, comenzado por Calígula y terminado por Claudio, lleva desde la milla 40 las fuentes Curcia y Cerúlea y el Anio Novus «a una altura suficiente para suministrar el agua a las siete colinas»; costó 350.000.000 de sestercios; «no ha habido nada más admirable en todo el orbe de las tierras». Sigue la excavación del monte para dar salida al agua del lago Fucino (Claudio). | NATURPOLÍTICA II (el agua que da el príncipe; Frontino tiene el Anio Novus y la Claudia); NATURCIENCIA III (acueductos y unidad) |
+| «Las maravillas de Roma» (cloacas) | Las cloacas y los torrentes de la ciudad. | POLÍTICA IV, la ciudad |
+| «Las maravillas de Egipto» (p. 147 ss.) | La gran pirámide, con «un pozo de 86 codos»; la crecida del Nilo que habría disuelto los montones de tierra de la obra; el lago Meris y el laberinto; el Tíber, que «no llevaba menos agua que el Nilo» (obelisco de Calígula). | FILOSOFÍA IV (Egipto y el Nilo), PREHISTORIA VII |
+| Libro 35, «Los colores» | El albayalde (*cerussa*) como carbonato básico de plomo (nota de la editora); el agua en el pintor del combate naval en el Nilo («cuya agua es como la del mar»: un asno que bebe y un cocodrilo al acecho). | ETIMOLOGÍA III (pintura), CIENCIA III (entrada del albayalde: ya cubierta con el DLE) |
