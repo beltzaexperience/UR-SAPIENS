@@ -58,4 +58,5 @@ Fuentes abiertas hoy para esto: Estrabón (*Geografía*, trad. Hamilton y Falcon
 - **Capilla de Debod (200-185 / 180 / poco antes del 175 a. C.):** resuelta con el PDF del IEAE; sin cambio de texto.
 - **Siguen abiertos:** Sancho, Paracelso y el griego de Plutarco; el libro impreso de Torrego; los acentos del OCR de Ortiz y González Rolán; las fichas oficiales de Debod (Madrid responde «Access Denied»); la identificación de Solón, Salus, Mercurio Aguaeco, Plutarco, Vitruvio y Sancho en NATURFILOSOFÍA IV.
 - **Sancho** (Javier Sancho Sanz, Zaragoza, 2007) y **Paracelso** (de segunda mano): aplicado en NATURFILOSOFÍA IV (notas §405-406). **El griego de Plutarco** cotejado sin cambios (nota §407).
+- **NATURPOLÍTICA II, V1** («diccionario latino»): resuelto con Lewis y Short; **NATURPOLÍTICA V, V6-V8** (traslado) confirmado con el IEAE; **NATURPOLÍTICA V, V2** («faraón de Biga» = Petensenis). Tres propuestas de texto pendientes de autorización (nota §408).
 
