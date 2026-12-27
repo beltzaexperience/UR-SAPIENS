@@ -52,3 +52,9 @@ Fuentes abiertas hoy para esto: Estrabón (*Geografía*, trad. Hamilton y Falcon
 - **DLE pegados por Luis:** *pilono*, *naos* (NATURPOLÍTICA V) y *derrubio*, *urce*, *múrice*, *fisco* (NATURPOLÍTICA IV), ya en las glosas (nota §402). *Speos* y *meroita* no están en el DLE: *speos* conserva la definición de la pieza y *meroita* se define junto a Meroe (nota §403).
 - **Siguen abiertos, sin fuente a mano:** el latín de Plinio XXXIII y XXXVI, Sancho, Paracelso, el griego de Plutarco, el libro impreso de Torrego, los acentos del OCR de Ortiz y González Rolán, las fichas oficiales de Debod (solo el resumen del buscador) y la identificación de Solón, Salus, Mercurio Aguaeco, Plutarco, Vitruvio y Sancho en NATURFILOSOFÍA IV.
 
+## Actualización del 27/12/2026
+
+- **Latín de Plinio XXXIII y XXXVI:** abierto (Mayhoff, 1897, Wikisource latín) y cotejado; dos correcciones aplicadas (luz del día; 170 baños en el latín, nota §404).
+- **Capilla de Debod (200-185 / 180 / poco antes del 175 a. C.):** resuelta con el PDF del IEAE; sin cambio de texto.
+- **Siguen abiertos:** Sancho, Paracelso y el griego de Plutarco; el libro impreso de Torrego; los acentos del OCR de Ortiz y González Rolán; las fichas oficiales de Debod (Madrid responde «Access Denied»); la identificación de Solón, Salus, Mercurio Aguaeco, Plutarco, Vitruvio y Sancho en NATURFILOSOFÍA IV.
+
