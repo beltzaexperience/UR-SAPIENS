@@ -1,6 +1,6 @@
 # Borrador · NATURPOLÍTICA VI: el latín escrito y la pobreza de la lengua (27/12/2026)
 
-**Estado:** borrador, no está en `urtz.html`. Nace de la decisión de Luis sobre NATURPOESÍA III («Tu propuesta»): C.5 (escritura y literatura romanas) pasa a NATURPOLÍTICA VI junto a H.2 («¿Motivos filológicos o políticos?»); J.5 ya está dicho en NATURPOESÍA I y en NATURFILOSOFÍA II-III; J.6 queda aparcado en `BORRADOR-NATURPOESIA-III-MATERIAL-RETIRADO-18-12-26.md`; E.7 (política de la prehistoria) sigue sin fuente y sigue «por abrir» en el organigrama.
+**Estado:** **insertado en `urtz.html` el 27/12/2026 (nota §414)**; este archivo guarda la versión previa al pasarlo. Nace de la decisión de Luis sobre NATURPOESÍA III («Tu propuesta»): C.5 (escritura y literatura romanas) pasa a NATURPOLÍTICA VI junto a H.2 («¿Motivos filológicos o políticos?»); J.5 ya está dicho en NATURPOESÍA I y en NATURFILOSOFÍA II-III; J.6 queda aparcado en `BORRADOR-NATURPOESIA-III-MATERIAL-RETIRADO-18-12-26.md`; E.7 (política de la prehistoria) sigue sin fuente y sigue «por abrir» en el organigrama.
 
 ## Fuentes abiertas hoy (todas en The Latin Library, descargadas el 27/12/2026)
 
