@@ -1,6 +1,6 @@
 # Borrador · NATURPREHISTORIA VII: el Sáhara verde, un egipcio del Reino Antiguo y el Nilo en Guiza (29/12/2026)
 
-**Estado:** borrador, no está en `urtz.html`. Pedido por Luis («Abrir PREHISTORIA VII»; fila E.6 del organigrama: «la prehistoria egipcia»). Plutarco y Osiris ya están en NATURFILOSOFÍA IV y el Templo de Debod en NATURPOLÍTICA V; esta pieza queda para el agua en el Egipto anterior y contemporáneo de las pirámides.
+**Estado:** **insertado en `urtz.html` el 29/12/2026 (nota §419)**; este archivo guarda la versión previa al pasarlo. Pedido por Luis («Abrir PREHISTORIA VII»; fila E.6 del organigrama: «la prehistoria egipcia»). Plutarco y Osiris ya están en NATURFILOSOFÍA IV y el Templo de Debod en NATURPOLÍTICA V; esta pieza queda para el agua en el Egipto anterior y contemporáneo de las pirámides.
 
 ## Fuentes abiertas hoy (las cuatro, de acceso abierto, en Europe PMC)
 
