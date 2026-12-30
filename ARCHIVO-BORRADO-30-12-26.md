@@ -78,3 +78,7 @@ Por orden de Luis («borra todo lo que ya hemos trabajado»), se borraron del re
 - `NATURPREHISTORIA-RUTA-POR-ABRIR.md`
 - `PROMPT-PERPLEXITY-NATURFILOLOGIA.md`
 
+### Texto de fuente retirado después (30/12/2026)
+
+- `0- GOBLEKI` (copia del artículo «Göbekli Tepe» de la Wikipedia inglesa, subida por Luis el 24/10/26; fuente de Cultura sobre los pilares en T de la región de Urfa). Se recupera con `git show 801bce7:"0- GOBLEKI"`.
+

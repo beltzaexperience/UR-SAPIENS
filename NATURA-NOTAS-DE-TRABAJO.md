@@ -5194,3 +5194,7 @@ Ocho lectores nuevos sobre NATURPOLÍTICA VI y NATURPREHISTORIA VII **ya corregi
 
 **Luis:** «Publicar el actual.» Publicado con `guardar-y-publicar.sh … --html` (commit de main `ad62a26`): el `urtz.html` de 6,99 MB (el de main era el del 02/12, 4,68 MB) con las trece piezas de NAT calificadas α, las correcciones de los dos Ultras del 30/12, los arreglos de NATURPOLÍTICA I y NATURCIENCIA II, la tipografía, el pergamino y el Geroglífico incrustados. Los otros HTML (`index.html`, `permafrost.html`, `LABORATORIO-IGLUR.html`, `archivo-normas/PIEZA-HOMO-RELOJERO.html`) ya eran idénticos. **Rama de trabajo y main idénticas.** Es la primera vez que main lleva el libro actual: el repositorio es público y tiene Pages (ursapiens.beltzarecords.com). Para retirarlo, la orden es de Luis.
 
+### 439. `0- GOBLEKI` fuera del repositorio (30/12/2026)
+
+**Luis:** «Gobleki en GitHub. ¿Qué tenemos ahí?» → «Borrar.» Era el texto de la Wikipedia inglesa sobre Göbekli Tepe (58 KB, unas 8.400 palabras), subido por Luis el 24/10 como fuente de Cultura. Borrado de la rama de trabajo y de main; `FUENTES.md` conserva la entrada con la marca «retirado del repositorio» y el comando de recuperación; índice en `ARCHIVO-BORRADO-30-12-26.md`.
+

@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Luciañez-Triviño (2023), *Trabajos de Prehistoria* 80 (1), e08 | ABIERTA | `946-Texto del artículo-1551-1-10-20230727.pdf` | Marfil de Valencina: 8,8 kg, técnica, fechas, discusión de especies |
 | Esteve Blanch (2018), «El agua: una propuesta simbólica…», AIBR | ABIERTA | `Esteve Blanch, Jaume (2018)….pdf` | Puntos y líneas del arte paleolítico leídos como agua |
-| Wikipedia, «Göbekli Tepe» (texto subido) | ABIERTA (segunda mano) | `0- GOBLEKI` | Pilares, banquetes, edificios domésticos, cisternas, mano de obra |
+| Wikipedia, «Göbekli Tepe» (texto subido por Luis el 24/10/26) | ABIERTA (segunda mano); **retirado del repositorio el 30/12/26** (recuperable: `git show 801bce7:"0- GOBLEKI"`) | ~~`0- GOBLEKI`~~ | Pilares, banquetes, edificios domésticos, cisternas, mano de obra |
 | Lull et al. (2013), «Political collapse…»; Lull et al. (2014), Antiquity 88 (resumen) | ABIERTA el de 2013 (archivo retirado); RESUMEN el de 2014 | retirado del repositorio | Colapso de El Argar, tumba 38, fortificación de La Bastida |
 | Cintas-Peña et al. (2023), *Scientific Reports* (texto de Valencina) | ABIERTA (archivo retirado) | retirado del repositorio | Dama del Marfil, tumba infantil sin ajuar |
 | Luciañez-Triviño, García Sanjuán y Schuhmacher (2021), *CAJ* 32 (1), 23-60 | ABIERTA | `crafting-idiosyncrasies-early-social-complexity-ivory-and-identity-making-in-copper-age-iberia.pdf` | Marfil de Valencina: 8,8 kg, especies por estructura, «desde c. 3000-2900 a. C. llegaban colmillos de África y de Oriente Próximo» |
