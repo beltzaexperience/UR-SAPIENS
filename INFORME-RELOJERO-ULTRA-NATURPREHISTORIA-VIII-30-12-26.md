@@ -872,3 +872,22 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/PH8/pieza_PH8_v30.txt
 | Giosan y Goodman (2025), *PLoS ONE* 20 (8), e0329084 | ABIERTA (texto completo) | «the inland extent of the Persian Gulf in antiquity has been debated since… the early 19th century»; los 200 km son el alcance de la marea en el Shatt al-Arab |
 | Cuneiform Digital Library Initiative, «Periods» (`cdli.earth/periods/1` a `/4`) | ABIERTA | los recortes de 6.000 caracteres **contienen** los cuatro recuentos y la fecha de consulta; la página de Uruk III trae en su línea árabe «ca. 2340-2200 BC» (errata de la fuente) |
 | Dietrich *et al.* (2019), *PLoS ONE* 14 (5), e0215214 | ABIERTA (texto completo) | los cereales de Göbekli Tepe son silvestres («wild einkorn and barley»; distinguir por fitolitos «is a challenging task»); «a workforce of hundreds of people» para las obras monumentales |
+
+## Aplicado (30/12/2026)
+
+**«Autorizar C» (Luis):** las 40 correcciones C (28 de TEXTO, 12 de GLOSA) y la marca M1 (*et al.* en las entradas 1 a 4) aplicadas a `urtz.html` (commit `289a76d`; nota 444). **«Aplicar propuestas» (Luis):** F4 (b) (medidas técnicas y recuentos vivos del catálogo en genérico, con la cifra exacta en la glosa), F7 (b) (la tesis de las fichas atribuida a Schmandt-Besserat desde S39), F8 (b) («cereales silvestres», con la cita de Dietrich en la entrada 4) y F10 (b) (fuera «Paleolítico superior antiguo»); F1, F2, F3, F5, F6 y F9 se dejan como están (commit `897c061`; nota 445).
+
+## Firmas de Luis (30/12/2026)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «estudio de catorce fuentes abiertas (genética, arqueología, hidrología y asiriología) con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C17, C27 y C28. |
+| 7 · temático | **Cumple** | Con la deriva leve a la contabilidad anotada. |
+| 10 · pragmático | **Cumple** | |
+| 11 · discurso | **Cumple** | Sin voz propia antes de S60 (F3, dejado). |
+| 12 · intención | **Cumple** | |
+| 53 · jeroglífico | **«Un santuario sin río»** | |
+| 66 · desborde | **La frase de UR ha ganado su sitio** | Queda como está, con C28. |
+| 85 · imagen de fuerza descomunal | **«Un santuario sin río»** | |
+
