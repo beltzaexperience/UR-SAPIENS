@@ -924,3 +924,12 @@ Las tres propuestas usan las técnicas que no suben la apertura por preposición
 | Plutarco, *Obras morales y de costumbres (Moralia) VI* (Gredos, 1995), cap. 38, p. 133 (`/tmp/plut/isis.txt`) | ABIERTA en parte (cap. 36 y 38, notas, introducción: fecha del tratado) | la cita de la entrada (4) de VII es literal («Entre los astros, consideran a Sirio la estrella de Isis, por ser la que trae agua»); es la misma que la entrada (9) de NATURFILOSOFÍA IV |
 | Sereno *et al.* (2008) (PMC2515196), ref. 8: Kuper y Kröpelin, «Climate-controlled Holocene occupation in the Sahara: Motor of Africa's evolution», *Science* 313: 803-807 (2006) | SIN ABRIR (solo la referencia, en la lista de Sereno) | la frase de la «ocupación continua desde 8500 B.C.E.» es de esta obra, que Sereno cita en su introducción (C20) |
 
+
+
+## Aplicado (30/12/2026)
+
+**Luis: «Autorizar C»** y, tras revisar las fricciones, **«Aplicar propuestas».** Aplicadas en `urtz.html`: C1-C33 (40 ediciones) y M1; **V1** (Dubhe, «una de las estrellas más brillantes de la Osa Mayor»); **F1** (la cautela de ICOMOS-IAU, Ruggles y Cotte 2010, cap. 8, p. 118, en la entrada (4), con remisión a la nota (36) de NATURPREHISTORIA I); **F2** (los cinco «(recitación N)» fuera del cuerpo; las entradas los conservan); **F6** (fuera «que los tradujo completos») y la **muestra A1-A3** (aprobada). Quedan sin tocar, por decisión de autor, F3, F4, F5, F7, F8 (salvo A1-A3), F9 y F10. **F5 (la entradilla) es de Luis:** la forma nueva no se escribe.
+
+## Firmas de Luis · filas O (30/12/2026)
+
+Firmadas por Luis con «Aplicar propuestas»: **6 cumple** (aplicados C4, C12, C28 y C30; queda V4) · **7 fricción** (la entradilla, F5, es de Luis) · **10 cumple** · **11 cumple** (con la cautela de Nabta aplicada) · **12 cumple**. Las filas 4, 53, 66 y 85 quedan con la lectura preparada del apartado 2.1.

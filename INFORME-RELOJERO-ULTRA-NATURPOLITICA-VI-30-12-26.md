@@ -553,3 +553,12 @@ Carga que conserva: la razón cívica y la oposición con la pobreza; añade el 
 | Cicerón, *Académicos* (The Latin Library, `cicero/acad.shtml`) | ABIERTO; **la edición imprime erratas** | [7] = *Acad.* I, 24-26: «sod enitar», «poiotaetas», «Gracco» (la pieza cita *sed*, *Graeco*, *poiótētes*); habla Varrón («Va.») | NATURPOLÍTICA VI; V3 («otras lenguas» no está en el latín) |
 | Cicerón, *Cartas a Ático* XIII y *Cartas a su hermano Quinto* II (The Latin Library) | ABIERTAS | XIII, 19 (cabecera «prid. K Quint a. 709 (45)»; 3: *academicam omnem quaestionem libris quattuor*; 4: *quinque libros peri telwn*, «M. Catoni»); *QFr.* II, IX (cabecera «ineunte mense Februario… a.u.c. 700»; 3: *Lucretii poemata*) | NATURPOLÍTICA VI: 45 a. C. = 1.995 AP; 54 a. C. = 2.004 AP; V5 (Catón) |
 | Warmington, *Remains of Old Latin* III; Crawford, *Roman Statutes*; comentarios a los *Académicos* (Reid) y al *Bruto* (Douglas) | SIN ABRIR | — | cierre de V1, V2, V3 y V6; no cambian lo que dice el cuerpo salvo V1 |
+
+
+## Aplicado (30/12/2026)
+
+**Luis: «Autorizar C»** y, tras revisar las fricciones, **«Aplicar propuestas».** Aplicadas en `urtz.html`: C1-C12 y M1-M2; los arreglos de V1 (la página de las Doce Tablas muestra el texto como reconstrucción: se conserva la frase); **F2** («dan respuestas contrarias a si la lengua tenía palabras para decir la naturaleza») y **F7** (el inglés de la Tabla I podado a su primera frase; Livio VI, 1 se queda). Quedan sin tocar, por decisión de autor, F1, F3, F4, F5, F6, F8, F9, F10, F11 y F12.
+
+## Firmas de Luis · filas O (30/12/2026)
+
+Firmadas por Luis con «Aplicar propuestas» (propuesta del informe): **6 cumple · 7 cumple · 10 cumple · 11 cumple · 12 cumple**. Las filas 4, 53, 66 y 85 quedan con la lectura preparada del apartado 2.1.
