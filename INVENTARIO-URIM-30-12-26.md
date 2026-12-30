@@ -4,9 +4,11 @@
 
 | Código | Qué significa | Piezas | Palabras |
 |---|---|---|---|
-| **N** | Podría ir a NAT (o una parte) | 26 | 17.551 |
-| **S** | Se queda en URIM como candidata a URS | 84 | 60.868 |
+| **N** | Podría ir a NAT (o una parte) | 23 | 15.427 |
+| **S** | Se queda en URIM como candidata a URS | 87 | 63.052 |
 | **R** | Ni NAT ni URS tal cual: duplicada. de proceso. aforismo. retirada de otra pieza o sin encaje | 39 | 20.022 |
+
+**Corrección del 30/12 (tarde):** al abrir Wai-muri vi que Whanganui y Te Urewera ya son piezas de URS; el trío de «agua con voz jurídica» queda en URS y NATURPOLÍTICA VII sale de la lista. Las cifras de N y S se ajustan.
 
 ## Las candidatas a NAT, por pieza destino
 
@@ -16,7 +18,6 @@
 - **NATURFILOSOFÍA IV («El agua y lo sagrado», termales) o NATURETIMOLOGÍA** → [15] B-UR-GA · OURENSE · LAS AGUAS QUE ARDEN (O LAS A (372 pal.)
 - **NATURPREHISTORIA V («Calcolítico y Bronce»)** → [18] LOS MILLARES · LA SOCIEDAD DEL AGUA QUE NO SE VE (624 pal.)
 - **NATURPOLÍTICA (acequias y qanats andalusíes), parte** → [19] MÁLAGA Y LAS ALPUJARRAS · EL AGUA QUE SE ESCONDE (1002 pal.)
-- **NATURPOLÍTICA VII («El agua como sujeto»: Mar Menor, Ley 19/2022)** → [23] EN BRUTO · MAR MENOR · LEY 19/2022 · materia sin (873 pal.)
 - **NATURPREHISTORIA VII (Sáhara verde; arte de Tassili)** → [30] T-UR-O · EL TORO DE TASSILI (904 pal.)
 - **NATURPREHISTORIA V (Doggerland, Stonehenge)** → [32] DOGGERLAND · STONEHENGE · EL UR QUE CRUZÓ EL MAR (450 pal.)
 - **NATURETIMOLOGÍA I («Otras lenguas y castellano»)** → [33] EL AGUA EN LAS LENGUAS CÉLTICAS INSULARES (266 pal.)
@@ -27,12 +28,10 @@
 - **NATURETIMOLOGÍA I («Otras lenguas y castellano»: yurro, del huetar)** → [51] YURRO · EL AGUA QUE SOBREVIVIÓ A SU LENGUA (560 pal.)
 - **NATURPREHISTORIA I («pueblos que viven del agua»), parte** → [53] UR-OS DEL TITICACA · EL PUEBLO QUE TIENE EL AGUA (591 pal.)
 - **NATURPREHISTORIA VII (ríos fósiles del Sáhara) y NATURPOLÍTICA (Asuán, Darfur)** → [54] EL RÍO Y LA PRESA · TAMANRASSET · ASUÁN · DARFUR (1243 pal.)
-- **NATURPOLÍTICA VII («El agua como sujeto»: Te Awa Tupua)** → [58] WAI-MURI: EL AGUA DEL FUTURO (1085 pal.)
 - **NATURPREHISTORIA VIII (o IX): Çatalhöyük** → [64] ÇATALHÖYÜK · EL OR ANTES DE LA 'T' (698 pal.)
 - **NATURCIENCIA (agua y cuerpo; microplásticos) con 149** → [67] MICROPLÁSTICOS EN LA LLUVIA · PENN STATE (162 pal.)
 - **NATURETIMOLOGÍA (thyra, *dʰwer-), parte** → [91] THYRA · LA PUERTA ES UN CANAL (327 pal.)
 - **NATURETIMOLOGÍA (*tur-/*dur-), parte** → [92] T-UR · LA RAÍZ PREINDOEUROPEA · Turobriga · Ilit (448 pal.)
-- **NATURPOLÍTICA VII (Te Urewera)** → [111] COMPOST · HAUMAPUHIA / WAIKAREMOANA Y LA LENGUA  (427 pal.)
 - **NATURCIENCIA III («Contar el agua»), parte (Plimpton 322)** → [115] PITÁGORAS · EL PRIMER USURPADOR CIENTÍFICO (316 pal.)
 - **NATURPREHISTORIA VII (lagos Deriba), parte** → [118] LOS LAGOS DERIBA (186 pal.)
 - **NATURCIENCIA (agua y cuerpo; estrés oxidativo) con 67** → [149] ESTRÉS OXIDATIVO (753 pal.)
@@ -63,7 +62,7 @@
 | 20 | 391 | LA RUTA SUR · DE DÚRCAL AL ESTRECHO | S | Ruta sur: falta hilo narrativo propio. |
 | 21 | 297 | Q-UR-T-UBA · LA CÓRDOBA ÁRABE | S | Córdoba árabe: poco material hidráulico verificado. |
 | 22 | 543 | MEDITERRÁNEO IBÉRICO · CABO DE GATA · REFUGIO PUNK EN EL DESIE | S | Refugio punk en el desierto (Cultura / mesa). |
-| 23 | 873 | EN BRUTO · MAR MENOR · LEY 19/2022 · materia sin redactar, ide | N | NATURPOLÍTICA VII («El agua como sujeto»: Mar Menor, Ley 19/2022). Ley real; pieza hermana de Wai-muri. |
+| 23 | 873 | EN BRUTO · MAR MENOR · LEY 19/2022 · materia sin redactar, ide | S | Material de Murcia/Mar Menor. **Corregido:** la personalidad jurídica del Mar Menor ya está en URS («II · UR: Horizonte jurídico», con Whanganui y Te Urewera). |
 | 24 | 1322 | SEMILLA · MURCIA · SEGURA · LOS VINILOSpendiente de desarrollo | S | Semilla de la ruta (Cara 1). |
 | 25 | 176 | SEMILLA · LEVANTE · EDETANOS · TURIA · ROCK LAIETANOpendiente  | S | Semilla de la ruta (Cara 1). |
 | 26 | 147 | SEMILLA · ALGERRI · AGERRI · LA LENGUA EN EL RETROVISORpendien | S | Semilla de la ruta (Cara 1). |
@@ -98,7 +97,7 @@
 | 55 | 889 | SON-UR-AI · SONGHAI, EL ATLÁNTICO Y EL RITMO QUE NO SE PUDO EN | S | Viaje por Europa/Asia/América/África: lectura UR de topónimos. |
 | 56 | 722 | EL VIAJE DEL UR-SAPIENS · DE LUR-A AL CORTO MALTÉS DE EKAIN | S | Introducción de la ruta (hecho/hipótesis/mito): URS. |
 | 57 | 1727 | LA 'T' ANTES DE LA LETRA · DE EKAIN A GÖBEKLI TEPE | S | «De Ekain a Göbekli Tepe»: es el capítulo para URS (1.727 palabras, sin llamadas). NATURPREHISTORIA VIII le da la base factual. |
-| 58 | 1085 | WAI-MURI: EL AGUA DEL FUTURO | N | NATURPOLÍTICA VII («El agua como sujeto»: Te Awa Tupua). 16 llamadas; cierra una trilogía. |
+| 58 | 1085 | WAI-MURI: EL AGUA DEL FUTURO | S | **Corregido:** tercera pieza de una trilogía de URS; «Whanganui: el río que nos nombra» y «Te Urewera: el bosque que comparece» ya están en URS. Pasa a URS tras ellas. |
 | 59 | 597 | EL REVERSO ANARCO-CATÓLICO · ELLUL · CAVANAUGH · DOROTHY DAY | S | Ensayo anarco-católico. |
 | 60 | 333 | EL CANSANCIO Y EL BIFAZ · investigación en curso, sin converti | R | Nota de proceso de Luis («cansancio y bifaz»): no va al libro. |
 | 61 | 1135 | RUMIANTISMO · EL UR QUE NO FLUYE | S | Rumiantismo. |
@@ -151,7 +150,7 @@
 | 108 | 73 | COMPOST · EL SUFIJO -DAD / -ÚRA | R | Compost: remate retórico de 73 palabras. |
 | 109 | 93 | COMPOST · TITICACA / UROS · materia sin redactar, idea sin ver | R | Compost: duplica Uros (53). |
 | 110 | 309 | COMPOST · AVE SILICIO · materia sin redactar, idea ya verifica | S | Ave Silicio (digitalismo). |
-| 111 | 427 | COMPOST · HAUMAPUHIA / WAIKAREMOANA Y LA LENGUA TÚHOE · materi | N | NATURPOLÍTICA VII (Te Urewera). Con Wai-muri. |
+| 111 | 427 | COMPOST · HAUMAPUHIA / WAIKAREMOANA Y LA LENGUA TÚHOE · materi | S | **Corregido:** sobrante de la pieza de URS «Te Urewera»; va con ella. |
 | 112 | 220 | STRANGLERS · BOLAN · EL ATRACTOR EXTRAÑO DE 50 AÑOS | R | Semilla: «proyecto propio». |
 | 113 | 155 | UR ETA URBE · proyecto futuro, 600 páginas | R | Semilla: «UR eta URBE», un libro de 600 páginas: fuera de este. |
 | 114 | 134 | K-UR-T · SHAK-UR · el morfema en el nombre propio | S | K-UR-T y SHAK-UR: fragmento de investigación mayor. |
