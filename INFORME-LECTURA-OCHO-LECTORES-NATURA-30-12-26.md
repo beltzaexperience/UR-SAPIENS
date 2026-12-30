@@ -1,6 +1,6 @@
-# Informe · ocho lectores sobre las once piezas de NAT sin nota (30/12/2026)
+# Informe · ocho lectores sobre las trece piezas de NAT sin nota (30/12/2026)
 
-Método único de `herramientas/edicion/lectura-rubrica.md` (nueve criterios; nota = 60 % calidad + 40 % impacto; ajuste con las anclas Angostura 3,50 e Islandia I 3,16; α desde 3,34). **Cuatro rondas de ocho lectores nuevos**, cada una con **Cultura** y **Kurt y Shakur** como líneas base y las dos anclas, con el aviso de terminología UR / 'T'. Los lectores son subagentes del mismo modelo: ordenan y sacan reparos, no validan; la «evidencia» mide el aspecto de la glosa, la verdad la mide el Ultra. Diferencias menores de ≈0,2 son ruido y la deriva entre rondas es de ≈0,2: **se compara dentro de la misma ronda**.
+Método único de `herramientas/edicion/lectura-rubrica.md` (nueve criterios; nota = 60 % calidad + 40 % impacto; ajuste con las anclas Angostura 3,50 e Islandia I 3,16; α desde 3,34). **Cinco rondas de ocho lectores nuevos**, cada una con **Cultura** y **Kurt y Shakur** como líneas base y las dos anclas, con el aviso de terminología UR / 'T'. Los lectores son subagentes del mismo modelo: ordenan y sacan reparos, no validan; la «evidencia» mide el aspecto de la glosa, la verdad la mide el Ultra. Diferencias menores de ≈0,2 son ruido y la deriva entre rondas es de ≈0,2: **se compara dentro de la misma ronda**.
 
 ## 1 · Notas
 
@@ -17,8 +17,10 @@ Método único de `herramientas/edicion/lectura-rubrica.md` (nueve criterios; no
 | R8 | NATURPOLÍTICA III | 3,76 | **4,32** (3,88 a 4,93) | α | |
 | R9 | NATURPOLÍTICA IV | 3,95 | **4,50** (4,13 a 4,83) | α | 4,49 / 4,26 |
 | R9 | NATURPOLÍTICA V | 3,06 | **3,61** (3,03 a 4,03) | α | |
+| R10 | NATURPOLÍTICA VI (ya corregida por el Ultra) | 3,23 | **3,74** (3,38 a 4,38) | α | 4,39 / 4,30 |
+| R10 | NATURPREHISTORIA VII (ya corregida por el Ultra) | 3,71 | **4,23** (3,88 a 4,68) | α | |
 
-**Las once son α.** Dentro de cada ronda: R6 FILOSOFÍA IV queda por debajo de CIENCIA I (−0,26) y por encima de CIENCIA II (+0,07, ruido); R7 CIENCIA III supera a POESÍA I (+0,57) y a II (+0,49); R8 III (+0,18 sobre I, +0,27 sobre II); **R9 IV (4,50) iguala a Cultura (4,49) y supera a K&S (4,26), y V (3,61) queda ≈0,9 por debajo de IV**, la brecha más grande de la serie. Las dos piezas que faltan (NATURPOLÍTICA VI y NATURPREHISTORIA VII) se leerán con el texto ya corregido por el Ultra.
+**Las trece son α.** Dentro de cada ronda: R6 FILOSOFÍA IV queda por debajo de CIENCIA I (−0,26) y por encima de CIENCIA II (+0,07, ruido); R7 CIENCIA III supera a POESÍA I (+0,57) y a II (+0,49); R8 III (+0,18 sobre I, +0,27 sobre II); **R9 IV (4,50) iguala a Cultura (4,49) y supera a K&S (4,26), y V (3,61) queda ≈0,9 por debajo de IV**, la brecha más grande de la serie. **R10:** NATURPREHISTORIA VII (4,23) queda por encima de NATURPOLÍTICA VI (3,74) en la misma ronda (+0,49); la VI es breve y su UR final se lee «pegado» (8/8 lo dicen de un modo u otro). Las dos se leyeron con el texto ya corregido por el Ultra.
 
 ## 2 · Lo más repetido (deberes: reparos de 4 o más de 8; agrupados a mano desde las ocho líneas REPAROS de cada pieza)
 
@@ -32,6 +34,8 @@ Método único de `herramientas/edicion/lectura-rubrica.md` (nueve criterios; no
 - **NATURPOLÍTICA II:** paráfrasis de Frontino con poca voz (8/8); solapa con la III en la concesión (5/8); Plinio encaja con calzador (5/8); latín entre paréntesis (4/8).
 - **NATURPOLÍTICA III:** repite Wittfogel y Ulpiano de piezas vecinas (7/8); el cierre comparativo dique/ley es esquemático o forzado (8/8); fuentes de parte (Shiva, Herbas) (4/8).
 - **NATURPOLÍTICA IV:** casi toda la pieza es paráfrasis de Plinio y la tesis llega en la última frase (8/8); glosa desproporcionada (6/8); jerga latina (5/8).
+- **NATURPOLÍTICA VI:** muy breve y de apuntes, la tesis apenas se desarrolla (7/8); UR solo en la frase final y «pegado» (8/8); la glosa es mayor que el cuerpo y el latín abundante (5/8); las fechas AP chocan en un contexto romano (3/8).
+- **NATURPREHISTORIA VII:** muy densa en cifras, siglas y fechas AP (7/8); el hilo del agua entre secciones de genética, Nabta, Nu y pirámides se sostiene poco (6/8); la tesis de UR solo en la última frase (5/8); glosa larguísima (5/8). «Evidencia impecable y bien matizada» (lector 2).
 - **NATURPOLÍTICA V:** pieza breve y descriptiva, «ficha de museo» (8/8); la tesis solo en la última frase (7/8); la glosa pesa más que el cuerpo (5/8).
 
 **Lo que se repite en casi todas** y es decisión de forma de NAT, no defecto: la frase única de UR por pestaña (queda «solo en la última frase»), la glosa extensa (nivel 2 sin podar), las fechas AP y la dependencia de pocas fuentes. Propuesta: anotarlos como **decisión de autor** (I.7) y no reabrirlos.
@@ -43,7 +47,7 @@ Método único de `herramientas/edicion/lectura-rubrica.md` (nueve criterios; no
 
 Ninguno se ha tocado: las dos piezas son ☠ NO TOCAR y la corrección es tuya. Van a la hoja.
 
-## 4 · Salida íntegra de las cuatro rondas
+## 4 · Salida íntegra de las cinco rondas
 
 Anexo: el resumen automático de cada ronda (notas brutas y ajustadas, criterios por pieza y líneas cualitativas de los ocho lectores).
 
@@ -1121,5 +1125,236 @@ Letra: α desde 3,34 de nota ajustada; β de 2,74 a 3,33; γ por debajo (escala 
   VIVO: El cierre: «el agua sube sobre lo que se hizo para ella, y lo que se salva se regala.» Es la única frase con tesis y con tensión política.
   REPAROS: El hilo con UR y la 'T' no se desarrolla; el agua en los relieves queda como curiosidad; falta análisis; el título «Naturpolítica» promete más de lo que el texto entrega.
   SACA: «UR sitúa frente a frente el lago de más de 500 kilómetros y el templo en un parque de Madrid»; «2.150 AP» (cronología AP poco natural aquí).
+
+```
+
+### Ronda R10 (POLÍTICA VI y PREHISTORIA VII, ya corregidas)
+
+```
+lectores con resultados: 8 de 8
+
+criterio            cultura         ks        pl6        ph7  angostura  islandia1
+aporte                 4.25       4.00       3.06       3.88       3.31       2.50
+prosa                  3.50       3.25       3.06       3.06       4.00       2.81
+evidencia              4.12       3.81       4.69       4.81       2.00       2.06
+publico                3.50       4.31       2.25       3.19       3.81       2.69
+editores               4.00       3.56       3.06       3.62       2.75       2.19
+entrada                3.44       3.69       3.00       3.12       4.19       3.56
+emocion                3.00       3.88       1.81       2.62       3.94       2.31
+noespecialista         3.25       4.00       2.69       3.06       3.75       3.38
+memorabilidad          3.88       4.00       2.69       3.62       3.75       2.56
+
+cultura    bruta 3.88 (calidad 3.96, impacto 3.75; desv 0.14; 3.70 a 4.10) · AJUSTADA 4.39 (4.08 a 4.83)
+ks         bruta 3.79 (calidad 3.69, impacto 3.94; desv 0.16; 3.60 a 4.10) · AJUSTADA 4.30 (3.93 a 4.83)
+pl6        bruta 3.23 (calidad 3.60, impacto 2.66; desv 0.13; 3.10 a 3.50) · AJUSTADA 3.74 (3.38 a 4.38)
+ph7        bruta 3.71 (calidad 3.92, impacto 3.41; desv 0.19; 3.50 a 4.10) · AJUSTADA 4.23 (3.88 a 4.68)
+angostura  bruta 3.18 (calidad 3.10, impacto 3.28; desv 0.32; 2.60 a 3.60)
+islandia1  bruta 2.45 (calidad 2.46, impacto 2.44; desv 0.22; 2.20 a 2.80)
+
+Ajuste medio de calibración por lector: 1:+0.38, 2:+0.73, 3:+0.58, 4:+0.88, 5:+0.58, 6:+0.28, 7:+0.23, 8:+0.48
+
+Diferencia cultura − ks: media +0.09 (desv 0.17); a favor de cultura: 5, empates: 1, a favor de ks: 2
+
+Letra: α desde 3,34 de nota ajustada; β de 2,74 a 3,33; γ por debajo (escala con calibración).
+
+=== cultura: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.» También el tribunal de regantes: «todos los jueves a las doce, ante la puerta de los Apóstoles».
+  FRIO: Catálogo de materiales de Valencina y Gavà; ristra de datos arqueológicos en la sección «Agua y poder»; salto brusco a Urhāy, Kallirrhoé y Abgar, con muchas piezas sin enlazar.
+  VIVO: La Dama del Marfil, tomada por hombre, y la tumba de La Almoloya; el final de El Argar por cosechas, lluvias y obediencia que «deja de ser rentable».
+  REPAROS: Deriva temática; la secuencia UR en «-tura» es un juego forzado; «sexo mal asignado» choca; la glosa corrige el cuerpo (Red Bay, «ruta hídrica»).
+  SACA: «la joven con el sexo mal asignado»; «la Tierra se consuma, UR seguirá su curso en un Universo helado»; «la secuencia UR queda bajo la 'T'».
+--- lector 2
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.» Y el gancho de la lista «escritura, lectura… estructura y tortura».
+  FRIO: Las listas de materiales viajeros (Gavà, obsidiana, cerveza) y la alusión a «Anomalía Rupestre»; el tramo de Urhāy/Kallirrhoé, en el que cuesta ver el vínculo con Iberia.
+  VIVO: La Dama del Marfil tomada por varón, la tumba de La Almoloya con la diadema de plata y el Tribunal de las Aguas cada jueves frente a la catedral.
+  REPAROS: Una amplia mezcla de yacimientos (Iberia, Australia, Luisiana, Göbekli Tepe) que dispersa el hilo; lectura política cautelosa pero final grandilocuente. Falta mayor desarrollo de UR=agua en euskera frente a lo demás.
+  SACA: «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado»; «En cada una, la secuencia UR queda bajo la 'T'»; «Anomalía Rupestre lee…».
+--- lector 3
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: El párrafo de marfil, Gavà y cerveza, y el barrido final de yacimientos del mundo (Gunditjmara, Poverty Point) son inventario.
+  VIVO: El tribunal de regantes de Valencia, la Dama del Marfil tomada por hombre y «La 'T' se apaga por dentro».
+  REPAROS: Enumeración densa; saltos de Iberia a Edesa; la serie «escritura… tortura» es juego de sufijos, no argumento; final críptico.
+  SACA: «En cada una, la secuencia UR queda bajo la 'T'»; «Cuando la 'T' se desmorone, la Tierra se consuma».
+--- lector 4
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Edesa/Urhāy y la leyenda de Abgar; la lista inicial de palabras en -tura; algunos saltos geográficos (Gunditjmara, Poverty Point).
+  VIVO: Tribunal de las Aguas de Valencia, la Dama del Marfil tomada por hombre, y la «T» apagándose cuando fallan cosechas y lluvias.
+  REPAROS: Pieza muy cargada y algo dispersa; lectura política de tumbas es hipótesis; Edesa desconectada; cierre cósmico grandilocuente.
+  SACA: «escritura... tortura... la secuencia UR queda bajo la 'T'»; «Cuando la 'T' se desmorone, la Tierra se consuma».
+--- lector 5
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: El arranque con la lista de palabras en -ura y el repaso geográfico de UR por Iberia; el bloque de marfil, Gavà y obsidiana, de datos apilados; la sección Urhāy/Abgar/Mandylion, que se separa del hilo.
+  VIVO: La Dama del Marfil tomada por hombre y la tumba de La Almoloya con la diadema de ella; el tribunal de regantes «todos los jueves a las doce»; el final de El Argar por revuelta y sequía.
+  REPAROS: Mucho dato por párrafo; el salto de Iberia a Göbekli Tepe y Urfa es forzado; «ruta hídrica» de Ekain es lectura propia (la glosa lo admite); «Anomalía Rupestre» aparece sin presentar.
+  SACA: «En cada una, la secuencia UR queda bajo la 'T'»; «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado».
+--- lector 6
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Primer apartado, con listas de materiales y yacimientos (Gavà, obsidiana, cerveza) casi enumeradas; y el salto final a Urhāy/Edesa y Abgar, que se desvía de la tesis iberoamericana.
+  VIVO: La Dama del Marfil tomada por hombre, la tumba de La Almoloya con la diadema de ella, el Tribunal de las Aguas cada jueves y el abandono de La Bastida.
+  REPAROS: Denso y de catálogo. Juegos tipo «cultura…tortura» forzados. Iberia/Urhāy/Göbekli encajan por hilo ligero. Cierre cósmico abrupto. La glosa corrige con honradez, lo que deja visible lo conjetural («ruta hídrica: lectura del libro»).
+  SACA: «En cada una, la secuencia UR queda bajo la 'T'»; «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado».
+--- lector 7
+  ENGANCHA: «La civilización golpea con la 'T' que ordena y obliga; la vida resiste con UR.»
+  FRIO: Tramo del marfil y las minas de Gavà (listas de materiales y yacimientos) y el párrafo de aridificación, La Bastida y cebada, muy denso en fechas y siglas.
+  VIVO: Los síndicos del Tribunal de las Aguas, los jueves a las doce ante la puerta de los Apóstoles; y la Dama del Marfil tomada por varón.
+  REPAROS: Pieza sobrecargada: Iberia, Gunditjmara, Poverty Point, Urhāy y Göbekli en un mismo texto; algunas conexiones («ruta hídrica», pilares en 'T') son tesis del libro más que evidencia.
+  SACA: «la secuencia UR queda bajo la 'T'»; «la estructura y la tortura»; «Cuando la 'T' se desmorone, la Tierra se consuma».
+--- lector 8
+  ENGANCHA: «Cultivar es decidir qué vive, qué se corta, qué se guarda y qué se deja morir.»
+  FRIO: Catálogo de materiales y yacimientos (marfil, Gavà, obsidiana, cerveza); el salto a Urhāy, Kallirrhoé y Abgar, que parece otro ensayo; la serie de palabras en -ura del arranque.
+  VIVO: La Dama del Marfil tomada por hombre, la diadema de La Almoloya y el Tribunal de las Aguas, que sigue reuniéndose los jueves a las doce.
+  REPAROS: Demasiados datos sin hilo claro; transiciones bruscas; el vínculo con UR y la 'T' se afirma más que se demuestra; la glosa es honesta pero densa.
+  SACA: «Cuando la 'T' se desmorone, la Tierra se consuma, UR seguirá su curso en un Universo helado.»
+
+=== ks: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.» Y la rabia que «necesita muy poco para dar con una persona más débil».
+  FRIO: Tramo de nostalgia prestada con cifras de encuestas; descripción médica del amianto («anamnesis clínico-laboral exhaustiva»); cronología administrativa del C8.
+  VIVO: Wilbur Tennant, Bilott y los documentos ocultos de DuPont; después Afeni Shakur defendiéndose embarazada ante el tribunal.
+  REPAROS: «Del País Vasco vino un eco» no encaja; unión forzada de grunge, teflón y UR; frases abstractas en el cierre; gran riesgo legal contra DuPont, aunque la glosa lo matiza.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza»; «tan histórica como el grunge».
+--- lector 2
+  ENGANCHA: «Vivir en los años 90 era vivir como niños en una piscina estrecha de oscuro fondo.» También el arranque de los auriculares con cancelación de ruido y «su agua corporal va camino de refrigerar los futuros servidores».
+  FRIO: El párrafo de exámenes médicos del amianto (anamnesis, espirometrías, tomografía); la cadena de cifras y litigios de DuPont a mitad de «Aguas oscuras»; el cierre de «Ruido compartido» se vuelve abstracto.
+  VIVO: Afeni Shakur embarazada defendiéndose sola ante el tribunal y absuelta un mes antes del parto; también el pogo y la mano que levanta al caído.
+  REPAROS: El salto de la nostalgia musical a los químicos eternos se apoya en una metáfora («herencia») más que en una lógica. Frases abstractas del tipo «Compartida, la desesperanza adquiere peso y la temperatura necesaria». Final algo precipitado.
+  SACA: «UR volvió a desbordar la 'T', por necesidad, en el nombre de Wilbur»; «desbordar la trigonometría del sistema»; «3 millones de años de tecnología analógica».
+--- lector 3
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: Tramo de amianto y microplásticos y la sucesión de cifras judiciales del C8; el pasaje del pogo es abstracto y moralizante.
+  VIVO: Wilbur Tennant, Bilott y los documentos internos de DuPont; Afeni Shakur embarazada defendiéndose sola ante el tribunal.
+  REPAROS: Dos temas cosidos con esfuerzo; Kurt casi desaparece en la mitad; frases de moraleja oscuras; hipérboles; final con imágenes confusas.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema».
+--- lector 4
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: Tramo de amianto y exámenes médicos («anamnesis clínico-laboral exhaustiva, espirometrías…»); algunas vueltas abstractas en «Ruido compartido».
+  VIVO: Bilott y Tennant contra DuPont, y Afeni Shakur defendiéndose embarazada; la rosa en el hormigón.
+  REPAROS: Tres hilos (música, nostalgia, tóxicos) cosidos a la fuerza; afirmaciones sobre DuPont y reguladores, riesgo legal, aunque matizadas en glosa; cierre enigmático.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «trigonometría del sistema»; «seguir perdiendo con esperanza».
+--- lector 5
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: Algunos pasajes de la sección «Ruido compartido» se vuelven abstractos y circulares; los párrafos sobre exámenes médicos del amianto y las cifras de plástico; el vínculo entre Kurt y Shakur y los PFAS se estira.
+  VIVO: El caso Tennant y Bilott contra DuPont: documentos ocultos, el límite «fabricado», los tres abogados en el regulador; luego Afeni Shakur defendiéndose sola, embarazada.
+  REPAROS: Tres temas encajados (música, nostalgia, químicos eternos); algunas frases oscuras; riesgo legal mitigado por la glosa honesta (alegación, no sentencia; muestra pequeña); cifra de Newcastle dudosa.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza»; «UR volvió a desbordar la 'T', por necesidad, en el nombre de Wilbur».
+--- lector 6
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: «No extrañamos los 90»: encuestas y cifras de nostalgia. La lista de exámenes médicos del amianto y el párrafo final sobre Afeni, donde la prosa se vuelve de ficha.
+  VIVO: «Aguas oscuras»: Tennant, Bilott, documentos ocultos, el límite «fabricado» y los abogados que pasan al regulador. Cierra con Afeni embarazada defendiéndose sola ante el tribunal.
+  REPAROS: Dos ensayos pegados con costura forzada (música, químicos). Afirmaciones grandiosas («3 millones de años de tecnología analógica»). Giros ininteligibles. Riesgo legal con DuPont, mitigado por la glosa. Final pasa del Estado a la rosa sin cierre.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema para seguir perdiendo con esperanza»; «su agua corporal va camino de refrigerar los futuros servidores».
+--- lector 7
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: La frase de la prisión, los PFAS y el congreso de Murcia pasan de un tema a otro con costuras visibles; el tramo de estándares y acuerdos de DuPont se alarga como crónica jurídica.
+  VIVO: La historia de Tennant y Bilott, y el cierre con Afeni Shakur absuelta embarazada: «la rosa que crece en el hormigón».
+  REPAROS: Conceptos abstractos sin asidero («ruido compartido», «trigonometría del sistema»); frases sentenciosas; salto brusco del grunge a los químicos eternos; riesgo legal contra DuPont, aunque la glosa prudente lo atenúa.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «desbordar la trigonometría del sistema»; «seguir perdiendo con esperanza».
+--- lector 8
+  ENGANCHA: «Suena Nirvana dentro de unos auriculares con cancelación de ruido.»
+  FRIO: La sección de amianto y teflón, con el parrafito médico (espirometrías, tomografía); el tramo de DuPont, jurídico y largo; el final sobre trigonometría del sistema y la flecha indígena.
+  VIVO: Wilbur Tennant y Bilott, y el cigarrillo con teflón de 1962; también Afeni Shakur defendiéndose sola embarazada de Tupac.
+  REPAROS: Tres temas pegados (nostalgia, químicos eternos, Shakur); salto forzado entre Kurt/Shakur y PFAS; afirmaciones grandes con evidencia débil (microplásticos, 3 millones de años analógicos); riesgo legal con DuPont.
+  SACA: «Sus muertes ponen punto final a 3 millones de años de tecnología analógica»; «pueden desbordar la trigonometría del sistema para seguir perdiendo con esperanza.»
+
+=== pl6: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «propter egestatem linguae et rerum novitatem»: la confesión de Lucrecio de que al latín le faltan palabras para decir la naturaleza.
+  FRIO: Casi todo el texto es cita y cronología; la parte sobre Varrón y qualitates resulta técnica y seca; faltan imagen y tensión.
+  VIVO: El duelo Lucrecio contra Cicerón (lengua pobre o más rica que el griego) y la primera tabla: «Si in ius vocat, ito».
+  REPAROS: Muy breve y escolar; la tesis apenas se desarrolla; UR entra en una sola frase final y forzada; dependencia casi total del latín y de la glosa.
+  SACA: «UR junta la pobreza que confiesa Lucrecio y la riqueza que defiende Cicerón»; fechas «2.400 AP» y «2.004 AP» entre citas latinas.
+--- lector 2
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.» Es la frase más limpia y con tesis del texto.
+  FRIO: Casi todo el apartado «Nombres nuevos para cosas nuevas»: lista de términos (qualitates, elementa, physiología) sin una escena ni consecuencia. También las cronologías en «AP» entre paréntesis.
+  VIVO: La confrontación Lucrecio-Cicerón: «pobreza de la lengua» frente a «aún más rica», con Catón atribuyendo a Cicerón decirla más rica.
+  REPAROS: Aporte filológico sólido pero casi de apuntes; poca voz propia y escasa conexión con el agua. La frase con UR final parece añadida. Latín abundante, glosa más extensa que el cuerpo.
+  SACA: «UR junta la pobreza que confiesa Lucrecio y la riqueza que defiende Cicerón»; fechas como «2.004 AP» y citas latinas sin traducir en la glosa.
+--- lector 3
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.»
+  FRIO: Casi todo el segundo y tercer apartado: cadena de citas latinas y fechas, comparación Lucrecio/Cicerón avanzando como inventario, sin tensión ni voz propia.
+  VIVO: La confesión de Lucrecio: la lengua es pobre «por la pobreza de la lengua y la novedad de los asuntos».
+  REPAROS: UR aparece solo en la última frase, como añadido. Mucho aparato y poca tesis; prosa correcta pero neutra; apenas carga emocional o política.
+  SACA: «Hoy se lee una reconstrucción del texto.» «UR junta la pobreza que confiesa Lucrecio y la riqueza que defiende Cicerón» (forzado).
+--- lector 4
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.»
+  FRIO: Segundo apartado, cita sobre cita de Lucrecio y Cicerón en latín; el final, la regla de Varrón, se vuelve catalogación.
+  VIVO: «Por la pobreza de la lengua y la novedad de los asuntos»: Lucrecio confiesa que le faltan palabras, y Cicerón replica «aún más rica».
+  REPAROS: Muy breve y académico; poca carga emotiva; UR solo asoma en la última frase; latín abundante.
+  SACA: «locupletiorem etiam esse quam Graecam»; «homeomería de Anaxágoras»; citas latinas sin necesidad de leerlas.
+--- lector 5
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.»
+  FRIO: Todo el tramo de citas latinas sobre Lucrecio, Cicerón y Varrón; la sección «Nombres nuevos para cosas nuevas» es puro catálogo de términos y fuentes, sin tensión.
+  VIVO: El duelo entre Lucrecio, «pobreza de la lengua», y Cicerón, «aún más rica»; Catón: «esta lengua pobre».
+  REPAROS: Muy corto y poco narrativo; UR aparece solo en una frase final, pegado; fechas «AP» chocan con el contexto romano; entrada y título casi de resumen académico; poco para el lector general.
+  SACA: «UR junta la pobreza que confiesa Lucrecio y la riqueza que defiende Cicerón»; los latinismos sin traducir.
+--- lector 6
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.»
+  FRIO: Todo el segundo apartado: citas latinas seguidas y fechas «AP» sin pausa, sin imagen. Cuesta saber adónde va. El cierre «UR junta la pobreza… y la riqueza» llega sin preparación.
+  VIVO: El contraste entre Lucrecio («la pobreza de la lengua patria») y Cicerón («aún más rica»), con Catón citando la lengua pobre que Cicerón dice rica.
+  REPAROS: Pieza breve, de erudición correcta pero casi sin tesis propia; UR aparece a última hora como etiqueta. Fechas en «AP» confunden. Glosa mayor que el cuerpo, con latín sin traducir.
+  SACA: «UR junta la pobreza que confiesa Lucrecio y la riqueza que defiende Cicerón»; el encabezado largo; «2.400 AP», «2.004 AP», «1.995 AP» seguidos.
+--- lector 7
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.»
+  FRIO: El tercio central, con las citas latinas de Lucrecio y Cicerón en el cuerpo; la pieza se lee como erudición pura y el agua tarda en aparecer.
+  VIVO: El pulso entre Lucrecio («pobreza de la lengua patria») y Cicerón («aún más rica»), con Catón citando la rivalidad.
+  REPAROS: Muy breve y casi sin emoción ni política; el vínculo con UR llega en la última frase y parece pegado. Valor documental alto, resonancia baja.
+  SACA: «propter egestatem linguae et rerum novitatem»; «aut enim nova sunt rerum novarum facienda nomina»; «physiologiam, id est naturae rationem».
+--- lector 8
+  ENGANCHA: «Roma fijó su derecho por escrito antes de tener literatura.»
+  FRIO: El tramo de Varrón y las qualitates (griego y latín mezclados) y la glosa llena de citas latinas largas; el cierre sobre UR es una frase ajena al resto.
+  VIVO: Lucrecio confiesa que la lengua no le alcanza («propter egestatem linguae») y Cicerón le contesta que el latín es más rico que el griego.
+  REPAROS: Muy erudito y de nicho; la conexión con la tesis (UR) queda apenas esbozada; sin emoción ni conflicto político fuera de la lengua; texto corto y algo seco para el lector general.
+  SACA: «Lucrecio carece en latín de nombre para la homeomería de Anaxágoras»; citas latinas seguidas, aunque traducidas.
+
+=== ph7: líneas cualitativas ===
+--- lector 1
+  ENGANCHA: «el Nilo mantenía un nivel alto cuando se levantaron las pirámides de Guiza»; la vaca joven entera en una cámara con techo de tamarisco.
+  FRIO: Porcentajes y fechas AP del genoma de Takarkori y del egipcio de Nuwayrat; la enumeración de dimensiones de la rama Ahramat y de sus pirámides.
+  VIVO: Nabta Playa, con las estelas alineadas a Sirio y Orión, enlazadas con los Textos de las Pirámides y las Aguas del Nu: «Ve a Nu».
+  REPAROS: Muy denso en cifras y siglas; los saltos entre secciones piden esfuerzo; la tesis aparece solo en la última frase; cautelas útiles pero abundantes.
+  SACA: «con una cobertura de 2×»; «modelo de Taforalt pasa a 60,8 ± 1,8 % de natufiense»; «De 90 se obtuvo el genoma mitocondrial».
+--- lector 2
+  ENGANCHA: «El Sáhara tuvo lagos y pastores hasta que la aridez los echó hacia 5.450 AP». También la idea del Sáhara verde y Nabta Playa como lugar «para sobornar a los dioses y suplicar lluvias».
+  FRIO: Los apartados de genomas (porcentajes ± y modelos de ascendencia) y la rama Ahramat, con cifras seguidas sin escena; el tramo sobre las momias de Abusir el-Meleq.
+  VIVO: Nabta Playa: la vaca joven entera en una cámara de tamarisco, las estelas alineadas con Sirio y Orión, y su eco en los Textos de las Pirámides («Ve a Nu»).
+  REPAROS: Más resumen de estudios que ensayo: la voz casi desaparece y las fuentes mandan. La unión final con UR es breve. Muy denso en fechas AP y porcentajes. Evidencia impecable y bien matizada (un solo individuo, hipótesis de Schild y Wendorf).
+  SACA: «60,8 ± 1,8 % de natufiense»; «con una cobertura de 2×»; «la continuidad entre las alineaciones y los textos es la hipótesis de Schild y Wendorf».
+--- lector 3
+  ENGANCHA: «un lugar ideal para sobornar a los dioses y suplicar lluvias».
+  FRIO: Takarkori, el genoma de Nuwayrat y la rama Ahramat: porcentajes, márgenes de error, kilómetros y fechas seguidos, sin respiro narrativo.
+  VIVO: Las estelas de Nabta Playa alineadas con Sirio y Orión, y los Textos de las Pirámides con las Aguas del Nu.
+  REPAROS: Exceso de datos; los apartados genéticos y de la rama Ahramat parecen piezas añadidas; el hilo del agua solo se anuda en la frase final.
+  SACA: «un modelo de dos fuentes da 77,6 ± 3,8 %»; «con una cobertura de 2×».
+--- lector 4
+  ENGANCHA: «Plutarco dirá casi cinco mil años después que los egipcios consideran a Sirio la estrella de Isis "por ser la que trae agua"».
+  FRIO: Cascadas de fechas, siglas y porcentajes en Takarkori, el egipcio de Nuwayrat y Abusir el-Meleq; el tramo del Nilo de las pirámides, casi solo cifras.
+  VIVO: Nabta Playa: Valle de los Sacrificios, estelas hacia Sirio y Orión, y los Textos de las Pirámides que repiten esos astros y el Nu.
+  REPAROS: Reportaje de datos con apenas voz propia; UR aparece solo en la última frase; poco hilo entre secciones.
+  SACA: «Nu» sin explicar al inicio; «5.450 AP»; «77,6 ± 3,8 %»; «cobertura de 2×»; «genoma mitocondrial».
+--- lector 5
+  ENGANCHA: «El Sáhara ha tenido períodos húmedos repetidos.»
+  FRIO: Pilas de cifras y dataciones (Takarkori, Nuwayrat, Abusir el-Meleq, porcentajes de ascendencia); la rama Ahramat con medidas y dinastías; los genomas pierden fuerza narrativa.
+  VIVO: Las aguas del Nu: Unis «concebido en Nu», el conjuro «¡Hambre, no vengas por Teti!»; las estelas de Nabta Playa que miran a Sirio, «la que trae agua».
+  REPAROS: Muy denso en datos; poca emoción explícita; la continuidad Nabta-Textos es hipótesis (bien marcada); la glosa, larguísima, repite los originales; cierre con «UR junta» algo forzado.
+  SACA: «cobertura de 2×»; «modelo de Taforalt pasa a 60,8 ± 1,8 % de natufiense»; «UR junta el Sáhara que se seca y el Nilo que baja».
+--- lector 6
+  ENGANCHA: «El Sáhara ha tenido períodos húmedos repetidos.» Más aún la imagen de la vaca joven entera en el túmulo, «para sobornar a los dioses y suplicar lluvias».
+  FRIO: «Un egipcio del Reino Antiguo» y «Los egipcios en el tiempo»: porcentajes, cobertura 2× y muestras en tono de reseña de artículos, sin voz. El tramo de la rama Ahramat enumera datos.
+  VIVO: Nabta Playa: el Valle de los Sacrificios, las estelas hacia Dubhe, Orión y Sirio, el desierto que vuelve «para quedarse», y su enlace con los Textos de las Pirámides y el Nu.
+  REPAROS: Voz de resumen de papers; Nu, Nabta, genomas y brazos del Nilo se yuxtaponen sin hilo más allá del agua. Muchos números. Hipótesis de Schild y Wendorf bien marcada pero poco discutida. Glosa casi mayor que el cuerpo.
+  SACA: «una cobertura de 2×»; «qpAdm», «77,6 ± 3,8 %» y similares sin traducción; «la continuidad entre las alineaciones y los textos es la hipótesis de Schild y Wendorf».
+--- lector 7
+  ENGANCHA: «El Sáhara tuvo lagos y pastores hasta que la aridez los echó hacia 5.450 AP.»
+  FRIO: Los parágrafos de genomas (porcentajes, ± y modelos de ascendencia) y las listas de fechas AP; la sección de Abusir el-Meleq apenas toca el agua.
+  VIVO: Nabta Playa: el Valle de los Sacrificios, «sobornar a los dioses y suplicar lluvias», y las estelas alineadas con Sirio y Orión que reaparecen en los Textos de las Pirámides.
+  REPAROS: Tono de informe; cuesta ver el hilo del agua entre secciones de genética; la glosa es de largo mayor que el cuerpo; apenas una frase final de UR.
+  SACA: «cobertura de 2×»; «Un modelo de dos fuentes da 77,6 ± 3,8 %»; «de 4.805 a 4.520 AP».
+--- lector 8
+  ENGANCHA: «Los textos nombran juntos a los dos astros de las alineaciones de Nabta Playa.»
+  FRIO: Apertura con una frase-resumen abarrotada; ristra de fechas, porcentajes y desviaciones (60,8 ± 1,8 %); la sección de las momias de Abusir el-Meleq y la glosa, que cita en inglés larguísima.
+  VIVO: Nabta Playa: el Valle de los Sacrificios, «sobornar a los dioses y suplicar lluvias», y las estelas alineadas con Sirio y Orión, enlazadas con los Textos de las Pirámides.
+  REPAROS: Voz de informe más que de ensayo; casi sin emoción ni opinión del autor; UR aparece solo en la última frase; el hilo entre secciones (clima, ADN, pirámides) se sostiene poco; demasiados datos.
+  SACA: «un modelo de dos fuentes da 77,6 ± 3,8 % de un genoma del Neolítico medio de Marruecos y 22,4 ± 3,8 %…»
 
 ```
