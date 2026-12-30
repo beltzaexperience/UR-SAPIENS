@@ -61,6 +61,13 @@ Filas O 4, 53, 66 y 85 de las dos piezas: registro propuesto («estudio de fuent
 - **NATURPOLÍTICA VI:** V1 («El texto que se lee hoy es una reconstrucción»: ninguna fuente abierta lo dice; propongo quitarlo si no se encuentra), V2 («él sigue a Ático, que coincide con los comentarios antiguos»), V3 («traerlos de otras lenguas»: «lenguas» no está en el latín), V4 (DLE: *homeomería*), V5 (nombres) y V6 («hacia 450 a. C.», solo de la Latin Library).
 - **NATURPREHISTORIA VII:** V1 (**Dubhe** como «la estrella más brillante de la Osa Mayor» es de Schild y Wendorf, y los catálogos dan más brillo a Alioth: propongo «una de las más brillantes» o quitar el superlativo), V2 (DLE), V3 («Nun» en castellano frente al «Nu» de Allen), V4 (**si la rama Ahramat es la rama de Keops de Sheisha**: Ghoneim las cita como trabajos distintos; el cuerpo dice «otro brazo» y lo diré con la cautela del propio artículo), V5 (la portada de *Academia*), V6 (cronología del Reino Antiguo), V7 (si 8500 y 3500 «B.C.E.» de Sereno son calibradas) y V8 (1973 y la Expedición).
 
-## 5 · Qué pasa después
+## 5 · Dos defectos reales que han visto los lectores (y no el Ultra)
 
-Con tu «Autorizar C» aplico las dos listas (con el Marcador), cierro los V que se puedan cerrar con las fuentes locales y lanzo la ronda de lectores de estas dos piezas con el texto ya corregido. Las otras 11 piezas sin nota (NATURFILOSOFÍA IV, NATURCIENCIA I-III, NATURPOESÍA I-II, NATURPOLÍTICA I-V) ya están en rondas de lectores, que no dependen de esto.
+Cuatro rondas de ocho lectores sobre las otras once piezas (informe: `INFORME-LECTURA-OCHO-LECTORES-NATURA-30-12-26.md`) han dado **α a las once** (3,41 a 4,50) y ya llevan la marca. De sus reparos, dos son defectos de texto, no de gusto:
+- **NATURPOLÍTICA I, nota (14):** termina en «…desecación desde 427 AP.**(se quita)**», un resto de edición (la única aparición en todo el libro). **Propuesta:** quitarlo.
+- **NATURCIENCIA II, nota (2):** «…164 libras ≈ 55 kg y 2 onzas **< 60 g**» lleva el signo «<» sin escapar y los extractores de texto cortan la nota ahí. **Propuesta:** «menos de 60 g».
+Ambas son ☠ NO TOCAR: las aplico con tu «Autorizar C». Los demás reparos repetidos (UR solo en la frase final, glosa extensa, fechas AP, pocas fuentes) los propongo como **decisión de autor**, sin reabrir.
+
+## 6 · Qué pasa después
+
+Con tu «Autorizar C» aplico las dos listas (con el Marcador), cierro los V que se puedan cerrar con las fuentes locales y lanzo la ronda de lectores de estas dos piezas con el texto ya corregido. Las otras 11 piezas sin nota ya están calificadas (α las once, ver el §5); solo faltan estas dos.
