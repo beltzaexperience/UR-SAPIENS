@@ -667,3 +667,21 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/PH9/pieza_PH9_v30.txt
 | Hijma, M. P., Bradley, S. L., Cohen, K. M. *et al.* (2025), *Nature* 639, 652, doi 10.1038/s41586-025-08769-7 (PMC11922766) | ABIERTA (texto completo; los Extended Data, no) | **el 8-9 mm/año y las dos fases son la señal residual** tras quitar el efecto regional del hielo euroasiático (picos de «nearly 9» a 10,3 ka y de 8,1 mm/año a 8,3 ka); el 37,7 m es el nivel medio global **calculado** (26,3 m residuales del Mar del Norte ÷ 0,74 = 35,5 m, + 2,2 m de Eurasia; 2σ 29,3-42,2); datos: 88 puntos nuevos, 51 antiguos de los sectores holandés y alemán y 50 de la zona de Róterdam; el nivel relativo local pasó de −50 a −15 m entre 11 y 8 ka |
 | Clarke, A. J. I., Kirkland, C. L., Bevins, R. E. *et al.* (2024), *Nature* 632, 570, doi 10.1038/s41586-024-07652-1 (PMC11324516) | ABIERTA (texto completo; la Supplementary Information, no) | «at least 750 km» (artículo) y «more than 750 km away, probably by sea» (sumario de la página); «Stonehenge desde hacia 3000 a. C.» en la fila actual: **«desde hacia» es errata** (la fuente: «began as early as 3000 bc»); «would have permitted sea routes southward» (condicional); **no usado:** los 225 km de las piedras azules desde Preseli, la fase de 2620-2480 a. C. del Altar, la introducción del topillo en Orkney hacia 5000 a. C. |
 | Olalde, I., Brace, S., Allentoft, M. E. *et al.* (2018), *Nature* 555, 190, doi 10.1038/nature25738 (PMC5973796) | ABIERTA (texto completo; la Supplementary Information, no) | **la página de PMC anuncia una corrección** (Nature 555, 543, 21/03/2018; no abierta); «within a few hundred years» (resumen) frente a «by the Middle Bronze Age (~1500–1000 BCE)» (texto) para el 90 %; en Iberia solo 8 de 32 individuos campaniformes llevan ascendencia de la estepa («the earliest detection… in this region»); **no usado:** los neolíticos de Gran Bretaña y del sur de Francia están más cerca de los agricultores ibéricos que de los centroeuropeos («migrants who spread along the Atlantic coast») |
+
+## Aplicado (30-31/12/2026)
+
+Autorizadas y aplicadas las 21 correcciones C y las marcas M1 y M2 («Autorizar C»; commit `4095743`; nota 461). Aplicadas las propuestas F3 (b), F4 (b), F7 (b) y F8 (b); F1, F2, F5 y F6 se dejan como están (commit `ed4e145`; nota 462).
+
+## Firmas de Luis (31/12/2026)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «estudio de cuatro fuentes abiertas (paleoecología, nivel del mar, geología y genética), con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C1 y C2; S25 dice «37,7 metros» sin decir «global» (F2, dejado). |
+| 7 · temático | **Fricción** | El tercer apartado (el 90 %) no llega a la frase de UR: dato huérfano anotado (F2, dejado). |
+| 10 · pragmático | **Cumple** |  |
+| 11 · discurso | **Cumple** | Con C1 y C10 aplicadas. |
+| 12 · intención | **Cumple** |  |
+| 53 · jeroglífico | **«No tenía origen conocido»** | Literal de la fuente; «abre el mar» es la otra candidata. |
+| 66 · desborde | **Fricción** | Siete de ocho lectores llaman «forzada» la frase de UR (F2, dejada). |
+| 85 · imagen de fuerza descomunal | **«Las turbas son capas de vegetación de la antigua llanura que el barro marino cubrió después»** | La más ganada; «abre el mar» es la única figura sin dato de la fuente. |

@@ -670,3 +670,21 @@ Motivo: entradas (2) y (3) (K07-K13): la web de PMC pone los exponentes en super
 | Voss, K. A. *et al.* (2013), *Water Resources Research* 49(2), 904-914, doi 10.1002/wrcr.20078 (PMC3644870) | ABIERTA (texto completo) | región de GRACE de **753.960 km²** (la mayor parte de la cuenca del Tigris, el Éufrates alto y medio y el oeste de Irán); enero de 2003 a diciembre de 2009 (84 meses); 143,6 ± 2,8 km³, casi un Mar Muerto (147 km³); «Turkey, Syria, and Iraq have foregone any legally binding water allocations»; el GAP es allí «Southeastern Anatolian Project (Turkey's Greater Anatolia Project)» y Turquía «acted unilaterally to construct over 20 dams»; la subterránea se obtiene con modelos, no solo con GRACE |
 | Abdelmohsen, K. *et al.* (2022), *Scientific Reports* 12, 4178, doi 10.1038/s41598-022-07891-0 (PMC8907168) | ABIERTA (texto completo) | «originate from the highlands of Turkey, Iran, and Syria» (sostiene la frase de UR); **30 presas = capacidad de 250 km³** (no volumen almacenado); el 40 % es «in that year» (2019); la recuperación de 2019 fue de 113 ± 11 km³ (50 % de las pérdidas); **las marismas Al-Huwaizah, Central y Al-Hammar pasaron de 4.238 km² (2017) a 6.530 km² (2020), +54 %** |
 | Nama, A. H., Alwan, I. A. y Pham, Q. B. (2023), *Environmental Monitoring and Assessment* 196(1), 35, doi 10.1007/s10661-023-12168-8 (PMC10719155) | ABIERTA (texto completo) | los porcentajes del resumen (25 y 32 %, 9 %; 20 y 33 %) son **medias de las tres marismas** (Hawizeh, Hammar y Central; por marisma, 9,5 a 37,5 %); S1 y S2 son «the most optimistic scenarios that are less harmful to the marshes»; el 98 %, el 77 % y el 10 % son de segunda mano (FAO 2017; IMoWR 2014 y Al-Ansari 2021; Al-Saboonchi *et al.* 2012); «approximately half a million people» y «displaced thousands of people»; la correspondencia de «S1 (S2)» con los porcentajes de pérdida no es clara (V4); 2023 es la fecha en línea y el número es de 2024 |
+
+## Aplicado (30-31/12/2026)
+
+Autorizadas y aplicadas las 14 correcciones C (24 ediciones) («Autorizar C»; commit `891dce0`; nota 455). Aplicadas las propuestas F1 (b) («una cuenca con treinta presas», «un agua que comparten cuatro países»; organigrama ajustado), F4 (b), F6 (b), F7 (a) y F8 (b) (commit `dfa67ce`; nota 456); F2 se resuelve con F1, y F3 y F5 se dejan.
+
+## Firmas de Luis (31/12/2026)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «estudio de cuatro fuentes abiertas (historia política, geodesia, hidrología y ecología de humedales), con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras F1 (b); «región» sigue con tres perímetros. |
+| 7 · temático | **Cumple** |  |
+| 10 · pragmático | **Cumple** | Presupone qué es un kilómetro cúbico (F4, dejado). |
+| 11 · discurso | **Cumple** | Con la ausencia de personas anotada (F8 a: los desplazados y las 500.000 personas siguen fuera). |
+| 12 · intención | **Cumple** |  |
+| 53 · jeroglífico | **«Esperan un agua»** | Abre dos lecturas. |
+| 66 · desborde | **La frase de UR cumple** | Queda como está, con F1 (b). |
+| 85 · imagen de fuerza descomunal | **«UR nace… atraviesa… llega»** | Un río como sujeto, con hechos de Abdelmohsen. |

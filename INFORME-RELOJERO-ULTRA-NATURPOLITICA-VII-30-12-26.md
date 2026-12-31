@@ -701,3 +701,21 @@ Se aplican después de las correcciones (el orden en HTML es cursiva y superínd
 | Ali (2011), «Impact of drain water on water quality and eutrophication status of Lake Burullus, Egypt…», *African Journal of Aquatic Science* 36 | SIN ABRIR (solo orienta) | referencia 62 de Hzami *et al.*, la de los −114 m/año (V4); no se usa |
 | Wheeler *et al.* (2020), «Understanding and managing new risks on the Nile with the Grand Ethiopian Renaissance Dam», *Nature Communications* 11, 5222 | SIN ABRIR (solo orienta) | referencia 6 de Abdelmohsen *et al.* (fechas y volúmenes previstos de los llenados; V7); no se usa |
 | Voss y Soliman (2013), «The transboundary non-renewable Nubian Aquifer System of Chad, Egypt, Libya and Sudan…», *Hydrogeology Journal* | SIN ABRIR (solo orienta) | referencia 11 de Sherif y Sturchio: la literatura lo llama «non-renewable» (F6); no se usa |
+
+## Aplicado (30-31/12/2026)
+
+Autorizadas y aplicadas las 17 correcciones C y las marcas M1 a M3 («Autorizar C»; commit `891dce0`; nota 455). Aplicadas las propuestas F4 (b), F7 (c) y F10 (b); F1 (a) y F2, F3, F5, F6, F8, F9 y F11 se dejan como están (commit `dfa67ce`; nota 456).
+
+## Firmas de Luis (31/12/2026)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «estudio de cuatro fuentes científicas abiertas sobre el agua del Nilo (acuífero, delta, presa y tratados), con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C12 y C14; «pueblos» frente a «núcleos de población» y «Nubia/Nubiana» quedan como están. |
+| 7 · temático | **Cumple** |  |
+| 10 · pragmático | **Cumple** | Con C12, C14 y C15 aplicadas. |
+| 11 · discurso | **Fricción** | Una de las cuatro voces, Gelaw y Debele, es parte interesada y la posición de Egipto y Sudán llega solo por la suya (F11, dejado: el cuerpo atribuye y la glosa avisa). |
+| 12 · intención | **Cumple** |  |
+| 53 · jeroglífico | **«UR queda embalsado en el Nilo»** |  |
+| 66 · desborde | **La frase de UR cumple** | Queda como está (F1 a). |
+| 85 · imagen de fuerza descomunal | **«El Nilo llega al mar sin su limo»** | Figura con dato verificable. |
