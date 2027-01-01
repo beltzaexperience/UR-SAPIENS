@@ -588,3 +588,21 @@ C7c
 | Amils, R., Fernández-Remolar, D. y el equipo IPBSL (2014), «Río Tinto: A Geochemical and Mineralogical Terrestrial Analogue of Mars», *Life* 4 (3), 511-534, doi 10.3390/life4030511 (PMC4206857) | ABIERTA (texto completo: resumen, §1-§6) | el resumen dice «It has been proven…» y el cuerpo «supports the hypothesis» y «not necessarily»: la pieza usa las dos (F1); 2,1 Ma = edad de una terraza, de la ref. 48 (F3, V4); gossan «older than 6 Ma», agua de recarga de pH neutro y pH ca. 3,5 dentro del cuerpo mineralizado: no usados; MARTE: BH4 y BH8 a 165 m; IPBSL: BH10 de 620 m y BH11 de 340 m; el 80 % y el 60 % son de las refs. 20 y 18 (V2); erratas de la fuente que la pieza no usa: «ourcrop» (ref. 48) |
 | Amils, R., Escudero, C., Oggerin, M. *et al.* (2023), «Coupled C, H, N, S and Fe biogeochemical cycles operating in the continental deep subsurface of the Iberian Pyrite Belt», *Environmental Microbiology* 25 (2), 428-453, doi 10.1111/1462-2920.16291 (PMC10107794) | ABIERTA (texto completo; leídos el resumen, la descripción del sondeo y la discusión) | ficha de PMC: «2022 Dec 9; 25(2): 428-453» (V5); BH10 de 613 m en Peña de Hierro; la evidencia de los ciclos acoplados es de genes en nueve aislados (Fig. 3: «Genetic potential»); la oxidación del hierro con nitrato es química (nitrito y óxido nítrico); 82 % de los géneros, posibles reductores de nitrato |
 | Johnson, D. B., Kanao, T. y Hedrich, S. (2012), «Redox Transformations of Iron at Extremely Low pH: Fundamental and Applied Aspects», *Frontiers in Microbiology* 3: 96, doi 10.3389/fmicb.2012.00096 (PMC3305923) | ABIERTA (texto completo; **no citada** por la pieza) | pasaje del Río Tinto: 100 km de longitud, pH de 1,5 a 3,1 y el color rojo («burgundy red») por el hierro férrico disuelto; mantiene el pH bajo por el ciclo del hierro; candidata a tercera fuente (F2 (c), V5, V6) |
+
+## Aplicado (1/1/2027)
+
+Autorizadas y aplicadas las 9 correcciones C y las 2 marcas de cursiva («Autorizar C»; commit `6cc36a1`; nota 479). Aplicadas las propuestas F2, F7 y F9; F1, F3, F4, F5, F6, F8, F10, F11 y F12 se dejan como están (commit `d135994`; nota 480).
+
+## Firmas de Luis (1/1/2027)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «estudio de dos artículos científicos abiertos, del mismo grupo, sobre el Río Tinto, con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C7; «biorreactor» definido solo en la entradilla (F10, dejado). |
+| 7 · temático | **Cumple** | Marte es un cuarto tema de un párrafo (F10, dejado). |
+| 10 · pragmático | **Cumple** |  |
+| 11 · discurso | **Fricción** | Una sola voz en las dos fuentes (el grupo de Amils) y la creencia contraria sin nombre. |
+| 12 · intención | **Cumple** |  |
+| 53 · jeroglífico | **«Un biorreactor natural de microbios»** |  |
+| 66 · desborde | **La frase de UR cumple** | Se apoya en las fracturas, los 500 m, los 92 km y los dos millones de años (F5, el molde del cierre, dejado). |
+| 85 · imagen de fuerza descomunal | **«El agua que baja por las fracturas hasta los sulfuros»** | La que más señalaron los lectores. |

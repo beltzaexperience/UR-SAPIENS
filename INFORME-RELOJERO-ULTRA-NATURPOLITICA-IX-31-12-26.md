@@ -673,3 +673,21 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/PL9/pieza_PL9_v30.txt
 | Schroeder, H., Margaryan, A., Szmyt, M. *et al.* (2019), «Unraveling ancestry, kinship, and violence in a Late Neolithic mass grave», *PNAS* 116 (22), 10705, doi 10.1073/pnas.1820210116 (PMC6561172) | ABIERTA (texto completo en PMC; resumen, resultados y discusión cotejados; **SI Appendix sin abrir**: V5) | además de lo recogido: «the older males/fathers are mostly missing from the grave» (la tumba no es la familia entera: C1); «captured and executed» y «male dominance… patrilineal kin alliance» (F3); un solo haplotipo Y (I2a-L801) con seis linajes maternos; «no clear difference in enamel ⁸⁷Sr/⁸⁶Sr ratios between males and females» (el estroncio de Koszyce, SI sección 5); los yamnaya solo como población de referencia de la ascendencia |
 | Sjögren, K.-G., Olalde, I., Carver, S. *et al.* (2020), «Kinship and social organization in Copper Age Europe…», *PLoS ONE* 15 (11), e0241278, doi 10.1371/journal.pone.0241278 (PMC7668604) | ABIERTA (texto completo en PMC; resumen, Tabla 1, demografía, Y y mitocondrial, isótopos, síntesis y partes de la discusión cotejados; **S1 Table sin abrir**: V4) | **el «all but one» del resumen («buried juveniles were in all but one case boys») es de los jóvenes** («2 juvenile boys versus 1 juvenile girl»); para los niños de 0-14 años, «5 boys versus 3 girls» y «seven versus four girls» en total (K16); «does not necessarily imply a very close paternal relationship» (el linaje Y: F4); ocho foráneos por estroncio (6) y oxígeno (2): «only the origin of ALB 16 can be geographically pinpointed» (C14); usa «patriarchy», «primogeniture» y «hierarchies» del campaniforme bávaro (F3); la lectura «expansiva» es hipótesis de los autores («plausibly linked») |
 | Frei, K. M., Bergerbrant, S., Sjögren, K.-G. *et al.* (2019), «Mapping human mobility during the third and second millennia BC in present-day Denmark», *PLoS ONE* 14 (8), e0219850, doi 10.1371/journal.pone.0219850 (PMC6703675) | ABIERTA (texto completo en PMC; resumen, introducción, método y comparación de milenios cotejados; **S1 File sin abrir**: V2) | «We aimed at sampling first molars… but in cases where this was not possible, other available teeth were sampled» (el reparto, sin dato: C11); «entirely dependent on the functioning of the long-distance metal trade… potential origin of copper» (el «bronce»: C13); «between 1500-1100 BC when c. 50.000 barrows» (C19); la movilidad más visible en los túmulos que en las tumbas planas («all the nine Early Bronze Age flat graves… suggest “local” origin») |
+
+## Aplicado (1/1/2027)
+
+Autorizadas y aplicadas las 20 correcciones C («Autorizar C»; commit `6cc36a1`; nota 479). Aplicadas las propuestas F4, F7 y F8; F1, F2, F3, F5, F6, F9, F10 y F11 se dejan como están (commit `d135994`; nota 480).
+
+## Firmas de Luis (1/1/2027)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «reseña de tres estudios de ADN antiguo e isótopos, con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C7, F4 y F7; quedan varias etiquetas para lo mismo (foráneos, de fuera, migrantes). |
+| 7 · temático | **Fricción** | El tercer apartado deriva del parentesco a la movilidad y al comercio del metal (F2, dejado). |
+| 10 · pragmático | **Cumple** | Las cautelas van atribuidas a los autores (F5, dejado). |
+| 11 · discurso | **Fricción** | El cuerpo recoge solo el estrato más suave del vocabulario de poder de Sjögren (F3, dejado); tres lectores echan en falta una lectura política. |
+| 12 · intención | **Fricción** | La frase de UR pretende argumentar y no lo consigue con el dato (F1, dejado). |
+| 53 · jeroglífico | **«El agua en el esmalte»** |  |
+| 66 · desborde | **Fricción** | Siete de ocho lectores llaman forzada la frase de UR; el agua entra solo por el estroncio. |
+| 85 · imagen de fuerza descomunal | **«Las madres enterradas con sus hijos, los hermanos uno junto a otro»** | Lo recordaron los ocho lectores. |

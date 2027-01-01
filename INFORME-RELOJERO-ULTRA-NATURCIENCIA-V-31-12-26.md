@@ -645,3 +645,21 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/CC5/pieza_CC5_v30.txt
 | Jasechko, S., Seybold, H., Perrone, D. *et al.* (2024), «Rapid groundwater decline and some cases of recovery in aquifers globally», *Nature* 625, 715 (PMC10808077) | ABIERTA (resumen, resultados, comparación 1980-2000 y 2000-2022, cultivo y zonas secas, recuperaciones; no las referencias) | el 36 % y el 12 % son **tendencias del siglo XXI**; «rápido» = > 0,5 m al año; 6 % (97 de 1.693) sube más de 0,1 m al año y «rapidly rising groundwater levels are rare»; el 17 % y el 0,8 % son por proporción de cultivo en todos los climas (por clima: 11 %, 24 %, 8 % en hiperáridos, áridos y semiáridos); la unidad es el «aquifer system»; efectos físicos: «seawater intrusion, land subsidence, streamflow depletion and wells running dry» |
 | Pearson, D. G. *et al.* (2014), «Hydrous mantle transition zone indicated by ringwoodite included within diamond», *Nature* 507, 221 | SIN ABRIR (conocido por la lista de referencias de Fei, ref. 3) | el diamante de Brasil con la inclusión de ringwoodita de 1,4 %; no se usa en la pieza más que por su nombre (C14) |
 | Datos de consulta general de la glosa: subducción, manto, viscosidad, acuífero, recarga gestionada, «a unos 2.900 km» | de memoria (61.9) | ninguno sale de las cuatro fuentes (V1) |
+
+## Aplicado (1/1/2027)
+
+Autorizadas y aplicadas las 16 correcciones C y las 2 marcas de cursiva («Autorizar C»; commit `6cc36a1`; nota 479). Aplicadas las propuestas F1, F4 y F5; F2, F3 y F6 a F10 se dejan como están (commit `d135994`; nota 480).
+
+## Firmas de Luis (1/1/2027)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «crónica de ciencia sobre cuatro artículos revisados por pares, sin personas, con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C5, C8 y F4; «baja» sigue con tres sentidos, dichos por su complemento. |
+| 7 · temático | **Fricción** | El tramo de los acuíferos ocupa el 39 % del cuerpo sin enlace de hecho con el manto (F3, dejado). |
+| 10 · pragmático | **Cumple** | Tras F1. |
+| 11 · discurso | **Cumple** | La divergencia Ohtani-Fei ya se muestra (F1, C6, C16). |
+| 12 · intención | **Cumple** |  |
+| 53 · jeroglífico | **«Nadie sabe cuánta guarda en realidad»** |  |
+| 66 · desborde | **Fricción** | La frase de UR junta dos escalas con «baja»; siete de ocho lectores la llaman forzada (F2, dejado). |
+| 85 · imagen de fuerza descomunal | **«El diamante de Brasil con la inclusión de ringwoodita»** | Lo que recordaron los lectores. |
