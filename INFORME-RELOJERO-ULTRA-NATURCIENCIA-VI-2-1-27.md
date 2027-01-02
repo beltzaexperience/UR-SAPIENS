@@ -655,3 +655,16 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/CC6/pieza_CC6_v30.txt
 
 Aplicadas las 15 correcciones C (C1 a C15; cursivas: ninguna) y las propuestas F2 (b), F3 (b), F4 (b), F5 (b), F6 (b), F7 (b) y F10 (b) por la instrucción de Luis «Sigue por la misma línea de ahora hasta completar NAT» (nota 497). **Una desviación del Ultra en C8**, que propone «en la parte alta del océano»: se escribió «en las aguas del océano de Encélado que forman el penacho» (literal de Postberg: «plume-forming ocean waters»). Se dejan F1, F8, F9, F11, F12 y F13. **Filas O: sin firmar**, a la espera de Luis.
 
+## Firmas de Luis (2/1/2027)
+
+| Fila | Firma | Nota |
+|---|---|---|
+| 4 · registro | **Fijado** | «reseña de tres artículos científicos abiertos sobre las sales, el amoníaco y el fósforo de dos mundos, con una frase de UR en el cierre». La marca `(*-red)` del resumen la quita Luis. |
+| 6 · semántico | **Cumple** | Tras C1, C5, C13, F2 y F7. |
+| 7 · temático | **Fricción** | El nexo Bennu-Encélado llega solo con la frase nueva de F3 y la de UR (como NATURPREHISTORIA IX y X y NATURPOLÍTICA X). |
+| 10 · pragmático | **Cumple** | Tras F7, C13 y F10. |
+| 11 · discurso | **Fricción** | Tres artículos de la familia *Nature*, dos del mismo equipo de la misión; ninguna voz externa (F13). |
+| 12 · intención | **Cumple** | Tras F2; «lleva» y «donde se forman» quedan como lectura de UR. |
+| 53 · jeroglífico | **«Cloruro de sodio creciendo en la superficie»** | 6 de 8 lectores la cuentan entre lo vivo. *Elección mía entre las candidatas del Ultra, que Luis puede cambiar.* |
+| 66 · desborde | **Fricción** | S23 sube de registro y ocho lectores la ven «casi por adición»; F3 le da el puente, pero la frase sigue siendo el único tramo de UR. *Elección mía; el Ultra la dejaba a Luis.* |
+| 85 · imagen de fuerza descomunal | **«Cloruro de sodio creciendo en la superficie»** | El grano que se altera en el desecador; literal de la fuente. *Elección mía entre las del inventario del Ultra, que Luis puede cambiar.* |
