@@ -60,3 +60,18 @@
 - **Marcas** `(*-tit) (*-red) (*-nor)`: las quita Luis.
 - **La cantería de Huntley** (NATURPREHISTORIA X): decisión de Luis.
 - **URIM:** la poda y las etimologías pendientes de diccionario; «Mesopotamia profunda», bloqueada por ETCSL y ORACC.
+
+## 5 · Estado de las propuestas (2/1/2027)
+
+| Propuesta | Estado | Dónde |
+|---|---|---|
+| P1 no abrir piezas de este molde | **Aplicada** (no se abren más) | nota 501 |
+| P2 variar el cierre de UR | **Aplicada** en seis piezas (NATURPREHISTORIA IX, NATURPOLÍTICA VIII y X, NATURCIENCIA IV, V y VI); se dejan las formas distintas que ya había (NATURPREHISTORIA VII y VIII, NATURPOLÍTICA VII y IX, NATURPREHISTORIA X) | nota 503 |
+| P3 atribución una vez por párrafo | **Aplicada** en los tres párrafos que la repetían | nota 502 |
+| P4 la jerga a una cláusula | **Aplicada** en NATURPREHISTORIA X, NATURPOLÍTICA X y NATURCIENCIA VI | nota 502 |
+| P5 recortar citas de la glosa que el cuerpo no usa | **Aplicada en lo que se puede**: la auditoría (número y nombres comunes entre cada cita y el cuerpo, y lectura de las dudosas) halla que casi todas las citas sostienen una frase del cuerpo, justo porque los Ultra las añadieron para eso; solo una queda huérfana tras las fricciones (la del láser de 44 micras de NATURPREHISTORIA X, que salió del cuerpo) y se corta | nota 503 |
+| P6 entradilla en frases cortas | **Aplicada** en diez piezas (se parte la frase larga con puntos en vez de punto y coma; NATURPREHISTORIA VIII ya tenía cuatro frases) | nota 503 |
+| P7 títulos de la serie | **Aplicada** como subtítulo gris bajo el título de la pieza en las once piezas (el título de la serie no se toca: `(*-tit)`) | nota 503 |
+| P8 una figura humana cuando la fuente la da | **Sin cambios**: las figuras y personas que dan las fuentes ya están (Koszyce, las figuras de Karampuang, los gobernantes de Tikal, las élites de Angkor); lo demás (Bennu, el manto, el Ghaggar) no tiene gente en las fuentes y no se inventa | nota 503 |
+| NATURPREHISTORIA XI | **Pendiente del Ultra**; P2, P3, P4, P6 y P7 se aplicarán después de sus correcciones | — |
+
