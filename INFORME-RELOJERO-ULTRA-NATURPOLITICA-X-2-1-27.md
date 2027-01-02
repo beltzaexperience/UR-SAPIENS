@@ -699,5 +699,5 @@ Cada «antes» es un fragmento de `/tmp/ur-trabajo/ultra22/PLX/pieza_PLX_v30.txt
 
 ## Aplicado (2/1/2027)
 
-Aplicadas las 20 correcciones C (C1 a C20; la marca de cursiva: ninguna) y las propuestas F2 (b), F4 (b), F5 (b), F6 (b), F7 (b) y F10 (b) por la instrucción de Luis «Sigue por la misma línea de ahora hasta completar NAT» (commits `b0a0a7e` y siguiente; notas 492 y 493). Se dejan F1, F3 (resuelta con F2), F8, F9, F11, F12 y F13. **Filas O: sin firmar**, a la espera de Luis (propuestas del Ultra: 6 cumple tras C2, F2, F4 y F10; 7 fricción; 10 cumple; 11 fricción; 12 fricción; 4 «reseña de tres artículos científicos abiertos sobre el agua de dos ciudades antiguas, con una frase de UR en el cierre»).
+Aplicadas las 20 correcciones C (C1 a C20; la marca de cursiva: ninguna) y las propuestas F2 (b), F4 (b), F5 (b), F6 (b), F7 (b) y F10 (b) por la instrucción de Luis «Sigue por la misma línea de ahora hasta completar NAT» (commit `d81faa1`; nota 492). Se dejan F1, F3 (resuelta con F2), F8, F9, F11, F12 y F13. **Filas O: sin firmar**, a la espera de Luis (propuestas del Ultra: 6 cumple tras C2, F2, F4 y F10; 7 fricción; 10 cumple; 11 fricción; 12 fricción; 4 «reseña de tres artículos científicos abiertos sobre el agua de dos ciudades antiguas, con una frase de UR en el cierre»).
 
