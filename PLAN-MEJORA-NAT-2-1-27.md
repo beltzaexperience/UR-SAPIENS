@@ -4,6 +4,8 @@
 **Orden de Luis (2/1/2027):** «De todas las piezas que bajan de 4 hay que mejorarlas con fuentes, PDFs, etc. hasta llegar al nivel exigido. Dejamos todo lo que tenemos a ese nivel o descartamos.»
 **Autorización:** las piezas NAT son ☠ NO TOCAR; esta orden autoriza corregir las que están bajo el nivel, una a una, con nota de trabajo.
 
+**Corrección de Luis (2/1/2027):** NATURPOESÍA I y II y NATURETIMOLOGÍA IV no se descartan (son el método de NAT); lo que se busca en cada pieza es la desconexión del agua en esa rama, no gente ni escenas; el trabajo va de una pieza en una. Ver `QUE-BUSCAR-NAT-2-1-27.md`.
+
 ## 1. El nivel
 
 Norma IV.3: objetivo de Luis, cada capítulo con **nota ajustada superior a 4** y cada uno de los demás criterios **en 3 como mínimo**. Se mide con el método único de ocho lectores (`panel-lectura.py`), la pieza frente a Kurt y Shakur, Cultura y las dos anclas. Diferencias de ≈0,2 son ruido. «Descartar» = la pieza sale de URS (pasa a URIM), con su fila del organigrama, el índice y el Marcador.

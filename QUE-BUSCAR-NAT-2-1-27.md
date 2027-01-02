@@ -4,6 +4,12 @@
 
 **Lo que enseñó la primera ronda (NATURCIENCIA V).** Una pasada de redacción (puente entre los dos temas, verbo de autor, cierre de UR más claro) subió la nota ajustada de 3,99 a **4,02**, dentro del ruido (±0,2). Los ocho lectores señalaron «lo vivo» en el cierre (8 de 8) y siguieron puntuando bajo **emoción 2,00, prosa 2,94, público 2,88 y entrada 2,88**. **Redactar mejor lo que ya hay mueve la nota poco: lo que la mueve es material nuevo con gente o escena.** Por eso «qué buscar» es, en cada pieza, **una persona, un lugar o un objeto concreto que den las fuentes**, más lo que cada lector pidió.
 
+## Corrección de Luis (2/1/2027), que prevalece sobre lo de abajo
+
+1. **NATURPOESÍA I y II, y NATURETIMOLOGÍA IV, no se descartan.** La recomendación de descartarlas salió solo de la nota (3,41, 3,49 y 3,53), sin mirar su papel: son el método de NAT (seguir la palabra «natura» en cada rama). El tramo C queda sin descartes; solo NATURPREHISTORIA XI sigue en duda y se decide más adelante.
+2. **Lo que hay que buscar no es gente ni escenas en general.** NAT recorre las materias y ramas de estudio buscando **la desconexión**: la importancia del agua en la naturaleza, que la etimología y la lingüística omiten y otras áreas recogen. Una persona o una escena pueden entrar cuando la fuente las da, pero lo que se busca en cada pieza es **dónde aparece el agua en esa rama y dónde la rama la calla**, con la fuente (artículo o PDF) que lo documenta.
+3. **Se trabaja de una pieza en una, poco a poco.** Orden: NATURPOESÍA I, luego II; después el tramo A.
+
 **Dos clases de pieza, dos clases de búsqueda.**
 - **Piezas de ciencia, prehistoria y política:** las fuentes son artículos abiertos (Europa PMC, por su API) y se buscan aquí.
 - **Piezas de la palabra «natura» (filología, etimología, filosofía, poesía):** sus fuentes son diccionarios, ediciones y libros. El DLE da 403, Wikipedia y Wikisource en inglés no están permitidos, ETCSL y ORACC no conectan: **esas fuentes las trae Luis en PDF o pegadas**, y se dice pieza a pieza cuáles.
